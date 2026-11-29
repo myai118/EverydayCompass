@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:01:06.502300Z",
+  "generated_at": "2026-11-29T18:07:06.757091Z",
   "ath_since": "2000-01-01",
   "config_revision": 50,
   "instruments": [
@@ -4290,9 +4290,9 @@
     }
   ],
   "source": "Yahoo Finance; per-row timestamps and errors apply",
-  "request_id": "queue-20261129162023449527",
-  "workflow_run": "46283445160",
+  "request_id": "46287174171",
+  "workflow_run": "46287174171",
   "ath_refresh_requested": false,
-  "last_check_completed_at": "2026-11-29T18:01:06.502300Z",
+  "last_check_completed_at": "2026-11-29T18:07:06.757091Z",
   "last_check_status": "skipped_market_closed"
 }
