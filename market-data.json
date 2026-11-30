@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:31:24.035414Z",
+  "generated_at": "2026-11-30T00:37:24.272417Z",
   "ath_since": "2000-01-01",
   "config_revision": 50,
   "instruments": [
@@ -4293,6 +4293,6 @@
   "request_id": "queue-20261129230140054796",
   "workflow_run": "46321005245",
   "ath_refresh_requested": false,
-  "last_check_completed_at": "2026-11-30T00:31:24.035414Z",
+  "last_check_completed_at": "2026-11-30T00:37:24.272417Z",
   "last_check_status": "skipped_market_closed"
 }
