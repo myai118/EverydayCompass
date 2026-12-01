@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:04:57+08:00",
+  "updated_at": "2026-12-01T17:23:28+08:00",
   "events": [
     {
       "title": "2026 Architectural Heritage Awards and Architectural Heritage Season: Exhibition",
@@ -23,6 +23,52 @@
         "ongoing"
       ],
       "date_added": "2026-11-10"
+    },
+    {
+      "title": "A Spellbinding Christmas at Wisma Atria",
+      "category": "Event / Exhibition",
+      "overview": "13 NOV ’26 - 03 JAN ’27 A Spellbinding Christmas at Wisma Atria Experience festive wonder at Wisma Atria, featuring an iconic Christmas tree inspired by the new HBO Original series, Harry Potter and the Philosopher’s Stone , brought to life through music and movement.",
+      "period": "13 NOV 2026 - 03 JAN 2027",
+      "time": "Check official information",
+      "venue": "Visit Singapore",
+      "link": "https://www.visitsingapore.com/whats-happening/all-happenings/",
+      "source_key": "visit_singapore",
+      "source": "Visit Singapore",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "ongoing"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "Best of Us",
+      "category": "Event",
+      "overview": "...deeply watchable and tosses up a great deal of food for thought – from funny to bitingly incisive observations on how the Malay community is perceived, to tender recollection of various religious traditions and the constant struggle to cope with loss.",
+      "period": "14 & 15 Jan 2027",
+      "time": "8:00 PM",
+      "venue": "Esplanade Theatre",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/singapore-fringe-festival/2027/best-of-us",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "From $30.40",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "ongoing"
+      ],
+      "date_added": "2026-12-01"
     },
     {
       "title": "Bit Bit Forest Mid-Autumn Light Up!",
@@ -420,6 +466,31 @@
       "date_added": null
     },
     {
+      "title": "In Our Own Words",
+      "category": "Event",
+      "overview": "Three homegrown singer-songwriters come together for an intimate night of original music and acoustic storytelling. In Our Own Words spotlights Joshua 吴周烁, Sky Meso and schao across Mandopop, indie pop, pop/R&B and contemporary singer-songwriter sounds. Joshua revisits songs he wrote for 周星星 and CHENYO alongside his own bilingual originals; Sky pairs his originals with music by Olivia Rodrigo; while schao brings Mandarin-English pop/R&B shaped by influences such as Crowd Lu, Yoga Lin and Billie Eilish. Expect a warm, stripped-back celebration of Singapore’s emerging songwriting voices and the stories behind their music.",
+      "period": "1 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/in-our-own-words",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "free",
+        "ongoing"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
       "title": "In the Ether—The Rise of Sanctuary Technologies",
       "category": "Event / Exhibition",
       "overview": "03 OCT ’26 - 06 DEC ’26 In the Ether—The Rise of Sanctuary Technologies In the Ether is ArtScience Museum's festival that explores how art, science and technology shape society, inviting audiences to imagine trusted, caring and collective futures through artworks, research, prototypes and public programmes.",
@@ -563,30 +634,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "More than Human Kids' Tour",
-      "category": "Event / Exhibition",
-      "overview": "28 NOV ’26 - 05 DEC ’26 More than Human Kids' Tour Buzz through the galleries as a bee on this kid-friendly guided tour! Young explorers will discover how people, plants and animals are connected, while learning to care for our shared planet.",
-      "period": "28 NOV 2026 - 05 DEC 2026",
-      "time": "Check official information",
-      "venue": "Visit Singapore",
-      "link": "https://www.visitsingapore.com/whats-happening/all-happenings/",
-      "source_key": "visit_singapore",
-      "source": "Visit Singapore",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "tags": [
-        "ending",
-        "ongoing"
-      ],
-      "date_added": "2026-11-30"
-    },
-    {
       "title": "More than Human: Making With the Living World",
       "category": "Event / Exhibition",
       "overview": "28 NOV ’26 - 16 MAY ’27 More than Human: Making With the Living World More than Human invites visitors of all ages to discover our connections with plants, animals and nature, and imagine new ways of living, designing and caring for our shared world.",
@@ -608,31 +655,6 @@
         "ongoing"
       ],
       "date_added": "2026-11-30"
-    },
-    {
-      "title": "Musicals, Mischief & Mayhem",
-      "category": "Event",
-      "overview": "Step into a world of musical mischief, where comedy, chaos and a touch of darkness take centre stage!",
-      "period": "30 Nov 2026",
-      "time": "6:45 pm, 7:45 pm",
-      "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/soundtracks/2026/musicals-mischief-and-mayhem",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "tags": [
-        "ending",
-        "free",
-        "ongoing"
-      ],
-      "date_added": "2026-11-08"
     },
     {
       "title": "ONE Ocean : Singapore's Premier Immersive Ocean Exhibition at Science Centre",
@@ -1276,6 +1298,80 @@
       "date_added": "2026-10-30"
     },
     {
+      "title": "All My Sons (Screening)",
+      "category": "Event",
+      "overview": "★★★★★ ‘The stars of a dream cast align.’ – Guardian",
+      "period": "4 Dec 2026",
+      "time": "7:30 pm",
+      "venue": "Singtel Waterfront Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/national-theatre-live/2026/all-my-sons-screening",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "From $24",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "An Evening of Carols with The ACJC Choir",
+      "category": "Event",
+      "overview": "The ACJC Choir takes you on a musical journey, blending familiar favourites with fresh contemporary works and jazz-infused arrangements of timeless classics.",
+      "period": "7 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/an-evening-of-carols-with-the-acjc-choir",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "An Evening of Music, Fun & Friends",
+      "category": "Event",
+      "overview": "An intimate, collaborative exploration of sound, An Evening of Music, Fun & Friends brings together rock, acoustic and a cappella music in a vibrant dialogue between musicians, voices and instruments.",
+      "period": "8 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/an-evening-of-music-fun-and-friends",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
       "title": "ASEAN Puppetry Association 20th…",
       "category": "Event / Exhibition",
       "overview": "Dec 12, 2026 - Dec 12, 2026 Singapore Chinese Cultural Centre Recital Studio, Level 6 ASEAN Puppetry Association 20th… Presented by Singapore Chinese Cultural Centre and ASEAN Puppetry Association, the ASEAN Puppetry Association 20th… Lectures/Talks/Conference Free",
@@ -1344,6 +1440,56 @@
         "upcoming"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "Danny Koh",
+      "category": "Event",
+      "overview": "Relive the songs that shaped our memories and captured our hearts as Danny Koh presents an evening of beloved movie themes and musical classics.",
+      "period": "2 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/danny-koh",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "Different Chapters, Same Song",
+      "category": "Event",
+      "overview": "What happens when old musical friendships meet new ones?",
+      "period": "12 Dec 2026",
+      "time": "7:15 pm, 8:30 pm",
+      "venue": "DBS Foundation Outdoor Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/different-chapters-same-song",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
     },
     {
       "title": "Five Years of Dance…",
@@ -1508,6 +1654,31 @@
       "date_added": "2026-11-27"
     },
     {
+      "title": "I Can’t Wait for Christmas!",
+      "category": "Event",
+      "overview": "It’s two weeks to Christmas! Get ready with Beatrice and Shea with well-loved festive songs. Featuring holiday classics popularized by Michael Bublé, Mariah Carey, Idina Menzel and many more.",
+      "period": "11 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/i-cant-wait-for-christmas",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
       "title": "Inheritance. Red Hill",
       "category": "Event / Exhibition",
       "overview": "Dec 06, 2026 - Dec 06, 2026 Singapore Chinese Cultural Centre, Level 9 Auditorium Inheritance. Red Hill Long ago, swordfish repeatedly attacked the villagers living along the coast, their sharp snouts piercing… Dance/Theatre",
@@ -1529,6 +1700,101 @@
         "upcoming"
       ],
       "date_added": "2026-11-13"
+    },
+    {
+      "title": "Jamil Sekadar Nama (Jamil is Just a Name)",
+      "category": "Event",
+      "overview": "Jamil Sekadar Nama (Jamil is Just a Name) immerses us in the final days of a man trapped within four walls, where memories rise like ghosts and the burden of every choice made seems too heavy.",
+      "period": "20 – 22 Jan 2027",
+      "time": "8:00 PM",
+      "venue": "Esplanade Theatre",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/singapore-fringe-festival/2027/jamil-sekadar-nama-jamil-is-just-a-name",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "From $30.40",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "Kebaya & Kimono: Threads…",
+      "category": "Event / Exhibition",
+      "overview": "Dec 14, 2026 - Dec 15, 2026 Singapore Chinese Cultural Centre Auditorium, Level 9 Kebaya & Kimono: Threads… Woven from two cultures, joined by 60 years of friendship. Discover the beauty of the… Other Free",
+      "period": "Dec 14, 2026 - Dec 15, 2026",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/kebaya-kimono-threads-of-heritage-bridges-of-friendship/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "Les Liaisons Dangereuses ​(Screening)",
+      "category": "Event",
+      "overview": "★★★★ ‘Lesley Manville is characteristically brilliant. ’ – Independent",
+      "period": "6 Dec 2026",
+      "time": "2:00 PM",
+      "venue": "Singtel Waterfront Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/national-theatre-live/2026/les-liaisons-dangereuses-screening",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "From $24",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "Life of Pi (Encore Screening)",
+      "category": "Event",
+      "overview": "★★★★★ ‘It will make you believe in theatre. A triumph.’ – Sunday Times",
+      "period": "5 Dec 2026",
+      "time": "2:00 PM",
+      "venue": "Singtel Waterfront Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/national-theatre-live/2026/life-of-pi-encore-screening",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "From $24",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
     },
     {
       "title": "Longing for Jiangnan",
@@ -1553,6 +1819,31 @@
         "upcoming"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "Lyla Ng 黄姿宁",
+      "category": "Event",
+      "overview": "Settle in for an intimate set from 13-year-old Singapore singer-songwriter and multi-instrumentalist Lyla Ng. Lyla will perform a selection of her original songs, including tracks from her 2026 EP I Hope We’ll Be Alright , alongside familiar pop and rock favourites. Her music draws from a wide range of influences, from Billie Eilish and Ed Sheeran to BLACKPINK, Foo Fighters and Guns N’ Roses. A natural performer who began busking at the age of nine, Lyla sings and plays piano, guitar, drums and bass. She has performed at major Singapore events and venues, and represented Singapore internationally as a Gibson G3 artist.",
+      "period": "13 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/lyla-ng",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
     },
     {
       "title": "Meet the Official Santa Claus of Finland!",
@@ -1769,6 +2060,56 @@
       "date_added": "2026-10-30"
     },
     {
+      "title": "Siya Vermani ft. friends",
+      "category": "Event",
+      "overview": "Join Siya and friends for an intimate acoustic set that brings together festive favourites, pop anthems and original music. From the warmth of seasonal classics to the popular melodies of artists like Olivia Rodrigo, Ariana Grande and Sabrina Carpenter, the set swings between familiar and introspective. Drawing from indie, rock, pop and folk influences, Siya’s original songs explore the art of making small feelings sound enormous, weaving heartfelt storytelling with cinematic soundscapes. Expect a performance that moves between softness and intensity, inviting audiences to feel deeply and hopefully leave a little more alive.",
+      "period": "10 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/siya-vermani-ft-friends",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "Soul By The Bay",
+      "category": "Event",
+      "overview": "Get ready for an unforgettable night of high-octane energy with The Souls of Singapore!",
+      "period": "13 Dec 2026",
+      "time": "7:15 pm, 8:30 pm",
+      "venue": "DBS Foundation Outdoor Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/soul-by-the-bay",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
       "title": "Stay With Me - MengFM 30th Anniversary Concert",
       "category": "Event",
       "overview": "MengFM commemorates the 30th year of their musical journey!",
@@ -1791,6 +2132,54 @@
         "upcoming"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "T.I.D.E [ii]",
+      "category": "Event",
+      "overview": "After a year of venturing into their individual musical journeys, OZIRAY are making their comeback for T.I.D.E [ii] . This second chapter takes the energy and identity of their first T.I.D.E live set in 2025 and pushes it forward, incorporating new sounds, techniques, influences and ideas gathered along the way.",
+      "period": "12 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/tide-ii",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
+      "title": "The Plantsman's Fair",
+      "period": "5 Dec 2026",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/the-plantsmans-fair.html",
+      "overview": "Discover a selection of plants grown and cared for by our horticulturists at The Plantsman’s Fair. Find a new favourite or a living Christmas gift, and pick up plant care tips from our experts.",
+      "time": "10.00am - 5.00pm",
+      "venue": "Ficus Room @ Active Garden",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
     },
     {
       "title": "THEY SAY",
@@ -1839,6 +2228,31 @@
         "upcoming"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "unplugged",
+      "category": "Event",
+      "overview": "Jean Seizure returns to where it all began: her voice, an intimate audience, and two friends on guitar and percussion. Rooted in indie and acoustic folk, this stripped-back set brings old originals like Night and I Know with brand-new songs never heard before. She’ll also be paying tribute to the local scene with covers of tunes by Singaporean musicians, reimagined in her own gentle style. Expect quiet moments, warm storytelling, and a few first-time listens. Whether you’ve followed Jean for years or are new to her, come settle in and hear these songs the way they were meant to be heard.",
+      "period": "9 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/unplugged",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
     },
     {
       "title": "Voices Lounge: Musical Theatre Night Out! with A Spoonful of Theatre",
@@ -1915,6 +2329,31 @@
       "date_added": "2026-11-26"
     },
     {
+      "title": "Yesterday’s Gold, Tomorrow’s Dreams",
+      "category": "Event",
+      "overview": "Journey through the golden decades of the 1950s to the 1980s with The Good Times Revue!",
+      "period": "11 Dec 2026",
+      "time": "7:15 pm, 8:30 pm",
+      "venue": "DBS Foundation Outdoor Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/yesterdays-gold-tomorrows-dreams",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
       "title": "Yesterday’s Legends to Tomorrow’s Stars",
       "category": "Event",
       "overview": "Celebrating the legacy of musical theatre and the artists who continue to shape its future, Yesterday’s Legends to Tomorrow’s Stars pays tribute to the generations of composers, lyricists, performers and storytellers who have paved the way for today’s emerging talent. From the groundbreaking genius of Stephen Sondheim to the unmistakable songwriting and performance excellence of Dolly Parton, this showcase honors the diverse voices, timeless stories, and musical innovations and styles that have influenced generations.",
@@ -1941,10 +2380,47 @@
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 19
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 12
+    },
+    "esplanade": {
+      "status": "fresh",
+      "count": 42,
+      "detail_errors": 0
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -1953,8 +2429,8 @@
       "name": "Singapore Chinese Cultural Centre",
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
-      "count": 18,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "count": 19,
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -1963,8 +2439,8 @@
       "name": "Gardens by the Bay",
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
-      "count": 11,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "count": 12,
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -1973,8 +2449,8 @@
       "name": "Esplanade",
       "url": "https://www.esplanade.com/whats-on",
       "status": "ok",
-      "count": 26,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "count": 42,
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -1984,7 +2460,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2014,7 +2490,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2024,7 +2500,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2034,7 +2510,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2044,7 +2520,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2054,7 +2530,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-11-30T09:55:12+08:00",
+      "last_success": "2026-12-01T17:22:37+08:00",
       "error": "",
       "needs_reader_review": false
     }
