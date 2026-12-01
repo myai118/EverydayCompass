@@ -1,11 +1,18 @@
 {
   "singapore": [
     {
+      "title": "Why is the US taking aim at Singapore's economic policies, and are its claims justified?",
+      "url": "https://www.channelnewsasia.com/singapore/us-report-tariffs-structural-excess-capacity-economic-analysis-trade-6595656",
+      "summary": "In proposing a 20 per cent tariff on Singapore’s exports, the US released a report about its structural excess capacity. Experts tell CNA why they have reservations about the claims.",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 06:00:00 +0800"
+    },
+    {
       "title": "US says Singapore can shape standard for 'trusted AI data centres'",
       "url": "https://www.channelnewsasia.com/world/us-singapore-ai-data-centre-standard-6595496",
       "summary": "Under Secretary of State for Economic Affairs Jacob Helberg said that the US was \"very impressed\" with Singapore's cooperation with the new export control rules.",
       "source": "CNA",
-      "published": "Tue, 01 Dec 2026 16:54:23 +0800"
+      "published": "Tue, 01 Dec 2026 16:54:00 +0800"
     },
     {
       "title": "Couple sentenced to jail for organising over 600 mahjong games; earned S$31,000 in hosting fees",
@@ -37,7 +44,7 @@
     },
     {
       "title": "Radio DJ Jean Danker releases first-ever single, a Christmas song with a message for those spending the holidays alone",
-      "url": "https://www.channelnewsasia.com/entertainment/jean-danker-first-single-christmas-song-2026-6594996",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/jean-danker-first-single-christmas-song-2026-6594996",
       "summary": "The Class 95 DJ makes her singing debut with What Is A Merry Christmas?, an original song about reaching out to people who may be spending the festive season alone.",
       "source": "CNA",
       "published": "Tue, 01 Dec 2026 12:15:00 +0800"
@@ -50,23 +57,23 @@
       "published": "Tue, 01 Dec 2026 11:24:00 +0800"
     },
     {
-      "title": "CNA Now: China's Xi, North Korea's Kim hold talks in Beijing, plus other news as it happens",
+      "title": "CNA Now: Thundery showers expected on most days in the first two weeks of December, plus other news as it happened",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-1-live-blog-6593571",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
       "published": "Tue, 01 Dec 2026 09:04:00 +0800"
     },
     {
-      "title": "New Punggol football stadium could host SPL matches from 2027/28 season, become home ground for one club",
-      "url": "https://www.channelnewsasia.com/singapore/punggol-stadium-football-association-singapore-sports-6591911",
-      "summary": "Singapore Premier League matches are currently played at four venues, each shared by two teams. Former players and observers tell CNA that having a home ground of one's own is about more than space.",
+      "title": "Commentary: Europe’s supermarket fridge cyberattacks hold lessons for Singapore",
+      "url": "https://www.channelnewsasia.com/commentary/supermarket-fridge-europe-cyberattack-singapore-food-security-6592366",
+      "summary": "The latest cyberattacks on supermarket fridges in Europe suggest that food security should be more integrated into Singapore’s national cybersecurity framework, says RSIS’ Kayven Tan.",
       "source": "CNA",
       "published": "Tue, 01 Dec 2026 06:00:00 +0800"
     },
     {
-      "title": "Commentary: Europe’s supermarket fridge cyberattacks hold lessons for Singapore",
-      "url": "https://www.channelnewsasia.com/commentary/supermarket-fridge-europe-cyberattack-singapore-food-security-6592366",
-      "summary": "The latest cyberattacks on supermarket fridges in Europe suggest that food security should be more integrated into Singapore’s national cybersecurity framework, says RSIS’ Kayven Tan.",
+      "title": "New Punggol football stadium could host SPL matches from 2027/28 season, become home ground for one club",
+      "url": "https://www.channelnewsasia.com/singapore/punggol-stadium-football-association-singapore-sports-6591911",
+      "summary": "Singapore Premier League matches are currently played at four venues, each shared by two teams. Former players and observers tell CNA that having a home ground of one's own is about more than space.",
       "source": "CNA",
       "published": "Tue, 01 Dec 2026 06:00:00 +0800"
     },
@@ -97,16 +104,79 @@
       "summary": "Vendors say nostalgia, social media and a craving for something physical are pulling in youth and families.",
       "source": "CNA",
       "published": "Mon, 30 Nov 2026 18:34:39 +0800"
-    },
-    {
-      "title": "Man gets jail for taking 203 upskirt photos of colleague he was having affair with",
-      "url": "https://www.channelnewsasia.com/singapore/manager-colleague-affair-upskirt-photos-6592386",
-      "summary": "For more than a year, the man took upskirt photos of the woman at their office, including during meetings, as well as at hawker centres and while they ran errands together.",
-      "source": "CNA",
-      "published": "Mon, 30 Nov 2026 18:07:20 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Commentary: COP31 impasse shows how climate action and cooperation must evolve",
+      "url": "https://www.channelnewsasia.com/commentary/cop31-talks-failure-change-climate-cooperation-southeast-asia-6595546",
+      "summary": "COP31’s failure does not mean the end of climate summits. Rather, it points to an inevitable change in the way climate cooperation looks like in a fractured world, says RSIS’ Pey Peili.",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+      "url": "https://www.channelnewsasia.com/world/nvidia-and-other-ai-stocks-recover-more-their-losses-wall-streets-winning-streak-hits-3-days-6597466",
+      "summary": "",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 05:55:24 +0800"
+    },
+    {
+      "title": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible",
+      "url": "https://www.channelnewsasia.com/world/antonio-guterres-un-us-iran-war-deal-6597441",
+      "summary": "",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 05:31:14 +0800"
+    },
+    {
+      "title": "Israeli fire kills five in Gaza despite deal to send in foreign peacekeepers",
+      "url": "https://www.channelnewsasia.com/world/israel-gaza-strikes-five-foreign-peacekeepers-6597311",
+      "summary": "",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 05:09:47 +0800"
+    },
+    {
+      "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism'",
+      "url": "https://www.channelnewsasia.com/world/us-senate-democrat-leadership-vote-schumer-6597186",
+      "summary": "Democrats will hold a 56-44 Senate majority, but need Republican support for most bills and lack the numbers to override US President Donald Trump’s vetoes.",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 03:08:28 +0800"
+    },
+    {
+      "title": "Michael Caine, the Cockney who conquered Hollywood, dies at 93",
+      "url": "https://www.channelnewsasia.com/world/michael-caine-british-actor-dies-age-93-6597156",
+      "summary": "The British actor was known for his famous Cockney accent and his roles in films such as The Italian Job and Batman.",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 02:46:09 +0800"
+    },
+    {
+      "title": "Russian day-time missile strikes on Kyiv kill at least five",
+      "url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-strikes-kill-five-zelenskyy-kyiv-6597116",
+      "summary": "Ukrainian President Zelenskyy said Russia launched four ballistic missiles, 36 cruise missiles and nearly 100 drones.",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 02:27:00 +0800"
+    },
+    {
+      "title": "Eisenkot vows to be Israel PM soon after coalition deals, Trump call",
+      "url": "https://www.channelnewsasia.com/world/eisenkot-israel-government-netanyahu-coalition-trump-6596901",
+      "summary": "“We are closer than ever to delivering the change that all Israelis need,” Gadi Eisenkot said.",
+      "source": "CNA",
+      "published": "Wed, 02 Dec 2026 01:39:01 +0800"
+    },
+    {
+      "title": "Nvidia's Huang insists he did nothing wrong in high-stakes Congress testimony",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-congress-testimony-nvidia-ceo-6596606",
+      "summary": "\"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" Nvidia CEO Jensen Huang said in his opening statement.",
+      "source": "CNA",
+      "published": "Tue, 01 Dec 2026 22:38:00 +0800"
+    },
+    {
+      "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+      "url": "https://www.channelnewsasia.com/world/israel-lebanon-war-crimes-un-investigation-6595631",
+      "summary": "Israel's foreign ministry has rejected the United Nations report as \"biased\" and drawing \"false conclusions\".",
+      "source": "CNA",
+      "published": "Tue, 01 Dec 2026 19:55:30 +0800"
+    },
     {
       "title": "China to send two new pandas to France in January",
       "url": "https://www.channelnewsasia.com/world/china-pandas-france-ziyu-xingyun-6595921",
@@ -133,7 +203,7 @@
       "url": "https://www.channelnewsasia.com/world/us-singapore-ai-data-centre-standard-6595496",
       "summary": "Under Secretary of State for Economic Affairs Jacob Helberg said that the US was \"very impressed\" with Singapore's cooperation with the new export control rules.",
       "source": "CNA",
-      "published": "Tue, 01 Dec 2026 16:54:23 +0800"
+      "published": "Tue, 01 Dec 2026 16:54:00 +0800"
     },
     {
       "title": "Israel's Netanyahu calls for rally as unity talks break down",
@@ -141,78 +211,8 @@
       "summary": "",
       "source": "CNA",
       "published": "Tue, 01 Dec 2026 14:10:15 +0800"
-    },
-    {
-      "title": "Duterte defence to make case at landmark ICC trial",
-      "url": "https://www.channelnewsasia.com/world/icc-trial-rodrigo-duterte-defence-war-drugs-6595191",
-      "summary": "The defence team of Rodrigo Duterte is expected to argue the killings should be tried in a domestic court.",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 12:58:04 +0800"
-    },
-    {
-      "title": "Australia imposes US$1,000 onshore visa fee to curb migration, visa overstays",
-      "url": "https://www.channelnewsasia.com/world/australia-onshore-visa-fee-curb-migration-overstays-6594821",
-      "summary": "The latest changes will affect at least nine visa categories for applicants already in Australia, including international students, partners and children of eligible Australian visa holders.",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 12:17:13 +0800"
-    },
-    {
-      "title": "Nvidia's Huang faces US Congress grilling over spy scandal",
-      "url": "https://www.channelnewsasia.com/world/nvidia-huang-us-congress-spy-scandal-6594841",
-      "summary": "Nvidia's board has said it received assurances from senior US officials that Jensen Huang's return posed no security risk, even though its own independent investigation is unfinished.",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 10:27:31 +0800"
-    },
-    {
-      "title": "L3Harris blames router 'incompatibility' in US ground stop",
-      "url": "https://www.channelnewsasia.com/business/l3harris-blames-router-incompatibility-in-us-ground-stop-6594761",
-      "summary": "",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 09:50:00 +0800"
-    },
-    {
-      "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
-      "url": "https://www.channelnewsasia.com/world/canada-detects-ai-enabled-cyber-intrusion-public-websites-6594701",
-      "summary": "Canada may temporarily take down some public web pages as a precaution to protect against such attacks while security patches are put in place, the government said.",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 09:35:00 +0800"
-    },
-    {
-      "title": "US issues advisory saying China is riskier for business",
-      "url": "https://www.channelnewsasia.com/world/trump-us-advisory-warning-china-business-risk-6594581",
-      "summary": "The new advisory cited six decrees issued by China since April that seek to govern how US companies with operations ​in China do business.",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 09:17:15 +0800"
-    },
-    {
-      "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
-      "url": "https://www.channelnewsasia.com/world/nvidia-ai-factory-israel-chips-6593686",
-      "summary": "",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 07:20:00 +0800"
-    },
-    {
-      "title": "Commentary: America’s power is eroding, one bad decision at a time",
-      "url": "https://www.channelnewsasia.com/commentary/commentary-americas-power-eroding-one-bad-decision-time-6592441",
-      "summary": "Foreigners are still investing in the United States. But the country’s economic standing is still eroding, says Christopher Smart for the New York Times.",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 05:59:00 +0800"
-    },
-    {
-      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-      "url": "https://www.channelnewsasia.com/world/wall-street-ends-up-led-rebounding-alphabet-other-ai-stocks-6593946",
-      "summary": "",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 05:54:00 +0800"
-    },
-    {
-      "title": "Rihanna talks about LA shooting and raising Black children in US during Barbados visit",
-      "url": "https://www.channelnewsasia.com/world/rihanna-singer-shooting-la-barbados-6593901",
-      "summary": "The Barbadian singer’s Los Angeles home was targeted in a shooting in March, and a 35-year-old Florida woman was arrested and charged with attempted murder.",
-      "source": "CNA",
-      "published": "Tue, 01 Dec 2026 05:30:00 +0800"
     }
   ],
-  "generated_at": "2026-12-01T19:12:24+08:00",
+  "generated_at": "2026-12-02T07:07:48+08:00",
   "test_mode": false
 }
