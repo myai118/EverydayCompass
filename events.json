@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:42:08+08:00",
+  "updated_at": "2026-12-05T10:26:01+08:00",
   "events": [
     {
       "title": "2026 Architectural Heritage Awards and Architectural Heritage Season: Exhibition",
@@ -328,6 +328,54 @@
         "ongoing"
       ],
       "date_added": "2026-11-07"
+    },
+    {
+      "title": "Choral Showcase: Harmonies for the Holidays – From Downtown to Christmas Town",
+      "category": "Event",
+      "overview": "Get ready to journey through the decades with Tanglin Club Choir and Schola Cantorum in a choral showcase that seamlessly blends iconic pop classics with timeless festive favorites.",
+      "period": "5 & 6 Dec 2026",
+      "time": "7:30 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/voices-a-festival-of-song/2026/choral-showcase-harmonies-for-the-holidays-from-downtown-to-christmas-town",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "free",
+        "ongoing"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
+      "title": "Choral Showcase: ONE Chamber Choir X The Joyful Voices",
+      "category": "Event",
+      "overview": "Experience a heartwarming musical bridge across generations at the Esplanade Concourse as ONE Chamber Choir joins hands with The Joyful Voices for a special joint performance. Celebrating unity through song, this collaboration blends youthful artistry and seasoned passion into a tapestry of rich harmonies.",
+      "period": "5 & 6 Dec 2026",
+      "time": "8:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/voices-a-festival-of-song/2026/choral-showcase-one-chamber-choir-x-the-joyful-voices",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "free",
+        "ongoing"
+      ],
+      "date_added": "2026-12-05"
     },
     {
       "title": "Choral Showcase: One Voice",
@@ -721,6 +769,30 @@
         "ongoing"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "Garden Classroom",
+      "period": "5 Dec 2026",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/garden-classroom.html",
+      "overview": "Join us for December’s Garden Classroom! Explore Christmas plants through your senses in the Learning Zone, craft a festive scrapbook card for someone special in the Creation Zone and put your eco-knowledge to the test in the Discovery Zone.",
+      "time": "2.00pm – 5.00pm",
+      "venue": "Australian Garden, Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-11-28"
     },
     {
       "title": "Gardens by the Bay Christmas Train Show",
@@ -1169,6 +1241,30 @@
       "date_added": "2026-11-09"
     },
     {
+      "title": "Meet the Official Santa Claus of Finland!",
+      "period": "5 Dec 2026",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/santa-meet-and-greet.html",
+      "overview": "Experience the magic of Christmas as Santa Claus arrives from Rovaniemi, Finland, the Official Hometown of Santa Claus! Meet Santa in person, share your Christmas wishes, and create unforgettable memories at this special Meet & Greet.",
+      "time": "Check official information",
+      "venue": "Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-11-20"
+    },
+    {
       "title": "Melodies Across Generations",
       "category": "Event",
       "overview": "“Songbird of Nanyang” Yudi Yap brings you on a nostalgic musical journey to celebrate iconic composer Yao Min’s timeless songs.",
@@ -1330,6 +1426,30 @@
       "date_added": "2026-11-07"
     },
     {
+      "title": "Only Voices",
+      "category": "Event",
+      "overview": "From Korean traditional music and K-Pop to classical, jazz and global pop, EXIT takes audiences on a musical journey using only their voices.",
+      "period": "5 & 6 Dec 2026",
+      "time": "7:30 pm, 8:45 pm",
+      "venue": "DBS Foundation Outdoor Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/voices-a-festival-of-song/2026/only-voices",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "free",
+        "ongoing"
+      ],
+      "date_added": "2026-12-05"
+    },
+    {
       "title": "PGL CS 2 Major Singapore 2026",
       "category": "Event / Exhibition",
       "overview": "25 NOV ’26 - 13 DEC ’26 PGL CS 2 Major Singapore 2026 PGL CS2 Major Singapore 2026 brings the prestigious esports tournament to Southeast Asia for the first time. Watch 32 top Counter-Strike 2 teams battle for the Major title, with the top eight competing live at the Singapore Indoor Stadium over four days.",
@@ -1381,7 +1501,7 @@
       "category": "Event",
       "overview": "Every voice has a stage, whether it's in a living-room sing-along to a choir on stage. Get crafty and capture these moments through bright, playful mini charms that celebrate all that Voices – A Festival of Song is about.",
       "period": "5 & 6 Dec 2026",
-      "time": "5:30 pm, 4:30 pm",
+      "time": "5:30 pm, 4:30 pm, 12:00 PM",
       "venue": "Esplanade Annexe Studio",
       "link": "https://www.esplanade.com/whats-on/festivals-and-series/voices-a-festival-of-song/2026/pop-up-make-your-own-shaker-keychain",
       "source_key": "esplanade",
@@ -1537,30 +1657,6 @@
         "ongoing"
       ],
       "date_added": "2026-12-03"
-    },
-    {
-      "title": "Singalong: Mando S-Pop & Xinyao",
-      "category": "Event",
-      "overview": "Get ready for a nostalgic afternoon of music, memories and heartfelt melodies!",
-      "period": "5 & 6 Dec 2026",
-      "time": "7:30 pm, 8:45 pm",
-      "venue": "DBS Foundation Outdoor Theatre at Esplanade",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/voices-a-festival-of-song/2026/sing-along-mando-s-pop-and-xinyao",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Ongoing",
-      "statusClass": "",
-      "tags": [
-        "free",
-        "ongoing"
-      ],
-      "date_added": "2026-10-30"
     },
     {
       "title": "Singapore Alcove",
@@ -1800,6 +1896,29 @@
         "ongoing"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "Songs of Journey, Songs of Home",
+      "category": "Event",
+      "overview": "“[Male Ensemble Philippines’] next-level vocal harmonies…added a powerful, resonant dimension.” – Tatler Asia",
+      "period": "5 & 6 Dec 2026",
+      "time": "7:30 pm",
+      "venue": "Esplanade Recital Studio",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/voices-a-festival-of-song/2026/songs-of-journey-songs-of-home",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "From $32",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "ongoing"
+      ],
+      "date_added": "2026-12-05"
     },
     {
       "title": "Soul By The Bay",
@@ -2061,6 +2180,30 @@
       "date_added": null
     },
     {
+      "title": "The Plantsman's Fair",
+      "period": "5 Dec 2026",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/the-plantsmans-fair.html",
+      "overview": "Discover a selection of plants grown and cared for by our horticulturists at The Plantsman’s Fair. Find a new favourite or a living Christmas gift, and pick up plant care tips from our experts.",
+      "time": "10.00am - 5.00pm",
+      "venue": "Ficus Room @ Active Garden",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-12-01"
+    },
+    {
       "title": "THEY SAY",
       "category": "Event",
       "overview": "A note went off, a note taken, leading to the next.",
@@ -2198,30 +2341,6 @@
         "ongoing"
       ],
       "date_added": "2026-12-01"
-    },
-    {
-      "title": "Voices Lounge: The Vocal Mixer 2026 with Peter Huang (MICappella) Ft. Voice Band EXIT",
-      "category": "Event",
-      "overview": "Always wanted to try a cappella or already singing with a group and keen to meet more like-minded singers?",
-      "period": "5 & 6 Dec 2026",
-      "time": "5:00 PM",
-      "venue": "Esplanade Annexe Studio",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/voices-a-festival-of-song/2026/voices-lounge-the-vocal-mixer-2026-with-peter-huang--micappella-ft-voice-band-exit",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Ongoing",
-      "statusClass": "",
-      "tags": [
-        "free",
-        "ongoing"
-      ],
-      "date_added": "2026-11-12"
     },
     {
       "title": "WENDY WANDER 2026-2027 ASIA TOUR “THE HOUSE OF”",
@@ -2409,29 +2528,6 @@
       "date_added": "2026-11-05"
     },
     {
-      "title": "Garden Classroom",
-      "period": "5 Dec 2026",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/garden-classroom.html",
-      "overview": "Join us for December’s Garden Classroom! Explore Christmas plants through your senses in the Learning Zone, craft a festive scrapbook card for someone special in the Creation Zone and put your eco-knowledge to the test in the Discovery Zone.",
-      "time": "2.00pm – 5.00pm",
-      "venue": "Australian Garden, Flower Dome",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-28"
-    },
-    {
       "title": "Get Crafty! – Christmas Typewriter Jamming by Graceful Quills",
       "period": "12 Dec - 14 Dec 2026",
       "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-christmas-typewriter-jamming-by-graceful-quills.html",
@@ -2547,29 +2643,6 @@
       "date_added": "2026-12-01"
     },
     {
-      "title": "Meet the Official Santa Claus of Finland!",
-      "period": "5 Dec 2026",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/santa-meet-and-greet.html",
-      "overview": "Experience the magic of Christmas as Santa Claus arrives from Rovaniemi, Finland, the Official Hometown of Santa Claus! Meet Santa in person, share your Christmas wishes, and create unforgettable memories at this special Meet & Greet.",
-      "time": "Check official information",
-      "venue": "Flower Dome",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-20"
-    },
-    {
       "title": "Nam Hwa Blaze: The…",
       "category": "Event / Exhibition",
       "overview": "Dec 20, 2026 - Dec 20, 2026 Singapore Chinese Cultural Centre, Level 9 Auditorium Nam Hwa Blaze: The… Nam Hwa Blaze: The Legacy in Me 2026 A new generation takes the stage to… Dance/Theatre",
@@ -2637,36 +2710,50 @@
         "upcoming"
       ],
       "date_added": null
-    },
-    {
-      "title": "The Plantsman's Fair",
-      "period": "5 Dec 2026",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/the-plantsmans-fair.html",
-      "overview": "Discover a selection of plants grown and cared for by our horticulturists at The Plantsman’s Fair. Find a new favourite or a living Christmas gift, and pick up plant care tips from our experts.",
-      "time": "10.00am - 5.00pm",
-      "venue": "Ficus Room @ Active Garden",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-12-01"
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 19
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 12
+    },
+    "esplanade": {
+      "status": "fresh",
+      "count": 58,
+      "detail_errors": 0
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2676,7 +2763,7 @@
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
       "count": 19,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2686,7 +2773,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2695,8 +2782,8 @@
       "name": "Esplanade",
       "url": "https://www.esplanade.com/whats-on",
       "status": "ok",
-      "count": 56,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "count": 58,
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2706,7 +2793,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2736,7 +2823,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2746,7 +2833,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2756,7 +2843,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2766,7 +2853,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2776,7 +2863,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-04T04:32:30+08:00",
+      "last_success": "2026-12-05T10:25:19+08:00",
       "error": "",
       "needs_reader_review": false
     }
