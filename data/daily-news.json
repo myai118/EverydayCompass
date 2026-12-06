@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "Man under police probe for allegedly inserting power bank into beverage container return machine",
+      "url": "https://www.channelnewsasia.com/singapore/bcrs-nea-beverage-container-return-machine-mischief-power-bank-6607591",
+      "summary": "The incident took place at the void deck of Block 228 Bukit Batok Central on Dec 1, causing the machine to jam and become damaged.",
+      "source": "CNA",
+      "published": "Sun, 06 Dec 2026 14:46:00 +0800"
+    },
+    {
       "title": "Runner's disqualification from national half marathon sparks controversy over competition rules",
       "url": "https://www.channelnewsasia.com/singapore/singapore-athletics-disqualification-athlete-half-run-marathon-6606881",
       "summary": "Cloey Wong was disqualified after allegedly taking another runner's drink, raising questions over whether she should have been given a warning instead.",
@@ -8,9 +15,9 @@
       "published": "Sun, 06 Dec 2026 09:56:16 +0800"
     },
     {
-      "title": "Standard Chartered Singapore's online and mobile banking services remain unavailable amid disruption",
+      "title": "Standard Chartered Singapore's online and mobile banking services being progressively restored after disruption",
       "url": "https://www.channelnewsasia.com/singapore/standard-chartered-bank-singapore-digital-services-down-6607326",
-      "summary": "The bank said it was working to restore its digital banking services as soon as possible, while customers could continue using alternative banking channels.",
+      "summary": "Alternative banking channels, including contact centres, automated banking services and bank branches, remain available, Standard Chartered Singapore said.",
       "source": "CNA",
       "published": "Sun, 06 Dec 2026 08:23:00 +0800"
     },
@@ -33,7 +40,7 @@
       "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
       "summary": "The suspension has left Instarem users unable to access their accounts, make transfers or use their Amaze travel cards.",
       "source": "CNA",
-      "published": "Sat, 05 Dec 2026 20:11:06 +0800"
+      "published": "Sat, 05 Dec 2026 20:11:00 +0800"
     },
     {
       "title": "New 2km Clementi Nature Trail completes recreational loop that includes part of Rail Corridor",
@@ -97,16 +104,16 @@
       "summary": "A violin performance for newlyweds, a personalised birthday feast and hands-on cooking workshops – Singapore’s home cooks and chefs are finding creative ways to make special occasions even more memorable.",
       "source": "CNA",
       "published": "Sat, 05 Dec 2026 01:37:00 +0800"
-    },
-    {
-      "title": "Singapore, Malaysia should build on 'close and enduring' ties amid global uncertainty: PM Wong",
-      "url": "https://www.channelnewsasia.com/singapore/pm-wong-anwar-ipoh-singapore-malaysia-retreat-6605516",
-      "summary": "Prime Minister Lawrence Wong said he and Malaysian Prime Minister Anwar Ibrahim were committed to deepening ties between their countries, ahead of Saturday's leaders' retreat in Ipoh.",
-      "source": "CNA",
-      "published": "Fri, 04 Dec 2026 23:46:08 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Malaysia, Qatar seeking to expand defence cooperation",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-qatar-seeking-expand-defence-cooperation-6607461",
+      "summary": "Malaysia's Deputy Prime Minister Ahmad Zahid Hamidi said areas of cooperation would include technology, training and manufacturing and a proposal to hold the inaugural meeting of the Joint Defence Cooperation Committee in Kuala Lumpur next year.",
+      "source": "CNA",
+      "published": "Sun, 06 Dec 2026 11:50:00 +0800"
+    },
     {
       "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
       "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
@@ -204,15 +211,8 @@
       "summary": "",
       "source": "CNA",
       "published": "Sat, 05 Dec 2026 07:04:25 +0800"
-    },
-    {
-      "title": "Jensen Huang scandal shows growing rift between Trump and Republicans",
-      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-trump-republicans-6606226",
-      "summary": "US President Donald Trump has repeatedly voiced his public support for the Nvidia chief executive, who faced a fierce Senate grilling on Thursday.",
-      "source": "CNA",
-      "published": "Sat, 05 Dec 2026 06:58:00 +0800"
     }
   ],
-  "generated_at": "2026-12-06T11:29:31+08:00",
+  "generated_at": "2026-12-06T15:50:47+08:00",
   "test_mode": false
 }
