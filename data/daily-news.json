@@ -1,6 +1,20 @@
 {
   "singapore": [
     {
+      "title": "Commentary: In an AI age, the class that switches AI off will still be valuable",
+      "url": "https://www.channelnewsasia.com/commentary/chatgpt-ai-impact-learning-university-education-6614061",
+      "summary": "At Harvard, students are competing for places in a “brutal” device-free humanities course. This reveals a paradox about learning in the AI age, say NIE’s Looi Chee Kit and Wong Lung Hsiang.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "title": "S$3b money laundering case: S$9.1 million spent to manage seized assets as auctions struggle to find buyers",
+      "url": "https://www.channelnewsasia.com/singapore/money-laundering-seized-assets-maintenance-cost-auctions-6609706",
+      "summary": "Three months of auctions have only yielded a handful of sales.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 06:00:00 +0800"
+    },
+    {
       "title": "Ex-EDB manager admits to retaining government documents for new job in breach of Official Secrets Act",
       "url": "https://www.channelnewsasia.com/singapore/ex-edb-manager-official-secrets-act-6616646",
       "summary": "Joshua Gei Ming An emailed 64 government documents, including meeting notes, slide decks, strategy and briefing papers to his personal email accounts in the final days of his employment at the Economic Development Board.",
@@ -64,7 +78,7 @@
       "published": "Mon, 07 Dec 2026 10:57:46 +0800"
     },
     {
-      "title": "CNA Now: Off-peak cars will no longer need red licence plates from Jan 1, plus other news as it happens",
+      "title": "CNA Now: Off-peak cars will no longer need red licence plates from Jan 1, plus other news as it happened",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-7-live-blog-peak-cars-6608336",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
@@ -90,29 +104,64 @@
       "summary": "Even if those who visit homes under renovations are motivated by nothing more than curiosity, one cannot help but question the assumption that a home undergoing renovation is somehow open for public viewing, says lawyer Gloria James.",
       "source": "CNA",
       "published": "Mon, 07 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "One block, two laundry racks: Some Choa Chu Kang residents puzzled by mix of designs in HDB upgrading scheme",
-      "url": "https://www.channelnewsasia.com/singapore/choa-chu-kang-hdb-residents-laundry-racks-home-improvement-programme-6593591",
-      "summary": "About 91,000 HDB flats have been fitted with retractable clothes drying racks to reduce safety risks posed by bamboo poles, says HDB.",
-      "source": "CNA",
-      "published": "Mon, 07 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "Singapore International Marathon organisers acknowledge room for improvement, pledge better experience in 2027",
-      "url": "https://www.channelnewsasia.com/singapore/byd-singapore-international-marathon-improvement-better-experience-6607876",
-      "summary": "The BYD Singapore International Marathon concluded on Sunday (Dec 6) amid criticism from participants over long queues to collect race packs.",
-      "source": "CNA",
-      "published": "Sun, 06 Dec 2026 21:49:00 +0800"
     }
   ],
   "world": [
     {
+      "title": "Commentary: Does the AI panic mean it’s time to stash cash under the mattress?",
+      "url": "https://www.channelnewsasia.com/commentary/ai-cyberattack-banks-consumer-protection-6610986",
+      "summary": "UK government advice to open a second bank account sees the prepper mentality move to our personal finances, says Claer Barrett for the Financial Times.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 05:59:00 +0800"
+    },
+    {
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+      "url": "https://www.channelnewsasia.com/business/wall-street-us-stocks-nvidia-ai-tesla-6618636",
+      "summary": "\"Today we're getting certainly a double whammy,\" said one analyst, pointing to the selloff in Tesla as well as Nvidia, which has provided financing to many companies in the AI space.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 05:47:00 +0800"
+    },
+    {
+      "title": "Trump plans to use money from TikTok settlement to fund giant arch",
+      "url": "https://www.channelnewsasia.com/world/trump-tiktok-settlement-washington-arch-build-6618541",
+      "summary": "US President Donald Trump plans to use US$300 million from TikTok's government settlement to fund the construction of a new arch in Washington.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 04:03:00 +0800"
+    },
+    {
+      "title": "Belgium police launch hunt for woman who escaped prison disguised as daughter",
+      "url": "https://www.channelnewsasia.com/world/murderer-escape-swap-clothes-daughter-lancini-manhunt-6618411",
+      "summary": "Convicted murderer Jessica Lancini has escaped from a Belgian prison by swapping clothes with her teenage daughter, prompting a Europe-wide police manhunt.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 02:51:00 +0800"
+    },
+    {
+      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
+      "url": "https://www.channelnewsasia.com/world/tesla-spacex-elon-musk-merger-ends-6618256",
+      "summary": "Tesla shares fell 12 per cent after the announcement, while analysts said the company faces pressure to prove its standalone robotics and robotaxi prospects.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 01:15:00 +0800"
+    },
+    {
+      "title": "Zelenskyy says Russia 'now at its weakest on the battlefield in years'",
+      "url": "https://www.channelnewsasia.com/world/zelenskyy-russia-ukraine-uk-visit-burnham-weakest-6618186",
+      "summary": "Ukrainian President Volodymyr Zelenskyy's comments came during a surprise visit to the UK aimed at \"strengthening\" cooperation with London.",
+      "source": "CNA",
+      "published": "Tue, 08 Dec 2026 00:39:00 +0800"
+    },
+    {
       "title": "Killing of Chinese chef sparks anger in New York and Beijing",
       "url": "https://www.channelnewsasia.com/world/liang-jiecai-chinese-chef-killing-new-york-beijing-6617936",
-      "summary": "Thousands of people have marched in New York demanding that Liang Jiecai's attackers be punished, while China's foreign ministry has urged the US to prevent \"discriminatory\" acts.",
+      "summary": "The attack sparked protests by Chinese Americans in New York and drew condemnation from Beijing, which urged Washington to prevent discriminatory violence.",
       "source": "CNA",
-      "published": "Mon, 07 Dec 2026 21:55:23 +0800"
+      "published": "Mon, 07 Dec 2026 21:55:00 +0800"
+    },
+    {
+      "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented",
+      "url": "https://www.channelnewsasia.com/business/tesla-spacex-elon-musk-merger-ends-6617781",
+      "summary": "Investors are now focusing on Tesla's standalone value, while SpaceX avoids the risk of overpaying for the deal.",
+      "source": "CNA",
+      "published": "Mon, 07 Dec 2026 20:37:00 +0800"
     },
     {
       "title": "China urges US to prevent 'discriminatory' attacks after immigrant chef killed",
@@ -162,57 +211,8 @@
       "summary": "City face severe sanctions unless they overturn the ruling that they used \"sham\" contracts to manipulate their finances by over US$1.2 billion.",
       "source": "CNA",
       "published": "Mon, 07 Dec 2026 02:53:00 +0800"
-    },
-    {
-      "title": "Houthis strike skyscraper in centre of Saudi capital",
-      "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086",
-      "summary": "Yemen's Houthis struck Riyadh's Al Faisaliah Tower with a drone, causing damage but no injuries, Saudi authorities and the coalition said.",
-      "source": "CNA",
-      "published": "Mon, 07 Dec 2026 02:19:00 +0800"
-    },
-    {
-      "title": "French teens demand right to vote at 16",
-      "url": "https://www.channelnewsasia.com/world/france-teen-right-vote-election-protest-6608071",
-      "summary": "French Prime Minister Sébastien Lecornu called the debate \"noble\".",
-      "source": "CNA",
-      "published": "Mon, 07 Dec 2026 01:56:07 +0800"
-    },
-    {
-      "title": "823 migrants arrive in UK on small boats in 2026 daily record: official data",
-      "url": "https://www.channelnewsasia.com/world/uk-migration-small-boats-record-6608031",
-      "summary": "Arrivals remain down by more than a third from 2025, with 25,109 people having completed the fraught crossing so far in 2026.",
-      "source": "CNA",
-      "published": "Mon, 07 Dec 2026 01:15:32 +0800"
-    },
-    {
-      "title": "Iran says women can have motorbike licences, must wear hijabs",
-      "url": "https://www.channelnewsasia.com/world/iran-women-motorbike-licence-hijab-legal-6608001",
-      "summary": "The change comes after licences were previously only available to men, leaving women in a legal grey area where they were often held responsible for accidents even when not at fault.",
-      "source": "CNA",
-      "published": "Mon, 07 Dec 2026 00:22:00 +0800"
-    },
-    {
-      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-      "url": "https://www.channelnewsasia.com/world/israel-hamas-chief-killed-gaza-strike-6607651",
-      "summary": "Palestinian health officials said six people were killed, including two children, and 12 others injured when the strike hit an apartment building.",
-      "source": "CNA",
-      "published": "Sun, 06 Dec 2026 16:48:00 +0800"
-    },
-    {
-      "title": "Malaysia, Qatar seeking to expand defence cooperation",
-      "url": "https://www.channelnewsasia.com/asia/malaysia-qatar-seeking-expand-defence-cooperation-6607461",
-      "summary": "Malaysia's Deputy Prime Minister Ahmad Zahid Hamidi said areas of cooperation would include technology, training and manufacturing and a proposal to hold the inaugural meeting of the Joint Defence Cooperation Committee in Kuala Lumpur next year.",
-      "source": "CNA",
-      "published": "Sun, 06 Dec 2026 11:50:00 +0800"
-    },
-    {
-      "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-      "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
-      "summary": "CIA Director John Ratcliffe said that the Kremlin is poised to fight through the winter while Ukraine holds its ground.",
-      "source": "CNA",
-      "published": "Sun, 06 Dec 2026 10:27:00 +0800"
     }
   ],
-  "generated_at": "2026-12-07T23:46:08+08:00",
+  "generated_at": "2026-12-08T08:03:31+08:00",
   "test_mode": false
 }
