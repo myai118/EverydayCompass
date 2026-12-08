@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:01:14+08:00",
+  "updated_at": "2026-12-08T14:45:24+08:00",
   "events": [
     {
       "title": "2026 Architectural Heritage Awards and Architectural Heritage Season: Exhibition",
@@ -48,13 +48,13 @@
       "date_added": "2026-12-01"
     },
     {
-      "title": "An Evening of Carols with The ACJC Choir",
+      "title": "An Evening of Music, Fun & Friends",
       "category": "Event",
-      "overview": "The ACJC Choir takes you on a musical journey, blending familiar favourites with fresh contemporary works and jazz-infused arrangements of timeless classics.",
-      "period": "7 Dec 2026",
+      "overview": "An intimate, collaborative exploration of sound, An Evening of Music, Fun & Friends brings together rock, acoustic and a cappella music in a vibrant dialogue between musicians, voices and instruments.",
+      "period": "8 Dec 2026",
       "time": "6:45 pm, 7:45 pm",
       "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/an-evening-of-carols-with-the-acjc-choir",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/an-evening-of-music-fun-and-friends",
       "source_key": "esplanade",
       "source": "Esplanade",
       "why": "See the official organiser page for the latest visitor information.",
@@ -70,7 +70,7 @@
         "free",
         "ongoing"
       ],
-      "date_added": "2026-12-01"
+      "date_added": "2026-12-04"
     },
     {
       "title": "Best of Us",
@@ -420,6 +420,29 @@
         "ongoing"
       ],
       "date_added": "2026-11-03"
+    },
+    {
+      "title": "Four Classics: Recast and Retold",
+      "period": "8 December 2026 – 6 June 2027",
+      "overview": "Step into the worlds of the Four Classic Novels of Chinese literature through rare early editions and interactive digital experiences. Discover how these centuries-old stories continue to captivate imaginations and inspire reinvention.",
+      "venue": "Level 10, Gallery, National Library Building",
+      "category": "Exhibition",
+      "link": "https://exhibitions.nlb.gov.sg/current-exhibitions/#f3b4860b5d763c2956d4d62753903e1b",
+      "source_key": "nlb",
+      "source": "National Library Board",
+      "why": "See the official organiser page for the latest visitor information.",
+      "time": "Check official information",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "ongoing"
+      ],
+      "date_added": "2026-11-05"
     },
     {
       "title": "Gardens by the Bay Christmas Train Show",
@@ -1174,31 +1197,6 @@
       "date_added": null
     },
     {
-      "title": "An Evening of Music, Fun & Friends",
-      "category": "Event",
-      "overview": "An intimate, collaborative exploration of sound, An Evening of Music, Fun & Friends brings together rock, acoustic and a cappella music in a vibrant dialogue between musicians, voices and instruments.",
-      "period": "8 Dec 2026",
-      "time": "6:45 pm, 7:45 pm",
-      "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/an-evening-of-music-fun-and-friends",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "free",
-        "ongoing",
-        "upcoming"
-      ],
-      "date_added": "2026-12-04"
-    },
-    {
       "title": "ASEAN Puppetry Association 20th…",
       "category": "Event / Exhibition",
       "overview": "Dec 12, 2026 - Dec 12, 2026 Singapore Chinese Cultural Centre Recital Studio, Level 6 ASEAN Puppetry Association 20th… Presented by Singapore Chinese Cultural Centre and ASEAN Puppetry Association, the ASEAN Puppetry Association 20th… Lectures/Talks/Conference Free",
@@ -1220,6 +1218,30 @@
         "upcoming"
       ],
       "date_added": "2026-11-19"
+    },
+    {
+      "title": "Broken Social Scene",
+      "category": "Event",
+      "overview": "For many bands, there are long stretches when nothing seems to happen, at least from the outside. Years pass, the culture shifts, and the audience waits for a signal, unsure whether the silence marks exhaustion, reinvention, or simply life happening offstage.",
+      "period": "23 Mar 2027",
+      "time": "8:00 PM",
+      "venue": "Esplanade Theatre",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/mosaic-music-series/2027/broken-social-scene",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "From $67.50",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-08"
     },
     {
       "title": "BTS THE CITY Supertrees Light & Music Experience",
@@ -1339,29 +1361,6 @@
         "upcoming"
       ],
       "date_added": "2026-11-26"
-    },
-    {
-      "title": "Four Classics: Recast and Retold",
-      "period": "8 December 2026 – 6 June 2027",
-      "overview": "From epic battles and daring adventures to intimate dramas of love and loss, the Four Classic Novels of Chinese literature span extraordinary worlds and timeless human experiences. Explore rare treasures from the National Library of China, exhibited overseas for the first time, alongside interactive digital experiences and artefacts from the National Library of Singapore revealing the novels’ local connections.",
-      "venue": "Level 10, Gallery, National Library Building",
-      "category": "Exhibition",
-      "link": "https://exhibitions.nlb.gov.sg/current-exhibitions/#f3b4860b5d763c2956d4d62753903e1b",
-      "source_key": "nlb",
-      "source": "National Library Board",
-      "why": "See the official organiser page for the latest visitor information.",
-      "time": "Check official information",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-05"
     },
     {
       "title": "Get Crafty! – Christmas Typewriter Jamming by Graceful Quills",
@@ -1987,13 +1986,75 @@
         "upcoming"
       ],
       "date_added": "2026-12-01"
+    },
+    {
+      "title": "听，与你潼乐，第二篇。Tunes 2.0 with Hazel Yew",
+      "category": "Event",
+      "overview": "As the year draws to a close, join Hazel for a heartwarming musical journey through familiar favourites, nostalgic melodies and festive tunes. Spanning different genres and languages, the set brings together feel-good songs, heartfelt ballads and a sprinkle of Christmas cheer.",
+      "period": "16 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/tunes-20-with-hazel-yew",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-08"
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 18
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 10
+    },
+    "esplanade": {
+      "status": "fresh",
+      "count": 30,
+      "detail_errors": 2
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2003,7 +2064,7 @@
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
       "count": 18,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2013,7 +2074,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 10,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2022,8 +2083,8 @@
       "name": "Esplanade",
       "url": "https://www.esplanade.com/whats-on",
       "status": "ok",
-      "count": 29,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "count": 30,
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2033,7 +2094,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2063,7 +2124,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2073,7 +2134,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2083,7 +2144,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2093,7 +2154,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2103,7 +2164,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-07T09:51:38+08:00",
+      "last_success": "2026-12-08T14:44:45+08:00",
       "error": "",
       "needs_reader_review": false
     }
