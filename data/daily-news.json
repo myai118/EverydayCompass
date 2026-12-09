@@ -1,7 +1,35 @@
 {
   "singapore": [
     {
-      "title": "CNA Now: US indicts Chinese man in Nvidia chip diversion case linked to Megaspeed, plus other news as it happens",
+      "title": "Nurses beyond borders",
+      "url": "https://www.channelnewsasia.com/interactive/nurses-beyond-borders/%2E",
+      "summary": "",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 14:15:29 +0800"
+    },
+    {
+      "title": "Restaurant platform Atlas Kitchen hit by cyberattack, customers’ personal data and order details compromised",
+      "url": "https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301",
+      "summary": "Atlas Kitchen said addresses, card numbers, bank account details and passwords were not affected by the cyberattack.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 11:36:00 +0800"
+    },
+    {
+      "title": "Actor-comedian Suhaimi Yusof opens Thai fusion restaurant with live Malay music in Bras Basah",
+      "url": "https://www.channelnewsasia.com/lifestyle/dining/suhaimi-yusof-opens-thai-fusion-restaurant-6642181",
+      "summary": "The actor-comedian was supposed to be semi-retired. Instead, he has opened a 78-seat dining and live music venue in Bras Basah.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 10:16:21 +0800"
+    },
+    {
+      "title": "Wok hei noodles, pad kaprow: Michelin-starred Chef Ton's new Thai food court opens at The Centrepoint",
+      "url": "https://www.channelnewsasia.com/lifestyle/dining/chef-ton-soi-stories-thai-food-court-centrepoint-6641491",
+      "summary": "The chef behind Le Du and Nusara has brought together 11 Thai street food concepts at Soi Stories, including two popular eateries from Bangkok, with dishes starting at S$6.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 09:55:35 +0800"
+    },
+    {
+      "title": "CNA Now: Some police hotlines may be disrupted on Dec 10 and 11, plus other news as it happens",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-9-live-blog-6635751",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
@@ -22,16 +50,16 @@
       "published": "Wed, 09 Dec 2026 07:16:40 +0800"
     },
     {
-      "title": "We detected microplastics in our seafood tests. But here’s the catch",
-      "url": "https://www.channelnewsasia.com/interactive/singapore-southeast-asia-seafood-microplastics/%2E",
-      "summary": "",
+      "title": "Private-hire drivers welcome fare transparency but call for fairer platform commissions, higher earnings",
+      "url": "https://www.channelnewsasia.com/singapore/grab-zig-gojek-tada-driver-private-hire-taxi-commission-fare-earnings-6609561",
+      "summary": "After inked deals between ComfortDelGro's Zig and platform work associations, other ride-hail apps are stopping short of committing to consult drivers before platform changes.",
       "source": "CNA",
       "published": "Wed, 09 Dec 2026 06:00:00 +0800"
     },
     {
-      "title": "Private-hire drivers welcome fare transparency but call for fairer platform commissions, higher earnings",
-      "url": "https://www.channelnewsasia.com/singapore/grab-zig-gojek-tada-driver-private-hire-taxi-commission-fare-earnings-6609561",
-      "summary": "After inked deals between ComfortDelGro's Zig and platform work associations, other ride-hail apps are stopping short of committing to consult drivers before platform changes.",
+      "title": "We detected microplastics in our seafood tests. But here’s the catch",
+      "url": "https://www.channelnewsasia.com/interactive/singapore-southeast-asia-seafood-microplastics/%2E",
+      "summary": "",
       "source": "CNA",
       "published": "Wed, 09 Dec 2026 06:00:00 +0800"
     },
@@ -76,37 +104,30 @@
       "summary": "Seasoned runners questioned why EFGH National Championships third-place finisher Cloey Wong was not given a warning first when she took the wrong bottle.",
       "source": "CNA",
       "published": "Tue, 08 Dec 2026 19:12:00 +0800"
-    },
-    {
-      "title": "Man who smuggled four birds from Batam to Singapore in inner shirt pocket fined S$7,500",
-      "url": "https://www.channelnewsasia.com/singapore/man-fined-smuggling-bird-ferry-batam-6633266",
-      "summary": "Judiyanto's wife disapproved of him keeping birds at home, so he decided to bring them to Singapore but wanted to avoid the time and costs involved in quarantine.",
-      "source": "CNA",
-      "published": "Tue, 08 Dec 2026 18:56:09 +0800"
-    },
-    {
-      "title": "Changi Airport launches service allowing travellers to skip baggage collection",
-      "url": "https://www.channelnewsasia.com/singapore/changi-airport-arrive-go-baggage-luggage-delivery-hotel-6634181",
-      "summary": "The service is available to passengers arriving in Singapore between 5am and 1.30pm who are staying at selected hotels.",
-      "source": "CNA",
-      "published": "Tue, 08 Dec 2026 16:43:00 +0800"
-    },
-    {
-      "title": "DBS begins selling tokenised physical gold via its Digibank app in first for Singapore",
-      "url": "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331",
-      "summary": "The minimum purchase is 1g, with additional amounts available in increments of 0.01g.",
-      "source": "CNA",
-      "published": "Tue, 08 Dec 2026 15:05:00 +0800"
-    },
-    {
-      "title": "Game On, Dreamers 2026: Singapore's new gaming festival brings cosplay, esports and music together",
-      "url": "https://www.channelnewsasia.com/lifestyle/living/game-dreamers-2026-festival-esports-cosplay-music-6608446",
-      "summary": "The three-day festival, held at Marina Bay Sands from Friday (Dec 11) to Sunday, will feature immersive gaming worlds, playable demos of upcoming Capcom titles, cosplay competitions, arcade games and even a rave.",
-      "source": "CNA",
-      "published": "Tue, 08 Dec 2026 14:46:47 +0800"
     }
   ],
   "world": [
+    {
+      "title": "High Court lashes 'unlawful' New Zealand climate plan",
+      "url": "https://www.channelnewsasia.com/world/high-court-new-zealand-climate-plan-6645621",
+      "summary": "Environmental group Lawyers for Climate Action had earlier challenged the plan, saying that New Zealand relied too heavily on unreliable offset measures like planting trees, rather than forcing polluters to bring down emissions.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 13:58:55 +0800"
+    },
+    {
+      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+      "url": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
+      "summary": "It marks the third time a building in Riyadh's busy central Olaya district has been hit in less than a week.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 10:52:19 +0800"
+    },
+    {
+      "title": "New York boosts National Guard, police presence on subway after teens charged in killing",
+      "url": "https://www.channelnewsasia.com/world/new-york-police-presence-subway-teens-charged-killing-chinese-chef-jacky-jie-6642151",
+      "summary": "New York is stepping up security across its subway network after the fatal beating of a Chinese immigrant chef sparked public outrage and calls for tougher laws.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 10:44:00 +0800"
+    },
     {
       "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
       "url": "https://www.channelnewsasia.com/world/us-senate-ocasio-cortez-aoc-democrats-presidential-field-6642166",
@@ -116,7 +137,7 @@
     },
     {
       "title": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed",
-      "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001",
+      "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001",
       "summary": "Shuwei \"Sam\" Shao has been accused of coordinating the shipment of Nvidia GPUs to China and using his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.",
       "source": "CNA",
       "published": "Wed, 09 Dec 2026 06:58:00 +0800"
@@ -138,7 +159,7 @@
     {
       "title": "Bessent threatens 'devastating' US response if Iran attacks its forces, allies",
       "url": "https://www.channelnewsasia.com/world/bessent-threatens-devastating-us-response-if-iran-attacks-its-forces-allies-6641876",
-      "summary": "“If the Iranians want to lash out at our US forces or our allies, that will be met with a devastating response,” US Treasury Scott Bessent said.",
+      "summary": "“If the Iranians want to lash out at our US forces or our allies, that will be met with a devastating response,” US Treasury Secretary Scott Bessent said.",
       "source": "CNA",
       "published": "Wed, 09 Dec 2026 05:51:00 +0800"
     },
@@ -190,29 +211,8 @@
       "summary": "",
       "source": "CNA",
       "published": "Wed, 09 Dec 2026 00:39:00 +0800"
-    },
-    {
-      "title": "'We hold steady': Singapore and Oman do not pivot foreign policies under pressure, says Tharman",
-      "url": "https://www.channelnewsasia.com/world/tharman-shanmugaratnam-oman-bilateral-relations-6640371",
-      "summary": "He added that the trust that Singapore and Oman have earned was a very valuable asset, particularly for small countries.",
-      "source": "CNA",
-      "published": "Tue, 08 Dec 2026 23:15:00 +0800"
-    },
-    {
-      "title": "Macron presses major nuclear power expansion for France",
-      "url": "https://www.channelnewsasia.com/world/france-macron-nuclear-power-expansion-6640451",
-      "summary": "The programme marks a return to nuclear expansion for France, one of the world's leading civil nuclear powers.",
-      "source": "CNA",
-      "published": "Tue, 08 Dec 2026 22:29:46 +0800"
-    },
-    {
-      "title": "Thai teenager's father appeals for justice in Pattaya murder case against Australian",
-      "url": "https://www.channelnewsasia.com/asia/thailand-pattaya-suitcase-murder-teenager-father-appeal-6635076",
-      "summary": "The 17-year-old's body was found in a suitcase in Pattaya in June. Thai police detained Australian suspect Simon Peter Carman as he prepared to fly out of the country.",
-      "source": "CNA",
-      "published": "Tue, 08 Dec 2026 21:06:21 +0800"
     }
   ],
-  "generated_at": "2026-12-09T09:48:48+08:00",
+  "generated_at": "2026-12-09T15:09:17+08:00",
   "test_mode": false
 }
