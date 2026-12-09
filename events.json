@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:54:08+08:00",
+  "updated_at": "2026-12-09T12:46:29+08:00",
   "events": [
     {
       "title": "2026 Architectural Heritage Awards and Architectural Heritage Season: Exhibition",
@@ -46,31 +46,6 @@
         "ongoing"
       ],
       "date_added": "2026-12-01"
-    },
-    {
-      "title": "An Evening of Music, Fun & Friends",
-      "category": "Event",
-      "overview": "An intimate, collaborative exploration of sound, An Evening of Music, Fun & Friends brings together rock, acoustic and a cappella music in a vibrant dialogue between musicians, voices and instruments.",
-      "period": "8 Dec 2026",
-      "time": "6:45 pm, 7:45 pm",
-      "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/an-evening-of-music-fun-and-friends",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "tags": [
-        "ending",
-        "free",
-        "ongoing"
-      ],
-      "date_added": "2026-12-04"
     },
     {
       "title": "Best of Us",
@@ -818,6 +793,30 @@
       "date_added": "2026-11-18"
     },
     {
+      "title": "Siaw-Tao’s 56th Anniversary Exhibition",
+      "category": "Event / Exhibition",
+      "overview": "Dec 09, 2026 - Dec 13, 2026 新加坡华族文化中心七楼多功能礼堂 Siaw-Tao’s 56th Anniversary Exhibition The 56th Anniversary Exhibition of Siaw-Tao Seal Carving, Calligraphy and Painting Society is a showcase… Exhibition Free",
+      "period": "Dec 09, 2026 - Dec 13, 2026",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/siaw-taos-56th-anniversary-exhibition/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": null
+    },
+    {
       "title": "Singapore Alcove",
       "period": "Permanent",
       "overview": "Step into Singapore Alcove, where the Singapore Collection is seamlessly integrated within thematic exhibits on our heritage and literature.",
@@ -1149,6 +1148,31 @@
         "ongoing"
       ],
       "date_added": "2026-11-26"
+    },
+    {
+      "title": "unplugged",
+      "category": "Event",
+      "overview": "Jean Seizure returns to where it all began: her voice, an intimate audience, and two friends on guitar and percussion. Rooted in indie and acoustic folk, this stripped-back set brings old originals like Night and I Know with brand-new songs never heard before. She’ll also be paying tribute to the local scene with covers of tunes by Singaporean musicians, reimagined in her own gentle style. Expect quiet moments, warm storytelling, and a few first-time listens. Whether you’ve followed Jean for years or are new to her, come settle in and hear these songs the way they were meant to be heard.",
+      "period": "9 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/unplugged",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "free",
+        "ongoing"
+      ],
+      "date_added": "2026-12-01"
     },
     {
       "title": "Yuja Wang Piano Recital",
@@ -1530,6 +1554,31 @@
       "date_added": "2026-11-26"
     },
     {
+      "title": "Love, Longing & Lullabies",
+      "category": "Event",
+      "overview": "Join the Alouette Ensemble for an evening of lyrical melodies and expressive harmonies, featuring Romantic works by Ralph Vaughan Williams and Johannes Brahms. The programme includes selected songs from Vaughan Williams’ Songs of Travel , his Romance for Viola and Piano , and Brahms’ Two Songs, Op. 91 .",
+      "period": "17 Dec 2026",
+      "time": "6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/love-longing-and-lullabies",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-09"
+    },
+    {
       "title": "Lyla Ng 黄姿宁",
       "category": "Event",
       "overview": "Settle in for an intimate set from 13-year-old Singapore singer-songwriter and multi-instrumentalist Lyla Ng. Lyla will perform a selection of her original songs, including tracks from her 2026 EP I Hope We’ll Be Alright , alongside familiar pop and rock favourites. Her music draws from a wide range of influences, from Billie Eilish and Ed Sheeran to BLACKPINK, Foo Fighters and Guns N’ Roses. A natural performer who began busking at the age of nine, Lyla sings and plays piano, guitar, drums and bass. She has performed at major Singapore events and venues, and represented Singapore internationally as a Gibson G3 artist.",
@@ -1696,29 +1745,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "Siaw-Tao’s 56th Anniversary Exhibition",
-      "category": "Event / Exhibition",
-      "overview": "Dec 09, 2026 - Dec 13, 2026 新加坡华族文化中心七楼多功能礼堂 Siaw-Tao’s 56th Anniversary Exhibition The 56th Anniversary Exhibition of Siaw-Tao Seal Carving, Calligraphy and Painting Society is a showcase… Exhibition Free",
-      "period": "Dec 09, 2026 - Dec 13, 2026",
-      "time": "Check official information",
-      "venue": "Singapore Chinese Cultural Centre",
-      "link": "https://singaporeccc.org.sg/events/siaw-taos-56th-anniversary-exhibition/",
-      "source_key": "sccc",
-      "source": "Singapore Chinese Cultural Centre",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": null
-    },
-    {
       "title": "Singapore Classical Guitar Community",
       "category": "Event",
       "overview": "Join the Singapore Classical Guitar Community for an evening celebrating the versatility of the guitar. Enjoy a programme of timeless classics, familiar melodies and festive favourites, performed in solo, duo and trio arrangements.",
@@ -1866,6 +1892,29 @@
       "date_added": "2026-12-06"
     },
     {
+      "title": "The Twelve (CNYFF 2027)",
+      "category": "Event / Exhibition",
+      "overview": "Jan 16, 2027 - Jan 17, 2027 SCCC Multi-Purpose Hall, Level 7 The Twelve (CNYFF 2027) Experience an immersive Chinese percussion theatre inspired by the twelve Chinese zodiac signs, where rhythm,… Other",
+      "period": "Jan 16, 2027 - Jan 17, 2027",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/the-twelve-cnyff-2027/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-09"
+    },
+    {
       "title": "THEY SAY",
       "category": "Event",
       "overview": "A note went off, a note taken, leading to the next.",
@@ -1912,31 +1961,6 @@
         "upcoming"
       ],
       "date_added": "2026-12-04"
-    },
-    {
-      "title": "unplugged",
-      "category": "Event",
-      "overview": "Jean Seizure returns to where it all began: her voice, an intimate audience, and two friends on guitar and percussion. Rooted in indie and acoustic folk, this stripped-back set brings old originals like Night and I Know with brand-new songs never heard before. She’ll also be paying tribute to the local scene with covers of tunes by Singaporean musicians, reimagined in her own gentle style. Expect quiet moments, warm storytelling, and a few first-time listens. Whether you’ve followed Jean for years or are new to her, come settle in and hear these songs the way they were meant to be heard.",
-      "period": "9 Dec 2026",
-      "time": "6:45 pm, 7:45 pm",
-      "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/unplugged",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "free",
-        "ongoing",
-        "upcoming"
-      ],
-      "date_added": "2026-12-01"
     },
     {
       "title": "WENDY WANDER 2026-2027 ASIA TOUR “THE HOUSE OF”",
@@ -2014,10 +2038,47 @@
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 19
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 10
+    },
+    "esplanade": {
+      "status": "fresh",
+      "count": 30,
+      "detail_errors": 0
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2026,8 +2087,8 @@
       "name": "Singapore Chinese Cultural Centre",
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
-      "count": 18,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "count": 19,
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2037,7 +2098,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 10,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2047,7 +2108,7 @@
       "url": "https://www.esplanade.com/whats-on",
       "status": "ok",
       "count": 30,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2057,7 +2118,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2087,7 +2148,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2097,7 +2158,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2107,7 +2168,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2117,7 +2178,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2127,7 +2188,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-08T14:44:45+08:00",
+      "last_success": "2026-12-09T12:45:37+08:00",
       "error": "",
       "needs_reader_review": false
     }
