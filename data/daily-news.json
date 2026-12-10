@@ -1,11 +1,39 @@
 {
   "singapore": [
     {
+      "title": "Friendships, fancafes, 4,500 fan packs: How BTS fans are welcoming the K-pop superstars to Singapore",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-arirang-army-bora-dot-fan-community-6614281",
+      "summary": "Ahead of BTS' concerts in Singapore, local ARMY community The Bora Dot is organising fancafes, a stamp rally, and several BTS-inspired activities. CNA Lifestyle meets the fans behind the celebrations.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 07:31:00 +0800"
+    },
+    {
+      "title": "Commentary: ‘Harvest now, decrypt later’? Much of stolen data is already readable",
+      "url": "https://www.channelnewsasia.com/commentary/data-breach-ai-encryption-harvest-now-decrypt-later-6653316",
+      "summary": "For all the concern about AI threats to data encryption, we should be just as concerned about past breaches of seemingly less sensitive information, says cybersecurity expert Steven Ng.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "title": "CNA Explains: What legal options do landlords have when tenants refuse to pay rent or move out?",
+      "url": "https://www.channelnewsasia.com/singapore/explains-rent-tenant-arrears-landlords-law-6653206",
+      "summary": "Landlords have various legal avenues to recover unpaid rent and regain possession of their properties, but obtaining a judgment does not necessarily guarantee that they will get their money back.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "title": "Chinese national in US chip case once led Singapore firm that helped businesses ease chip bottlenecks",
+      "url": "https://www.channelnewsasia.com/singapore/china-us-nvidia-chip-export-singapore-6658901",
+      "summary": "Checks by CNA found that electrical components wholesaler Lettall Holding (Singapore) is owned by Chinese firm Jiangsu Lettall Electronic, which has ties to another firm associated with former Megaspeed executive Alice Huang.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 22:52:00 +0800"
+    },
+    {
       "title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
       "url": "https://www.channelnewsasia.com/singapore/woman-massage-sexual-services-colleagues-lingerie-photos-jail-fine-6654236",
       "summary": "Lin also operated several massage establishments without valid licences, with the police uncovering offences at six outlets between March 2025 and May 2026.",
       "source": "CNA",
-      "published": "Wed, 09 Dec 2026 21:28:50 +0800"
+      "published": "Wed, 09 Dec 2026 21:28:00 +0800"
     },
     {
       "title": "Komala’s Foods & Services central kitchen suspended over severe pest infestation",
@@ -76,37 +104,93 @@
       "summary": "The chef behind Le Du and Nusara has brought together 11 Thai street food concepts at Soi Stories, including two popular eateries from Bangkok, with dishes starting at S$6.",
       "source": "CNA",
       "published": "Wed, 09 Dec 2026 09:55:35 +0800"
-    },
-    {
-      "title": "CNA Now: Some police hotlines may be disrupted on Dec 10 and 11, plus other news as it happens",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-9-live-blog-6635751",
-      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 09:09:00 +0800"
-    },
-    {
-      "title": "Historic Corner House at Botanic Gardens reopens as a casual bistro by former PS Cafe co-founder",
-      "url": "https://www.channelnewsasia.com/lifestyle/dining/1910-bistro-corner-house-botanic-gardens-6611271",
-      "summary": "Peter Teo’s 1910 Bistro at Botanic Gardens’ historic Corner House serves Asian comfort food and Western bistro classics, from lobster noodles and beef hor fun to burgers, cocktails and boozy sugee cake.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 07:20:14 +0800"
-    },
-    {
-      "title": "After a painful divorce, this mum of five children with autism rebuilt her life and found love again",
-      "url": "https://www.channelnewsasia.com/lifestyle/women/mum-raising-five-children-autism-6594986",
-      "summary": "From juggling multiple jobs to navigating her children's different needs, 45-year-old Juanna Johari shares the challenges and joys of raising five children with autism – and how it has brought her family closer.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 07:16:00 +0800"
-    },
-    {
-      "title": "Private-hire drivers welcome fare transparency but call for fairer platform commissions, higher earnings",
-      "url": "https://www.channelnewsasia.com/singapore/grab-zig-gojek-tada-driver-private-hire-taxi-commission-fare-earnings-6609561",
-      "summary": "After inked deals between ComfortDelGro's Zig and platform work associations, other ride-hail apps are stopping short of committing to consult drivers before platform changes.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 06:00:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Australia calls for global response to wave of AI-fuelled hacks",
+      "url": "https://www.channelnewsasia.com/world/australia-global-response-wave-ai-fuelled-hacks-6660341",
+      "summary": "",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 07:56:00 +0800"
+    },
+    {
+      "title": "Nvidia CEO Huang's salary cut to US$1 a year",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-salary-cut-6660286",
+      "summary": "Huang's major cut in compensation comes after his return as leader of the AI chip company following the disclosure of his affair with a woman believed by US intelligence to be a Chinese spy.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 07:22:00 +0800"
+    },
+    {
+      "title": "Commentary: Daily Nvidia revelations expose Jensen Huang’s deep failure",
+      "url": "https://www.channelnewsasia.com/commentary/nvidia-jensen-huang-senate-hearing-company-future-6650181",
+      "summary": "With each passing day, the picture emerging of Nvidia is one that makes its CEO look dangerously incompetent, says Dave Lee for Bloomberg Opinion.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 05:59:00 +0800"
+    },
+    {
+      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
+      "summary": "Federal Reserve Chair Kevin Warsh said \"inflation is too high\" but added that he does not believe the situation is getting worse.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 05:49:00 +0800"
+    },
+    {
+      "title": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
+      "url": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
+      "summary": "US Secretary of State Marco Rubio's comments came after Ukrainian President Volodymyr Zelenskyy questioned why Ukraine was not invited to the G20 summit, while Russia will send its foreign minister.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 05:30:00 +0800"
+    },
+    {
+      "title": "UK prosecutors charge Andrew Tate with sexual acts with underage girl",
+      "url": "https://www.channelnewsasia.com/world/andrew-tate-brothers-uk-charge-sexual-offences-6660001",
+      "summary": "Andrew Tate and his brother Tristan are currently in US custody and face an extradition hearing in Florida on Jan 14, 2027.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 04:40:00 +0800"
+    },
+    {
+      "title": "US Fed raises interest rates despite extraordinary Trump pressure",
+      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
+      "summary": "The US Federal Reserve raised interest rates by 0.25 percentage points to 4.00-4.25 per cent to control rising inflation, despite US President Donald Trump's pressure to lower them.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 03:25:00 +0800"
+    },
+    {
+      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
+      "url": "https://www.channelnewsasia.com/world/putin-russia-ukraine-regions-war-take-cia-6659816",
+      "summary": "",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 02:35:00 +0800"
+    },
+    {
+      "title": "Greenland awaits US plans for new military bases: PM",
+      "url": "https://www.channelnewsasia.com/world/greenland-us-military-bases-denmark-deal-6659646",
+      "summary": "The two planned US military bases will be located in southern and eastern Greenland, with discussions ongoing between Greenland, Denmark and the US.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 02:25:00 +0800"
+    },
+    {
+      "title": "EU to ban cage farming for hens, culling of chicks",
+      "url": "https://www.channelnewsasia.com/world/hen-cage-farming-eu-ban-chick-culling-6659206",
+      "summary": "Over 143 million laying hens are currently kept in cages across the EU, with proposed legislation introducing a 12-year transition period to phase out cage farming.",
+      "source": "CNA",
+      "published": "Thu, 10 Dec 2026 01:02:00 +0800"
+    },
+    {
+      "title": "EU unveils tools to fight back in case of China trade war",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736",
+      "summary": "The proposal does not target China directly, but before the official announcement Beijing vowed to protect its interests.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 22:06:14 +0800"
+    },
+    {
+      "title": "Australian bank confirms cyberattack, as supermarkets also fight hack",
+      "url": "https://www.channelnewsasia.com/world/australia-bank-cyberattack-supermarkets-woolworths-6656521",
+      "summary": "The National Australia Bank said its internet banking was taken down for hours, as a separate cyberattack on the nation's biggest grocer Woolworths extended into a second day.",
+      "source": "CNA",
+      "published": "Wed, 09 Dec 2026 21:28:00 +0800"
+    },
     {
       "title": "Australia hits TikTok with first fine over social media ban",
       "url": "https://www.channelnewsasia.com/world/australia-fine-tiktok-social-media-ban-6653726",
@@ -127,92 +211,8 @@
       "summary": "North Korea fired multiple short-range ballistic missiles into the East Sea, prompting an emergency security meeting in Seoul.",
       "source": "CNA",
       "published": "Wed, 09 Dec 2026 16:31:00 +0800"
-    },
-    {
-      "title": "US Fed expected to raise rates in battle against sustained inflation",
-      "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
-      "summary": "Stubborn inflation and strong growth put the Federal Reserve on track to raise US interest rates by 25 basis points on Wednesday.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 15:31:00 +0800"
-    },
-    {
-      "title": "UK launches cybersecurity plan as AI risks grow",
-      "url": "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531",
-      "summary": "A spate of ransomware attacks on businesses and public services in recent years has seen the British Library and Royal Mail targeted, with many others believed to have gone unreported.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 15:25:12 +0800"
-    },
-    {
-      "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era",
-      "url": "https://www.channelnewsasia.com/business/music-streaming-spotify-cuts-jobs-6647791",
-      "summary": "Spotify warned of more changes next year that could potentially affect 250 roles.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 15:21:00 +0800"
-    },
-    {
-      "title": "High Court lashes 'unlawful' New Zealand climate plan",
-      "url": "https://www.channelnewsasia.com/world/high-court-new-zealand-climate-plan-6645621",
-      "summary": "Environmental group Lawyers for Climate Action had earlier challenged the plan, saying that New Zealand relied too heavily on unreliable offset measures like planting trees, rather than forcing polluters to bring down emissions.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 13:58:55 +0800"
-    },
-    {
-      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-      "url": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
-      "summary": "It marks the third time a building in Riyadh's busy central Olaya district has been hit in less than a week.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 10:52:00 +0800"
-    },
-    {
-      "title": "New York boosts National Guard, police presence on subway after teens charged in killing",
-      "url": "https://www.channelnewsasia.com/world/new-york-police-presence-subway-teens-charged-killing-chinese-chef-jacky-jie-6642151",
-      "summary": "New York is stepping up security across its subway network after the fatal beating of a Chinese immigrant chef sparked public outrage and calls for tougher laws.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 10:44:00 +0800"
-    },
-    {
-      "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
-      "url": "https://www.channelnewsasia.com/world/us-senate-ocasio-cortez-aoc-democrats-presidential-field-6642166",
-      "summary": "",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 08:51:09 +0800"
-    },
-    {
-      "title": "Australia's social media ban turns one, but most teens are still online",
-      "url": "https://www.channelnewsasia.com/world/australia-teenager-social-media-ban-anniversary-6642111",
-      "summary": "The Australian government has accused major social media platforms, which opposed the law when it was proposed, of slow-walking compliance to dissuade other jurisdictions.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 08:05:00 +0800"
-    },
-    {
-      "title": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed",
-      "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001",
-      "summary": "\"Sam\" Shao Shuwei has been accused of coordinating the shipment of Nvidia GPUs to China and using his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 06:58:00 +0800"
-    },
-    {
-      "title": "Commentary: US stock markets move towards around-the-clock trading - is that a good thing?",
-      "url": "https://www.channelnewsasia.com/commentary/wall-street-nasdaq-us-stock-markets-23-hour-trading-6634796",
-      "summary": "While extended trading hours offer benefits for investors and their activities, it can come with a downside, says this finance professor.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "Commentary: Using knives, walking to school alone - how the Swiss teach 4-year-olds to be independent",
-      "url": "https://www.channelnewsasia.com/commentary/children-preschool-raising-independent-confident-kids-switzerland-6635246",
-      "summary": "The Swiss system reflects a philosophy that prizes independence and practical skills and that emphasis continues beyond kindergarten, says the Financial Times’ Mercedes Ruehl.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 05:59:00 +0800"
-    },
-    {
-      "title": "Bessent threatens 'devastating' US response if Iran attacks its forces, allies",
-      "url": "https://www.channelnewsasia.com/world/bessent-threatens-devastating-us-response-if-iran-attacks-its-forces-allies-6641876",
-      "summary": "“If the Iranians want to lash out at our US forces or our allies, that will be met with a devastating response,” US Treasury Secretary Scott Bessent said.",
-      "source": "CNA",
-      "published": "Wed, 09 Dec 2026 05:51:00 +0800"
     }
   ],
-  "generated_at": "2026-12-09T21:45:11+08:00",
+  "generated_at": "2026-12-10T09:07:27+08:00",
   "test_mode": false
 }
