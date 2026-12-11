@@ -1,29 +1,6 @@
 {
-  "updated_at": "2026-12-10T16:58:55+08:00",
+  "updated_at": "2026-12-11T18:12:07+08:00",
   "events": [
-    {
-      "title": "2026 Architectural Heritage Awards and Architectural Heritage Season: Exhibition",
-      "overview": "Learn more about this year’s Architectural Heritage Award (AHA) winners and the catch the URA-NTU short films alongside buildings newly-gazetted for conservation. Come discover the stories behind these remarkable spaces and the efforts that go into restoring them.",
-      "period": "10 November 2026 - 31 December 2026",
-      "category": "Event / Exhibition",
-      "link": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/aha-ahs-exhibition/",
-      "source_key": "ura",
-      "source": "Urban Redevelopment Authority",
-      "why": "See the official organiser page for the latest visitor information.",
-      "time": "Check official information",
-      "venue": "Urban Redevelopment Authority",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
-      "tags": [
-        "ongoing"
-      ],
-      "date_added": "2026-11-10"
-    },
     {
       "title": "A Spellbinding Christmas at Wisma Atria",
       "category": "Event / Exhibition",
@@ -69,6 +46,29 @@
         "ongoing"
       ],
       "date_added": "2026-12-01"
+    },
+    {
+      "title": "Between Line & Form II (A Singapore Architecture Collection Exhibition)",
+      "overview": "Discover how architectural ideas take shape through over 40 years of hand-drawn sketches by Singapore architect Rene Tan of RT+Q Architects.",
+      "period": "11 December 2026 to 26 February 2027",
+      "category": "Event / Exhibition",
+      "link": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/between-line-form-ii-singapore-architecture-collection-exhibition/",
+      "source_key": "ura",
+      "source": "Urban Redevelopment Authority",
+      "why": "See the official organiser page for the latest visitor information.",
+      "time": "Check official information",
+      "venue": "Urban Redevelopment Authority",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "ongoing"
+      ],
+      "date_added": "2026-12-11"
     },
     {
       "title": "Bit Bit Forest Mid-Autumn Light Up!",
@@ -745,6 +745,29 @@
         "ongoing"
       ],
       "date_added": "2026-11-18"
+    },
+    {
+      "title": "Prehistoric Planet: Discovering Dinosaurs",
+      "period": "11 Dec 2026 - 30 Jun 2027",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/prehistoric-planet-discovering-dinosaurs.html",
+      "overview": "Journey into the prehistoric world in a 360° immersive experience inspired by Apple TV’s Emmy-nominated Prehistoric Planet. Come face to face with life-sized dinosaurs and explore ancient landscapes, from vast deserts to mysterious ocean depths.",
+      "time": "Mon–Thu: 10.00am - 7.00pm Fri–Sun & PH: 10.00am - 8.00pm",
+      "venue": "IMBA Theatre (West Lawn, beside Bayfront Plaza)",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "ongoing"
+      ],
+      "date_added": "2026-12-10"
     },
     {
       "title": "Punggol Stories",
@@ -1847,29 +1870,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "Prehistoric Planet: Discovering Dinosaurs",
-      "period": "11 Dec 2026 - 30 Jun 2027",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/prehistoric-planet-discovering-dinosaurs.html",
-      "overview": "Journey into the prehistoric world in a 360° immersive experience inspired by Apple TV’s Emmy-nominated Prehistoric Planet. Come face to face with life-sized dinosaurs and explore ancient landscapes, from vast deserts to mysterious ocean depths.",
-      "time": "Mon–Thu: 10.00am - 7.00pm Fri–Sun & PH: 10.00am - 8.00pm",
-      "venue": "IMBA Theatre (West Lawn, beside Bayfront Plaza)",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-12-10"
-    },
-    {
       "title": "puppiebelly",
       "category": "Event",
       "overview": "Discover new possibilities and take flight in an evening with rising Chinese indie musician puppiebelly and her signature laid-back “burger pop” sound.",
@@ -1938,6 +1938,31 @@
         "upcoming"
       ],
       "date_added": "2026-11-30"
+    },
+    {
+      "title": "Rock Rosettes: Rocking Out the Year",
+      "category": "Event",
+      "overview": "There is no better way to wrap up the year than through the universal language of rock and roll.",
+      "period": "31 Dec 2026",
+      "time": "7:15 pm, 8:30 pm",
+      "venue": "DBS Foundation Outdoor Theatre at Esplanade",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/rock-rosettes-rocking-out-the-year",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-11"
     },
     {
       "title": "She Says, She Says",
@@ -2012,31 +2037,6 @@
         "upcoming"
       ],
       "date_added": "2026-12-03"
-    },
-    {
-      "title": "Siya Vermani ft. friends",
-      "category": "Event",
-      "overview": "Join Siya and friends for an intimate acoustic set that brings together festive favourites, pop anthems and original music. From the warmth of seasonal classics to the popular melodies of artists like Olivia Rodrigo, Ariana Grande and Sabrina Carpenter, the set swings between familiar and introspective. Drawing from indie, rock, pop and folk influences, Siya’s original songs explore the art of making small feelings sound enormous, weaving heartfelt storytelling with cinematic soundscapes. Expect a performance that moves between softness and intensity, inviting audiences to feel deeply and hopefully leave a little more alive.",
-      "period": "31 Dec 2026",
-      "time": "6:45 pm, 7:45 pm",
-      "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/siya-vermani-ft-friends",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "free",
-        "ongoing",
-        "upcoming"
-      ],
-      "date_added": "2026-12-01"
     },
     {
       "title": "Soul By The Bay",
@@ -2354,10 +2354,47 @@
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 19
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 11
+    },
+    "esplanade": {
+      "status": "fresh",
+      "count": 42,
+      "detail_errors": 0
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2367,7 +2404,7 @@
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
       "count": 19,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2377,7 +2414,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 11,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2387,7 +2424,7 @@
       "url": "https://www.esplanade.com/whats-on",
       "status": "ok",
       "count": 42,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2397,7 +2434,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2427,7 +2464,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2437,7 +2474,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2447,7 +2484,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2457,7 +2494,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2467,7 +2504,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-10T16:49:23+08:00",
+      "last_success": "2026-12-11T18:11:16+08:00",
       "error": "",
       "needs_reader_review": false
     }
