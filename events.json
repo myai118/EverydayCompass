@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:20:52+08:00",
+  "updated_at": "2026-12-12T18:32:25+08:00",
   "events": [
     {
       "title": "A Spellbinding Christmas at Wisma Atria",
@@ -23,6 +23,30 @@
         "ongoing"
       ],
       "date_added": "2026-12-01"
+    },
+    {
+      "title": "ASEAN Puppetry Association 20th…",
+      "category": "Event / Exhibition",
+      "overview": "Dec 12, 2026 - Dec 12, 2026 Singapore Chinese Cultural Centre Recital Studio, Level 6 ASEAN Puppetry Association 20th… Presented by Singapore Chinese Cultural Centre and ASEAN Puppetry Association, the ASEAN Puppetry Association 20th… Lectures/Talks/Conference Free",
+      "period": "Dec 12, 2026 - Dec 12, 2026",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/asean-puppetry-association-20th-anniversary-conference-2026/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-11-19"
     },
     {
       "title": "Best of Us",
@@ -143,6 +167,30 @@
       "date_added": null
     },
     {
+      "title": "BTS THE CITY Supertrees Light & Music Experience",
+      "period": "12 Dec - 22 Dec 2026",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/bts-thecity-light-and-music-experience.html",
+      "overview": "As part of BTS THE CITY ARIRANG SINGAPORE, Gardens by the Bay iconic Supertrees will light up in synchrony with BTS music, including the new release ‘ARIRANG’.",
+      "time": "9.35pm",
+      "venue": "Supertree Grove",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-11-21"
+    },
+    {
       "title": "Christmas Wonderland",
       "period": "27 Nov 2026 - 3 Jan 2027",
       "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/christmas-wonderland-2026.html",
@@ -233,6 +281,30 @@
         "ongoing"
       ],
       "date_added": null
+    },
+    {
+      "title": "Craft Together! (Handmade Felt Ornaments)",
+      "category": "Event",
+      "overview": "Come together this jolly season to create colourful crafts! Make your own felt ornaments to bring home as keepsakes or add a handmade touch to your Christmas tree. Designed and led by friendly Esplanade volunteers, this fun and creative activity invites everyone to embrace the festive spirit, make cherished memories and add a little extra cheer to their Christmas celebrations.",
+      "period": "19 & 20 Dec 2026",
+      "time": "3:00 PM, 4:00 PM, 5:00 PM, 6:00 PM",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/craft-together-handmade-felt-ornaments",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "free",
+        "ongoing"
+      ],
+      "date_added": "2026-12-12"
     },
     {
       "title": "Curious Forms at ArtScience Laboratory",
@@ -441,6 +513,30 @@
         "ongoing"
       ],
       "date_added": "2026-11-09"
+    },
+    {
+      "title": "Get Crafty! – Christmas Typewriter Jamming by Graceful Quills",
+      "period": "12 Dec - 14 Dec 2026",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-christmas-typewriter-jamming-by-graceful-quills.html",
+      "overview": "Discover the charm of writing on a traditional typewriter. Learn simple poetry-writing techniques and typewriter basics before composing your own poem. Frame your creation and decorate it with festive dried flowers.",
+      "time": "11.00am - 6.00pm",
+      "venue": "Australian Garden, Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-11-27"
     },
     {
       "title": "Happy Sing-Along (Season 4)",
@@ -791,6 +887,30 @@
         "ongoing"
       ],
       "date_added": null
+    },
+    {
+      "title": "Quiet Morning in Flower Dome",
+      "period": "12 Dec 2026",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/quiet-morning-in-flower-dome.html",
+      "overview": "Enjoy a quieter visit to Flower Dome's Christmas Train Show at Quiet Morning, a sensory-friendly programme for persons with autism and their families. With reduced background music and announcements, explore the floral displays at your own pace.",
+      "time": "8.00am - 9.00am",
+      "venue": "Flower Dome",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-12-06"
     },
     {
       "title": "River of Luck!",
@@ -1243,29 +1363,6 @@
       "date_added": "2026-12-10"
     },
     {
-      "title": "ASEAN Puppetry Association 20th…",
-      "category": "Event / Exhibition",
-      "overview": "Dec 12, 2026 - Dec 12, 2026 Singapore Chinese Cultural Centre Recital Studio, Level 6 ASEAN Puppetry Association 20th… Presented by Singapore Chinese Cultural Centre and ASEAN Puppetry Association, the ASEAN Puppetry Association 20th… Lectures/Talks/Conference Free",
-      "period": "Dec 12, 2026 - Dec 12, 2026",
-      "time": "Check official information",
-      "venue": "Singapore Chinese Cultural Centre",
-      "link": "https://singaporeccc.org.sg/events/asean-puppetry-association-20th-anniversary-conference-2026/",
-      "source_key": "sccc",
-      "source": "Singapore Chinese Cultural Centre",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-19"
-    },
-    {
       "title": "Broken Social Scene",
       "category": "Event",
       "overview": "For many bands, there are long stretches when nothing seems to happen, at least from the outside. Years pass, the culture shifts, and the audience waits for a signal, unsure whether the silence marks exhaustion, reinvention, or simply life happening offstage.",
@@ -1288,29 +1385,6 @@
         "upcoming"
       ],
       "date_added": "2026-12-08"
-    },
-    {
-      "title": "BTS THE CITY Supertrees Light & Music Experience",
-      "period": "12 Dec - 22 Dec 2026",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/bts-thecity-light-and-music-experience.html",
-      "overview": "As part of BTS THE CITY ARIRANG SINGAPORE, Gardens by the Bay iconic Supertrees will light up in synchrony with BTS music, including the new release ‘ARIRANG’.",
-      "time": "9.35pm",
-      "venue": "Supertree Grove",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-21"
     },
     {
       "title": "Cats in the Moonlight",
@@ -1484,29 +1558,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "Get Crafty! – Christmas Typewriter Jamming by Graceful Quills",
-      "period": "12 Dec - 14 Dec 2026",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-christmas-typewriter-jamming-by-graceful-quills.html",
-      "overview": "Discover the charm of writing on a traditional typewriter. Learn simple poetry-writing techniques and typewriter basics before composing your own poem. Frame your creation and decorate it with festive dried flowers.",
-      "time": "11.00am - 6.00pm",
-      "venue": "Australian Garden, Flower Dome",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
       "title": "Get Crafty! – Poinsettia Metal Embossing by When Stars Align",
       "period": "26 Dec - 27 Dec 2027",
       "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-poinsettia-metal-embossing-by-when-stars-align.html",
@@ -1553,31 +1604,6 @@
         "upcoming"
       ],
       "date_added": "2026-12-03"
-    },
-    {
-      "title": "I Can’t Wait for Christmas!",
-      "category": "Event",
-      "overview": "It’s two weeks to Christmas! Get ready with Beatrice and Shea with well-loved festive songs. Featuring holiday classics popularized by Michael Bublé, Mariah Carey, Idina Menzel and many more.",
-      "period": "31 Dec 2026",
-      "time": "6:45 pm, 7:45 pm",
-      "venue": "Esplanade Concourse",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/i-cant-wait-for-christmas",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "free",
-        "ongoing",
-        "upcoming"
-      ],
-      "date_added": "2026-12-01"
     },
     {
       "title": "Jamil Sekadar Nama (Jamil is Just a Name)",
@@ -1894,29 +1920,6 @@
       "date_added": "2026-11-26"
     },
     {
-      "title": "Quiet Morning in Flower Dome",
-      "period": "12 Dec 2026",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/quiet-morning-in-flower-dome.html",
-      "overview": "Enjoy a quieter visit to Flower Dome's Christmas Train Show at Quiet Morning, a sensory-friendly programme for persons with autism and their families. With reduced background music and announcements, explore the floral displays at your own pace.",
-      "time": "8.00am - 9.00am",
-      "venue": "Flower Dome",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-12-06"
-    },
-    {
       "title": "Race to Sustainability! Weekend Fair",
       "period": "19 Dec - 20 Dec 2026",
       "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/race-to-sustainability-2026.html",
@@ -2062,6 +2065,31 @@
         "upcoming"
       ],
       "date_added": "2026-12-01"
+    },
+    {
+      "title": "Sri Alyssa x Mariya",
+      "category": "Event",
+      "overview": "Get ready for a dynamic musical experience as singer-songwriters Sri Alyssa and Mariya bring together contrasting sounds, moods and emotions. From Mariya’s infectious rhythms and danceable pop anthems to Alyssa’s emotionally charged alternative pop-rock, the performance moves between vibrant energy and heartfelt vulnerability. Featuring covers of artists such as Rihanna, AURORA, Billie Eilish, Paramore and Olivia Rodrigo, alongside original music from both artists, audiences can look forward to an eclectic mix of catchy melodies, expressive vocals and captivating harmonies. The set also features Alyssa’s debut single, I’ll Learn To Love Again , recently released on Spotify and other streamin",
+      "period": "31 Dec 2026",
+      "time": "5:45 pm, 6:45 pm, 7:45 pm",
+      "venue": "Esplanade Concourse",
+      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/sri-alyssa-x-mariya",
+      "source_key": "esplanade",
+      "source": "Esplanade",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "5mins",
+      "adult": "Free",
+      "senior": "Free",
+      "child": "Free",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "free",
+        "ongoing",
+        "upcoming"
+      ],
+      "date_added": "2026-12-12"
     },
     {
       "title": "Stay With Me - MengFM 30th Anniversary Concert",
@@ -2303,31 +2331,6 @@
       "date_added": "2026-12-10"
     },
     {
-      "title": "Yesterday’s Gold, Tomorrow’s Dreams",
-      "category": "Event",
-      "overview": "Journey through the golden decades of the 1950s to the 1980s with The Good Times Revue!",
-      "period": "31 Dec 2026",
-      "time": "7:15 pm, 8:30 pm",
-      "venue": "DBS Foundation Outdoor Theatre at Esplanade",
-      "link": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026/yesterdays-gold-tomorrows-dreams",
-      "source_key": "esplanade",
-      "source": "Esplanade",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "5mins",
-      "adult": "Free",
-      "senior": "Free",
-      "child": "Free",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "free",
-        "ongoing",
-        "upcoming"
-      ],
-      "date_added": "2026-12-01"
-    },
-    {
       "title": "听，与你潼乐，第二篇。Tunes 2.0 with Hazel Yew",
       "category": "Event",
       "overview": "As the year draws to a close, join Hazel for a heartwarming musical journey through familiar favourites, nostalgic melodies and festive tunes. Spanning different genres and languages, the set brings together feel-good songs, heartfelt ballads and a sprinkle of Christmas cheer.",
@@ -2354,10 +2357,47 @@
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 19
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 11
+    },
+    "esplanade": {
+      "status": "fresh",
+      "count": 42,
+      "detail_errors": 0
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2367,7 +2407,7 @@
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
       "count": 19,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2377,7 +2417,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 11,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2387,7 +2427,7 @@
       "url": "https://www.esplanade.com/whats-on",
       "status": "ok",
       "count": 42,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2397,7 +2437,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2427,7 +2467,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2437,7 +2477,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2447,7 +2487,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2457,7 +2497,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2467,7 +2507,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-11T18:11:16+08:00",
+      "last_success": "2026-12-12T18:31:52+08:00",
       "error": "",
       "needs_reader_review": false
     }
