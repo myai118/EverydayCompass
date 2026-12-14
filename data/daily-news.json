@@ -108,6 +108,20 @@
   ],
   "world": [
     {
+      "title": "IndiGo flights resume after Microsoft outage sparks chaos in India",
+      "url": "https://www.channelnewsasia.com/asia/indigo-flights-resume-after-microsoft-outage-sparks-chaos-in-india-6714926",
+      "summary": "The disruption brought operations at the no-frills carrier to a near standstill for several hours, with long queues forming at airport counters.",
+      "source": "CNA",
+      "published": "Mon, 14 Dec 2026 18:48:28 +0800"
+    },
+    {
+      "title": "New Israel leader renews vow to destroy Hamas despite shift in tone",
+      "url": "https://www.channelnewsasia.com/world/israel-gadi-eisenkot-vows-destroy-hamas-gaza-6714916",
+      "summary": "Israeli Prime Minister Gadi Eisenkot told his Cabinet that he was working to restore Israel's badly damaged international reputation.",
+      "source": "CNA",
+      "published": "Mon, 14 Dec 2026 18:42:45 +0800"
+    },
+    {
       "title": "CNA Explains: What's behind the recent wave of cyberattacks?",
       "url": "https://www.channelnewsasia.com/world/cna-explains-cybersecurity-breach-ai-australia-singapore-6709271",
       "summary": "From supermarkets to banks and government agencies, a wave of cyberattacks has disrupted everyday services and exposed the personal data of millions of people. CNA looks at why so many organisations are falling victim.",
@@ -197,22 +211,8 @@
       "summary": "",
       "source": "CNA",
       "published": "Mon, 14 Dec 2026 02:53:29 +0800"
-    },
-    {
-      "title": "Lee Majors, star of The Six Million Dollar Man, dies at 87",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/lee-majors-dies-six-million-dollar-man-fall-guy-actor-6713541",
-      "summary": "Majors, who was also the title star of the action series The Fall Guy, died \"peacefully\" on Saturday (Dec 12), his wife Faith Majors told People magazine.",
-      "source": "CNA",
-      "published": "Mon, 14 Dec 2026 02:20:00 +0800"
-    },
-    {
-      "title": "Rising French right-wing hopeful rallies 15,000 supporters",
-      "url": "https://www.channelnewsasia.com/world/rising-french-right-wing-15000-supporters-6713526",
-      "summary": "Recent breakout right-wing contender David Lisnard praised \"the energy of the real France\" to supporters at his first major campaign rally in Lyon.",
-      "source": "CNA",
-      "published": "Mon, 14 Dec 2026 01:58:20 +0800"
     }
   ],
-  "generated_at": "2026-12-14T18:14:04+08:00",
+  "generated_at": "2026-12-14T19:00:27+08:00",
   "test_mode": false
 }
