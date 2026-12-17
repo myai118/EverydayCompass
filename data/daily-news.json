@@ -1,6 +1,20 @@
 {
   "singapore": [
     {
+      "title": "SBS Transit bus driver punched twice by passenger after reminding him to pay fare",
+      "url": "https://www.channelnewsasia.com/singapore/sbs-transit-bus-driver-punched-twice-passenger-after-reminding-him-pay-fare-6722791",
+      "summary": "SBS Transit said that the bus driver sustained a swollen eye and a chipped tooth and was taken to hospital for treatment.",
+      "source": "CNA",
+      "published": "Thu, 17 Dec 2026 19:06:34 +0800"
+    },
+    {
+      "title": "Singaporean jailed for joining Russia-Ukraine war after deserting NS",
+      "url": "https://www.channelnewsasia.com/singapore/singaporean-jailed-joining-russia-ukraine-war-after-deserting-ns-6722861",
+      "summary": "The man had been serving full-time National Service when he deserted his post and departed Singapore to participate in the war in support of Ukraine in his personal capacity.",
+      "source": "CNA",
+      "published": "Thu, 17 Dec 2026 18:17:00 +0800"
+    },
+    {
       "title": "BTS fever grips Singapore as businesses look to tap into K-pop group's star power",
       "url": "https://www.channelnewsasia.com/singapore/bts-concert-singapore-kpop-fans-sentosa-rws-stb-6722676",
       "summary": "Tourism operators have rolled out BTS-themed experiences across Singapore, hoping to attract fans and encourage repeat visits.",
@@ -90,29 +104,29 @@
       "summary": "\"This is long overdue, perhaps, but good things in life are worth waiting for,\" says PM Lawrence Wong in announcing the move.",
       "source": "CNA",
       "published": "Thu, 17 Dec 2026 08:15:00 +0800"
-    },
-    {
-      "title": "Tokenised gold: What investors should know before buying into DBS' new offering",
-      "url": "https://www.channelnewsasia.com/singapore/dbs-physical-gold-token-blockchain-investing-6717731",
-      "summary": "In the first three days after DBS launched tokenised physical gold investments, its retail and wealth customers traded more than S$10 million worth in several thousand transactions, the bank says.",
-      "source": "CNA",
-      "published": "Thu, 17 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "Meta removes over 245,000 scam-linked accounts; Singapore police help disrupt over 21,700",
-      "url": "https://www.channelnewsasia.com/singapore/meta-remove-accounts-spf-intelligence-scam-6717226",
-      "summary": "The Singapore police shared information with Meta as part of a wider international operation this month targeting scam networks mainly operating from Myanmar and the infrastructure they rely on.",
-      "source": "CNA",
-      "published": "Wed, 16 Dec 2026 20:22:00 +0800"
     }
   ],
   "world": [
     {
-      "title": "US Senate passes Chinese car ban through at least 2042",
-      "url": "https://www.channelnewsasia.com/world/us-senate-passes-china-car-ban-through-2042-6721686",
+      "title": "Kremlin accuses Europe of waging 'hybrid war' against Russia 'for a long time'",
+      "url": "https://www.channelnewsasia.com/world/russia-accuses-europe-hybrid-war-ukraine-6722936",
       "summary": "",
       "source": "CNA",
-      "published": "Thu, 17 Dec 2026 17:32:44 +0800"
+      "published": "Thu, 17 Dec 2026 18:58:00 +0800"
+    },
+    {
+      "title": "US caps AI chip sales to China at Nvidia's H200 level, says Treasury Secretary",
+      "url": "https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821",
+      "summary": "“They cannot have our crown jewels,” US Treasury Secretary Scott Bessent said as Washington bars China from AI chips more advanced than Nvidia’s H200.",
+      "source": "CNA",
+      "published": "Thu, 17 Dec 2026 17:58:00 +0800"
+    },
+    {
+      "title": "US Senate passes Chinese car ban through at least 2042",
+      "url": "https://www.channelnewsasia.com/world/us-senate-passes-china-car-ban-through-2042-6721686",
+      "summary": "The legislation will allow the Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market for at least a generation.",
+      "source": "CNA",
+      "published": "Thu, 17 Dec 2026 17:32:00 +0800"
     },
     {
       "title": "India coal mine blast toll rises to 33, dozens trapped",
@@ -197,22 +211,8 @@
       "summary": "At least five people have died and 23 have been hospitalised in Kenya, with over 1,400 people potentially exposed to anthrax.",
       "source": "CNA",
       "published": "Thu, 17 Dec 2026 04:59:19 +0800"
-    },
-    {
-      "title": "US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case",
-      "url": "https://www.channelnewsasia.com/world/us-supreme-court-hear-trump-administration-appeal-his-loss-in-e-jean-carroll-case-6721411",
-      "summary": "The case will decide whether the US government can replace the US president Trump as the defendant and take responsibility for the damages.",
-      "source": "CNA",
-      "published": "Thu, 17 Dec 2026 04:38:09 +0800"
-    },
-    {
-      "title": "Israel kills 4 UN peacekeepers in Syria, new PM Eisenkot orders probe",
-      "url": "https://www.channelnewsasia.com/world/israel-un-post-syria-hit-four-peacekeepers-killed-nepal-6721311",
-      "summary": "Israeli Prime Minister Gadi Eisenkot, who less than a week ago ousted hardline former Prime Minister Benjamin Netanyahu, expressed \"deep regret\" over the deaths and ordered an investigation.",
-      "source": "CNA",
-      "published": "Thu, 17 Dec 2026 03:48:00 +0800"
     }
   ],
-  "generated_at": "2026-12-17T17:38:29+08:00",
+  "generated_at": "2026-12-17T19:14:42+08:00",
   "test_mode": false
 }
