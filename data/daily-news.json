@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
+      "url": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
+      "summary": "The agency is also exploring whether its forecasting capabilities can be extended to other infectious diseases, as part of efforts to strengthen Singapore's early warning system.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 17:00:30 +0800"
+    },
+    {
       "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
       "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
       "summary": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
@@ -97,16 +104,16 @@
       "summary": "More than 470kg of cannabis was seized from consignments carried by the Singaporeans, who were recruited as drug couriers by a transnational syndicate, said the Central Narcotics Bureau.",
       "source": "CNA",
       "published": "Fri, 18 Dec 2026 12:14:00 +0800"
-    },
-    {
-      "title": "Singapore still has 'considerable goodwill and trust' amid Megaspeed saga: PM Wong",
-      "url": "https://www.channelnewsasia.com/singapore/pm-wong-canada-megaspeed-goodwill-trust-6724561",
-      "summary": "Singapore does not take this for granted and must continue to work very hard to uphold its reputation and standing, and the trust of its partners, Prime Minister Lawrence Wong said.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 12:00:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Grocery chain Aldi suffers cybersecurity incident in Australia",
+      "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991",
+      "summary": "More than 50 Australian organisations have been hit since Nov 30, according to a list compiled by an Australian cybersecurity company.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 18:38:00 +0800"
+    },
     {
       "title": "US approves US$6 billion in arms sales to Israel",
       "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
@@ -204,15 +211,8 @@
       "summary": "",
       "source": "CNA",
       "published": "Sat, 19 Dec 2026 04:17:00 +0800"
-    },
-    {
-      "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
-      "url": "https://www.channelnewsasia.com/world/migrants-drowned-infants-lampedusa-italy-boats-6726186",
-      "summary": "Italian Prime Minister Giorgia Meloni said \"this latest tragedy once again underscores the need to stop human traffickers, criminal organisations that profit from desperation and put innocent lives at risk.\"",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 03:05:00 +0800"
     }
   ],
-  "generated_at": "2026-12-19T17:03:07+08:00",
+  "generated_at": "2026-12-19T18:47:03+08:00",
   "test_mode": false
 }
