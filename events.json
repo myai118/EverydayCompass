@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:49:05+08:00",
+  "updated_at": "2026-12-20T06:59:38+08:00",
   "events": [
     {
       "title": "A Spellbinding Christmas at Wisma Atria",
@@ -17,9 +17,10 @@
       "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
+      "status": "Ending Soon",
+      "statusClass": "ending",
       "tags": [
+        "ending",
         "ongoing"
       ],
       "date_added": "2026-12-01"
@@ -133,9 +134,10 @@
       "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
+      "status": "Ending Soon",
+      "statusClass": "ending",
       "tags": [
+        "ending",
         "ongoing"
       ],
       "date_added": "2026-12-15"
@@ -156,9 +158,10 @@
       "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
+      "status": "Ending Soon",
+      "statusClass": "ending",
       "tags": [
+        "ending",
         "ongoing"
       ],
       "date_added": "2026-10-30"
@@ -179,9 +182,10 @@
       "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
+      "status": "Ending Soon",
+      "statusClass": "ending",
       "tags": [
+        "ending",
         "ongoing"
       ],
       "date_added": "2026-10-30"
@@ -457,9 +461,10 @@
       "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
+      "status": "Ending Soon",
+      "statusClass": "ending",
       "tags": [
+        "ending",
         "ongoing"
       ],
       "date_added": "2026-11-09"
@@ -676,6 +681,30 @@
       "date_added": "2026-12-07"
     },
     {
+      "title": "Nam Hwa Blaze: The…",
+      "category": "Event / Exhibition",
+      "overview": "Dec 20, 2026 - Dec 20, 2026 Singapore Chinese Cultural Centre, Level 9 Auditorium Nam Hwa Blaze: The… Nam Hwa Blaze: The Legacy in Me 2026 A new generation takes the stage to… Dance/Theatre",
+      "period": "Dec 20, 2026 - Dec 20, 2026",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/nam-hwa-blaze-the-legacy-in-me-2026/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ending Soon",
+      "statusClass": "ending",
+      "tags": [
+        "ending",
+        "ongoing"
+      ],
+      "date_added": "2026-11-13"
+    },
+    {
       "title": "ONE Ocean: Every Action Ripples",
       "category": "Event / Exhibition",
       "overview": "30 MAY ’26 - 03 JAN ’27 ONE Ocean: Every Action Ripples Embark on a multi-sensory journey into the depths of the Ocean through immersive 360° spatial projection, free-roaming VR adventure and hands-on wow moments at every turn.",
@@ -691,9 +720,10 @@
       "adult": "Check official information",
       "senior": "Check official information",
       "child": "Check official information",
-      "status": "Ongoing",
-      "statusClass": "",
+      "status": "Ending Soon",
+      "statusClass": "ending",
       "tags": [
+        "ending",
         "ongoing"
       ],
       "date_added": "2026-11-07"
@@ -1652,29 +1682,6 @@
       "date_added": "2026-12-10"
     },
     {
-      "title": "Nam Hwa Blaze: The…",
-      "category": "Event / Exhibition",
-      "overview": "Dec 20, 2026 - Dec 20, 2026 Singapore Chinese Cultural Centre, Level 9 Auditorium Nam Hwa Blaze: The… Nam Hwa Blaze: The Legacy in Me 2026 A new generation takes the stage to… Dance/Theatre",
-      "period": "Dec 20, 2026 - Dec 20, 2026",
-      "time": "Check official information",
-      "venue": "Singapore Chinese Cultural Centre",
-      "link": "https://singaporeccc.org.sg/events/nam-hwa-blaze-the-legacy-in-me-2026/",
-      "source_key": "sccc",
-      "source": "Singapore Chinese Cultural Centre",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-13"
-    },
-    {
       "title": "Near & Dear: Songs for the People We Love",
       "category": "Event",
       "overview": "Three days before Christmas, Novabelle invites you to slow down and come together with the people who matter most. Joined by Tony on piano and Greg on guitar, she sings stripped-back versions of songs about showing up, holding on and staying close, from Alicia Keys and Celine Dion to Michael Jackson and Louis Armstrong, with Christmas favourites to sing along to. Bring your near and dear, or come and find them here.",
@@ -2088,10 +2095,47 @@
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 14
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 9
+    },
+    "esplanade": {
+      "status": "fallback",
+      "count": 39,
+      "error": "zero usable Esplanade events; preserving previous source records"
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2101,7 +2145,7 @@
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
       "count": 14,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2111,7 +2155,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 9,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2131,7 +2175,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2161,7 +2205,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2171,7 +2215,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2181,7 +2225,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2191,7 +2235,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2201,7 +2245,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-19T07:39:50+08:00",
+      "last_success": "2026-12-20T06:59:10+08:00",
       "error": "",
       "needs_reader_review": false
     }
