@@ -1,8 +1,36 @@
 {
   "singapore": [
     {
-      "title": "Born or built? Inside the lives of child prodigies and the families behind them",
-      "url": "https://www.channelnewsasia.com/cna-insider/insider/born-built-raising-child-prodigies-families-cost-pressures-challenges-6719586",
+      "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
+      "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
+      "summary": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 15:01:00 +0800"
+    },
+    {
+      "title": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
+      "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+      "summary": "MoneyMax is investigating whether personal data was accessed, while Beyond The Vines said customer data was compromised in a security incident involving a third-party service provider.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 11:35:00 +0800"
+    },
+    {
+      "title": "Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-rsaf-f35b-fighter-jet-rollout-6726561",
+      "summary": "The F-35B, together with the F-35A and F-15SG fighter jets, will form the Republic of Singapore Air Force's future fighter fleet.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 09:47:00 +0800"
+    },
+    {
+      "title": "Scammers posing as buyers steal BTS concert tickets from Ticketmaster accounts; at least S$5,000 lost",
+      "url": "https://www.channelnewsasia.com/singapore/bts-concert-ticket-scam-ticketmaster-6726546",
+      "summary": "Victims were persuaded to share screens during video calls, exposing Ticketmaster login details that let scammers access accounts and transfer tickets.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 09:05:14 +0800"
+    },
+    {
+      "title": "What raising a child prodigy looks like: The cost, pressures and challenges alongside talent",
+      "url": "https://www.channelnewsasia.com/cna-insider/insider/child-prodigy-cost-pressures-talent-call-us-wunderkind-6719586",
       "summary": "Behind the exceptional talent of some children, from a 14-year-old pianist tackling Beethoven’s 32 sonatas to a swimming sensation aged seven, are families grappling with tough choices. The series, Call Us Wunderkind, meets five of them.",
       "source": "CNA",
       "published": "Sat, 19 Dec 2026 06:00:00 +0800"
@@ -19,7 +47,7 @@
       "url": "https://www.channelnewsasia.com/luxury/people/seek-sophie-jacinta-lim-sustainable-travel-6719266",
       "summary": "From supporting former poachers turned wildlife guides to championing female trekking guides in Indonesia, Jacinta Lim believes that our travel choices can make a difference.",
       "source": "CNA",
-      "published": "Sat, 19 Dec 2026 05:56:01 +0800"
+      "published": "Sat, 19 Dec 2026 05:56:00 +0800"
     },
     {
       "title": "‘Before I knew it, he punched me’: SBS Transit bus driver recounts attack over fare dispute",
@@ -76,37 +104,58 @@
       "summary": "Singapore does not take this for granted and must continue to work very hard to uphold its reputation and standing, and the trust of its partners, Prime Minister Lawrence Wong said.",
       "source": "CNA",
       "published": "Fri, 18 Dec 2026 12:00:00 +0800"
-    },
-    {
-      "title": "Driver in Tampines chain collision that killed 2 forfeits car",
-      "url": "https://www.channelnewsasia.com/singapore/driver-in-tampines-chain-collision-killed-2-forfeits-car-6724486",
-      "summary": "Appearing in court via video link, Muhammad Syafie Ismail acknowledged that he owned the vehicle and raised no objections to forfeiting his car.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 11:52:00 +0800"
-    },
-    {
-      "title": "‘AI Commons’, economic integration among Singapore’s priorities as ASEAN chair: PM Wong",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516",
-      "summary": "Speaking at a fireside chat alongside Canadian Prime Minister Mark Carney, visiting Prime Minister Lawrence Wong said Singapore would also like to strengthen ASEAN partnerships with countries outside Asia.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 10:02:00 +0800"
-    },
-    {
-      "title": "Gaming together could help families bond, spark conversations about online safety: Experts",
-      "url": "https://www.channelnewsasia.com/singapore/gaming-together-families-bond-online-safety-experts-6722626",
-      "summary": "Shared gaming experiences could also help bridge generational gaps and give parents a better understanding of their children’s digital lives.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 09:52:48 +0800"
-    },
-    {
-      "title": "CNA Now: Over 600 arrested in Singapore anti-crime operations, and other news as it happened",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-18-live-blog-instarem-6722766",
-      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 09:05:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "US approves US$6 billion in arms sales to Israel",
+      "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
+      "summary": "In a statement, a US State Department spokesman confirmed the sales of weapons without specifying which countries would receive the arms or how much.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 15:02:46 +0800"
+    },
+    {
+      "title": "Trump presses South Korea on trade gap, troop costs at summit",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846",
+      "summary": "Seoul said that US President Donald Trump and South Korean President Lee Jae-myung have agreed to continue consultations.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 13:33:55 +0800"
+    },
+    {
+      "title": "France faces fresh protests amid Christmas shopping rush",
+      "url": "https://www.channelnewsasia.com/world/france-protests-christmas-shopping-yellow-vests-movement-students-6726766",
+      "summary": "France has seen an explosion of discontent heading into elections next year to replace the outgoing centrist president, Emmanuel Macron.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 12:02:32 +0800"
+    },
+    {
+      "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+      "url": "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686",
+      "summary": "Customer information \"being names, email addresses, order numbers and products ordered\" was affected, a Kmart spokesperson said.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 11:06:00 +0800"
+    },
+    {
+      "title": "Bessent, Lutnick 'straightened out' China chip export dispute: Trump",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536",
+      "summary": "Trump's comments followed an unusually public feud between the two senior cabinet officials over the administration's handling of a sensitive national security issue.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 09:47:00 +0800"
+    },
+    {
+      "title": "Trump says a meeting with North Korean leader Kim will be arranged next year",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-kim-jong-un-meeting-6726571",
+      "summary": "Trump had met Kim three times during his first term as US president at an unprecedented series of summits in 2018 and 2019.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 09:30:18 +0800"
+    },
+    {
+      "title": "Broken water main causes large sinkhole in Brooklyn, New York, leading to building evacuations",
+      "url": "https://www.channelnewsasia.com/world/sinkhole-brooklyn-new-york-evacuations-6726456",
+      "summary": "Authorities arrived at the scene after being notified of a possible leaning building.",
+      "source": "CNA",
+      "published": "Sat, 19 Dec 2026 08:26:57 +0800"
+    },
     {
       "title": "US stocks close higher for third day but Micron weighs on chip rally",
       "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
@@ -162,57 +211,8 @@
       "summary": "Italian Prime Minister Giorgia Meloni said \"this latest tragedy once again underscores the need to stop human traffickers, criminal organisations that profit from desperation and put innocent lives at risk.\"",
       "source": "CNA",
       "published": "Sat, 19 Dec 2026 03:05:00 +0800"
-    },
-    {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111",
-      "summary": "Luigi Mangione apologised to the victim’s family, saying he hoped his sentence would bring them “some measure of peace and healing”.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 02:11:00 +0800"
-    },
-    {
-      "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
-      "url": "https://www.channelnewsasia.com/world/liang-jiecai-funeral-family-new-york-killing-6726031",
-      "summary": "Hundreds attended the memorial of Jacky Liang Jiecai, who was fatally beaten by youths at a New York subway station, with Mayor Zohran Mamdani expressing heartbreak, saying: “I am so heartbroken that his devotion to New York was repaid with such cruelty.”",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 01:05:00 +0800"
-    },
-    {
-      "title": "Paris luxury hotels offer discounts as unrest drives tourists away",
-      "url": "https://www.channelnewsasia.com/world/paris-protests-luxury-hotels-losses-holiday-discounts-tourists-cancellations-6725801",
-      "summary": "More protests are planned on Saturday (Dec 19), with thousands of police being deployed across France to prevent violence.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 21:53:31 +0800"
-    },
-    {
-      "title": "AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM",
-      "url": "https://www.channelnewsasia.com/asia/asia-data-centres-ai-water-concerns-shortage-6725676",
-      "summary": "Across the region, residents in countries like India, Malaysia and Japan have raised concerns about their impact on water, wildlife and other local issues.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 21:07:32 +0800"
-    },
-    {
-      "title": "Two escape using bedsheets in new Belgian jailbreak",
-      "url": "https://www.channelnewsasia.com/world/two-escape-using-bedsheets-in-new-belgian-jailbreak-6725706",
-      "summary": "Belgian prison service officials said bars on cell had been \"sawn through\" and sheets had been used to \"facilitate the escape\".",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 20:54:46 +0800"
-    },
-    {
-      "title": "Spain hit by series of cyberattacks",
-      "url": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656",
-      "summary": "Spanish tax authorities said the incident involving a “massive number of unauthorised queries” from Dec 4 to 9 had potentially given hackers access to limited user identity information, but no financial data.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 20:42:00 +0800"
-    },
-    {
-      "title": "Most major central banks hiked in unison this year, but 2027 looks different",
-      "url": "https://www.channelnewsasia.com/business/most-major-central-banks-hiked-in-unison-year-2027-looks-different-6725401",
-      "summary": "Some early movers could stay on hold into 2027, while their more cautious peers or those with bigger inflation problems should continue to tighten.",
-      "source": "CNA",
-      "published": "Fri, 18 Dec 2026 18:18:00 +0800"
     }
   ],
-  "generated_at": "2026-12-19T07:52:11+08:00",
+  "generated_at": "2026-12-19T17:03:07+08:00",
   "test_mode": false
 }
