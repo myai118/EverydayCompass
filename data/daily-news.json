@@ -108,6 +108,27 @@
   ],
   "world": [
     {
+      "title": "Jordan hangs nine over terrorism offences, including deadly church attack",
+      "url": "https://www.channelnewsasia.com/world/jordan-hangs-nine-terrorism-offences-deadly-church-attack-6727736",
+      "summary": "Those executed included three convicted over an October church attack that killed 10, and others linked to attacks on police, soldiers and security personnel.",
+      "source": "CNA",
+      "published": "Sun, 20 Dec 2026 12:19:49 +0800"
+    },
+    {
+      "title": "Cyberattack hits online services at Australia’s Home Affairs Department",
+      "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+      "summary": "The national security department took some online forms and portals offline as a precaution while investigations continue.",
+      "source": "CNA",
+      "published": "Sun, 20 Dec 2026 11:06:20 +0800"
+    },
+    {
+      "title": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
+      "url": "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641",
+      "summary": "Police arrested more than 20 rioters, while protesters blocked highways and rail lines, threw rocks, fired pyrotechnics, set fires and burned tyres.",
+      "source": "CNA",
+      "published": "Sun, 20 Dec 2026 10:11:00 +0800"
+    },
+    {
       "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
       "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
       "summary": "To strengthen its economy against imagined enemies, the US is shifting goalposts and jumping at shadows, says economics professor Danny Quah from the Lee Kuan Yew School of Public Policy.",
@@ -190,29 +211,8 @@
       "summary": "The complaints included allegations of \"serious misconduct involving inappropriate staff-student relationships\" and \"breaches\" of the college's conduct, said the university and Pembroke College.",
       "source": "CNA",
       "published": "Sun, 20 Dec 2026 00:23:00 +0800"
-    },
-    {
-      "title": "Death toll in Lampedusa shipwreck rises to 19",
-      "url": "https://www.channelnewsasia.com/world/italy-lampedusa-shipwreck-migrants-death-toll-19-6727236",
-      "summary": "",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 22:59:00 +0800"
-    },
-    {
-      "title": "Spain's rail operator hit by cyberattack",
-      "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
-      "summary": "Renfe said that online intruders gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 22:21:00 +0800"
-    },
-    {
-      "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-      "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
-      "summary": "Israeli PM Gadi Eisenkot says forces will remain deployed for \"a very long time\" as strikes kill at least six Palestinians.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 20:16:00 +0800"
     }
   ],
-  "generated_at": "2026-12-20T08:51:01+08:00",
+  "generated_at": "2026-12-20T13:44:39+08:00",
   "test_mode": false
 }
