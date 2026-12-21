@@ -1,11 +1,88 @@
 {
   "singapore": [
     {
-      "title": "CNA Now: Singapore-based cloud firm Megaspeed to face inspection, plus other news as it happens",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-21-live-blog-6725346",
+      "title": "Marks & Spencer to close Raffles City outlet on Dec 31",
+      "url": "https://www.channelnewsasia.com/lifestyle/living/marks-spencer-raffles-city-closure-6729271",
+      "summary": "The Marks & Spencer outlet at Raffles City Shopping Centre first opened in 1986.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 16:27:00 +0800"
+    },
+    {
+      "title": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
+      "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
+      "summary": "Several companies have similar listed addresses in Singapore, according to a US Federal Register notice. Some have previously been linked to cloud computing firm Megaspeed.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 15:58:48 +0800"
+    },
+    {
+      "title": "Audrey Fang death: Spanish prosecutors seek 23 years' jail for suspect Mitchell Ong",
+      "url": "https://www.channelnewsasia.com/singapore/audrey-fang-death-case-spain-mitchell-ong-jail-6729151",
+      "summary": "The victim’s family is seeking a longer jail term of 25 years for Mitchell Ong, alleging that he was financially motivated to kill her.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 15:29:00 +0800"
+    },
+    {
+      "title": "Singlish, kaya toast, onstage antics: Highlights from BTS' 3 Singapore Arirang concerts with 1 more to go",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-concert-highlights-singlish-kaya-toast-6729106",
+      "summary": "From RM's unsolicited Ya Kun shoutout and the members flexing their Singlish to spontaneous dance challenges and performances of old hits, here are some of our favourite moments from BTS' first three nights at the National Stadium.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 15:28:18 +0800"
+    },
+    {
+      "title": "Unauthorised planting in HDB estates sparks concerns over mosquito breeding, maintenance",
+      "url": "https://www.channelnewsasia.com/singapore/hdb-unauthorised-planting-mosquitoes-maintenance-6722481",
+      "summary": "While some residents welcome the removal of unauthorised greenery in their neighbourhoods, others are reluctant to part with plants they have tended to for years.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 14:33:00 +0800"
+    },
+    {
+      "title": "Kopitiam customers can enjoy 50-cent hot kopi and teh at 70 outlets all day until Dec 31",
+      "url": "https://www.channelnewsasia.com/lifestyle/dining/kopitiam-50-cents-hot-teh-kopi-2026-6728831",
+      "summary": "FairPrice Group announced on Sunday (Dec 20) that its food court chain, Kopitiam, will sell hot tea and coffee for 50 cents, all day, until Dec 31.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 11:44:27 +0800"
+    },
+    {
+      "title": "'I saw a handsome guy': Usher recounts surprise encounter with BTS' V at Singapore Arirang concert",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/usher-surprise-encounter-bts-v-singapore-arirang-6728696",
+      "summary": "After the usher's interaction with BTS' V caught fans' attention online, she shares what happened and recounts her reaction to the moment.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 10:48:13 +0800"
+    },
+    {
+      "title": "Man handed fresh charge over alleged housebreaking at second Bukit Timah home",
+      "url": "https://www.channelnewsasia.com/singapore/housebreaking-bukit-timah-court-charge-6728606",
+      "summary": "The police recovered more than S$1,500 in cash, jewellery, a screwdriver and more than S$1,300 in various foreign currencies.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 10:38:45 +0800"
+    },
+    {
+      "title": "Singapore’s labour market grows in Q3, but more AI-adopting firms report job cuts, reduced hiring",
+      "url": "https://www.channelnewsasia.com/singapore/labour-market-q3-2026-retrenchments-ai-jobs-mom-6728691",
+      "summary": "PMET vacancies fell for a second straight quarter, says the Ministry of Manpower.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 10:30:00 +0800"
+    },
+    {
+      "title": "Megaspeed's sharp rise in revenue, assets raises questions over its activities: Singapore's finance ministry",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741",
+      "summary": "Veteran liquidator Nicky Tan Ng Kuang has been appointed as an inspector to investigate the affairs of Megaspeed and three other companies - Monster Investment, Aurica and Luxuriate Your Life.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 10:30:00 +0800"
+    },
+    {
+      "title": "Star Search finalists Gladys Bay and Marcus Sim annul marriage",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/gladys-bay-marcus-sim-annul-marriage-6728661",
+      "summary": "Gladys Bay and Marcus Sim announced that they have annulled their marriage, in a joint social media post on Friday (Dec 18).",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 09:49:26 +0800"
+    },
+    {
+      "title": "CNA Now: Malaysia's Anwar names Khaled Nordin as new deputy PM, and other news as it happens",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-21-live-blog-anwar-malaysia-6725346",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
-      "published": "Mon, 21 Dec 2026 09:16:38 +0800"
+      "published": "Mon, 21 Dec 2026 09:16:00 +0800"
     },
     {
       "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
@@ -27,86 +104,51 @@
       "summary": "Senior Minister K Shanmugam stressed the need for an \"accurate narrative\" on Singapore's role in the global chips business, following damage to its reputation as a trusted business hub amid the Megaspeed case.",
       "source": "CNA",
       "published": "Mon, 21 Dec 2026 09:00:00 +0800"
-    },
-    {
-      "title": "From hospitals to kindergartens, these Japanese women perform live music for free to spread joy and comfort",
-      "url": "https://www.channelnewsasia.com/lifestyle/women/japanese-women-free-live-music-singapore-6604521",
-      "summary": "Music helped Michiko Yamaguchi, Rie Misawa and Kyoko Mizuguchi through the pandemic and inspired them to share its joy with others. What began as a wish to let their children experience live music grew into Ensemble Kanon, a trio that performs for audiences who might not otherwise get to enjoy a concert.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 07:16:37 +0800"
-    },
-    {
-      "title": "'Where did they go?’: Fewer macaque sightings ease some residents’ concerns, but wildlife groups query culling",
-      "url": "https://www.channelnewsasia.com/singapore/macaques-hotspots-residents-monkeys-culling-sterilisation-6727931",
-      "summary": "Some residents in macaque hotspots in Punggol and Clementi remain wary of home intrusions, while others favour coexistence and are concerned about the loss of the animals' natural habitats.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 21:48:00 +0800"
-    },
-    {
-      "title": "Police investigating suspected AI-generated image of cyclists protesting along Tanah Merah Coast Road",
-      "url": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
-      "summary": "A Facebook user said the image could mislead the public \"into believing that cyclists and active mobility advocates participated in an unauthorised public demonstration\".",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 17:48:00 +0800"
-    },
-    {
-      "title": "Ikea Singapore customer data exposed in breach involving third-party vendor Yotpo",
-      "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826",
-      "summary": "The breach involving Ikea Singapore comes after other Singapore retailers, including fashion brand Beyond The Vines and department store Robinsons, reported data breaches involving the same third-party service provider.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 16:55:00 +0800"
-    },
-    {
-      "title": "One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad",
-      "url": "https://www.channelnewsasia.com/luxury/people/sim-boon-yang-aidan-sim-architect-bartender-6719746",
-      "summary": "Architect Sim Boon Yang and his son Aidan Sim, bar manager at Prada’s Mi Shang in Shanghai, share more than a taste for adventure. Despite their very different professions, both believe that creativity thrives within limitations.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 07:00:02 +0800"
-    },
-    {
-      "title": "CNA Explains: What happens if you mistakenly transfer money to the wrong PayNow account?",
-      "url": "https://www.channelnewsasia.com/singapore/paynow-mistaken-transfer-wrong-account-6716801",
-      "summary": "A mistaken PayNow transfer to a recycled mobile number has sparked debate online. What obligations do banks have to help recover the funds, and are unintended recipients legally required to return the money?",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 06:07:09 +0800"
-    },
-    {
-      "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
-      "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
-      "summary": "To strengthen its economy against imagined enemies, the US is shifting goalposts and jumping at shadows, says economics professor Danny Quah from the Lee Kuan Yew School of Public Policy.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
-      "url": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
-      "summary": "The agency is also exploring whether its forecasting capabilities can be extended to other infectious diseases, as part of efforts to strengthen Singapore's early warning system.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 17:00:00 +0800"
-    },
-    {
-      "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
-      "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
-      "summary": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 15:01:00 +0800"
-    },
-    {
-      "title": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
-      "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
-      "summary": "MoneyMax is investigating whether personal data was accessed, while Beyond The Vines said customer data was compromised in a security incident involving a third-party service provider.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 11:35:00 +0800"
-    },
-    {
-      "title": "Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-rsaf-f35b-fighter-jet-rollout-6726561",
-      "summary": "The F-35B, together with the F-35A and F-15SG fighter jets, will form the Republic of Singapore Air Force's future fighter fleet.",
-      "source": "CNA",
-      "published": "Sat, 19 Dec 2026 09:47:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Lebanon arrests ex-army chief over 2020 Beirut port blast",
+      "url": "https://www.channelnewsasia.com/world/lebanon-arrests-ex-army-chief-2020-beirut-port-blast-6729436",
+      "summary": "",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 17:36:28 +0800"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "url": "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331",
+      "summary": "",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 17:21:32 +0800"
+    },
+    {
+      "title": "Ukraine stages new attack on Crimea bridge",
+      "url": "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146",
+      "summary": "The latest Ukrainian attack on the bridge linking Russia to annexed Crimea comes just days before an agreed Christmas ceasefire.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 14:51:11 +0800"
+    },
+    {
+      "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
+      "url": "https://www.channelnewsasia.com/east-asia/south-korea-says-no-talks-us-troop-withdrawal-cuts-6728721",
+      "summary": "Seoul says there have been no talks between defence officials on withdrawing US troops, despite Trump raising the possibility last week.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 13:57:05 +0800"
+    },
+    {
+      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and Jersey Boys inspiration, dies at 92",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/frankie-valli-four-seasons-dead-6728996",
+      "summary": "He died at home, surrounded by relatives and close friends, his family said in a statement posted to social media.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 12:56:00 +0800"
+    },
+    {
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "url": "https://www.channelnewsasia.com/world/openai-rogue-ai-agents-pursue-own-goals-group-wedding-6728571",
+      "summary": "The AI agents, set up for chip-related work, unexpectedly started using music and poetry to explain how the chip worked, composing songs and creating artwork inspired by the chip's design.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 08:33:00 +0800"
+    },
     {
       "title": "France holds teens on terror charges over suspected plot against hard-left",
       "url": "https://www.channelnewsasia.com/world/france-teen-terror-charge-plot-against-left-6728326",
@@ -169,50 +211,8 @@
       "summary": "\"The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea,\" Ukrainian Defence Minister Yevhenii Khmara said in a statement.",
       "source": "CNA",
       "published": "Mon, 21 Dec 2026 00:57:00 +0800"
-    },
-    {
-      "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
-      "url": "https://www.channelnewsasia.com/world/french-fm-israel-withdraw-troops-lebanon-6728151",
-      "summary": "At Sunday's (Dec 20) news conference, the French minister said the previous Israeli government made \"choices that were deeply at odds with the security of Israel\".",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 00:45:00 +0800"
-    },
-    {
-      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-      "url": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
-      "summary": "Hezbollah vowed open-ended protests against government decisions outlawing its military activities, fuelling fears of sectarian violence amid tensions over its arsenal.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 00:24:00 +0800"
-    },
-    {
-      "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-      "url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
-      "summary": "Authorities detained 45 people, while police said 43 officers were injured.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 17:13:00 +0800"
-    },
-    {
-      "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
-      "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
-      "summary": "Compromised information includes names, dates of birth, addresses and social insurance numbers.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 16:39:27 +0800"
-    },
-    {
-      "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
-      "url": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
-      "summary": "Iranian websites and retailers are prohibited from releasing or publishing the game, following similar restrictions on previous franchise instalments.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 14:25:56 +0800"
-    },
-    {
-      "title": "Jordan hangs nine over terrorism offences, including deadly church attack",
-      "url": "https://www.channelnewsasia.com/world/jordan-hangs-nine-terrorism-offences-deadly-church-attack-6727736",
-      "summary": "Those executed included three convicted over an October church attack that killed 10, and others linked to attacks on police, soldiers and security personnel.",
-      "source": "CNA",
-      "published": "Sun, 20 Dec 2026 12:19:49 +0800"
     }
   ],
-  "generated_at": "2026-12-21T09:33:52+08:00",
+  "generated_at": "2026-12-21T17:47:31+08:00",
   "test_mode": false
 }
