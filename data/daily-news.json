@@ -1,6 +1,20 @@
 {
   "singapore": [
     {
+      "title": "Smaller festive gatherings drive demand for mini buffets in Singapore",
+      "url": "https://www.channelnewsasia.com/singapore/smaller-festive-gatherings-demand-mini-buffets-6729591",
+      "summary": "Caterers are expanding their menus and rethinking delivery arrangements to meet changing consumer preferences while keeping rising costs in check.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 19:00:26 +0800"
+    },
+    {
+      "title": "Veteran diplomat Burhan Gafoor appointed Singapore Ambassador to US",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-ambassador-us-burhan-gafoor-6729531",
+      "summary": "Mr Gafoor most recently served as Singapore's Permanent Representative to the United Nations in New York, a position he held for 10 years.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 18:20:49 +0800"
+    },
+    {
       "title": "Marks & Spencer to close Raffles City outlet on Dec 31",
       "url": "https://www.channelnewsasia.com/lifestyle/living/marks-spencer-raffles-city-closure-6729271",
       "summary": "The Marks & Spencer outlet at Raffles City Shopping Centre first opened in 1986.",
@@ -85,28 +99,35 @@
       "published": "Mon, 21 Dec 2026 09:16:00 +0800"
     },
     {
-      "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
-      "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
-      "summary": "Singapore is seeking clarity on the US licensing process, with the country's standing as a trusted business and technology hub at stake, says Minister for Digital Development and Information Josephine Teo.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 09:00:00 +0800"
-    },
-    {
       "title": "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam",
       "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
       "summary": "The senior minister says Singapore is also considering legislative changes to tighten conditions over chips, though any new laws against illicit trade would be in its own interests and not in response to recent American rules.",
       "source": "CNA",
       "published": "Mon, 21 Dec 2026 09:00:00 +0800"
-    },
-    {
-      "title": "‘Important to set the record straight’: Singapore ‘perfectly legal’ booking centre in Megaspeed saga, says Shanmugam",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-booking-centre-megaspeed-chips-shanmugam-6725821",
-      "summary": "Senior Minister K Shanmugam stressed the need for an \"accurate narrative\" on Singapore's role in the global chips business, following damage to its reputation as a trusted business hub amid the Megaspeed case.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 09:00:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Two polar bears shot in Iceland after major operation: Reports",
+      "url": "https://www.channelnewsasia.com/world/two-polar-bears-shot-iceland-major-operation-6729771",
+      "summary": "",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 19:38:00 +0800"
+    },
+    {
+      "title": "Serbia's former PM arrested for alleged corruption",
+      "url": "https://www.channelnewsasia.com/world/serbias-former-pm-arrested-alleged-corruption-6729686",
+      "summary": "",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 19:06:54 +0800"
+    },
+    {
+      "title": "UK navy investigates comics' tracking device on aircraft carrier",
+      "url": "https://www.channelnewsasia.com/world/uk-navy-investigates-tracking-device-aircraft-carrier-youtube-boy-boy-6729486",
+      "summary": "Comedians Aleksa Vulovic and Alex Apollonov - who run the channel Boy Boy - said in a video posted on Sunday they had gained access to the HMS Prince of Wales last year and hid an AirTag onboard.",
+      "source": "CNA",
+      "published": "Mon, 21 Dec 2026 17:56:40 +0800"
+    },
     {
       "title": "Lebanon arrests ex-army chief over 2020 Beirut port blast",
       "url": "https://www.channelnewsasia.com/world/lebanon-arrests-ex-army-chief-2020-beirut-port-blast-6729436",
@@ -190,29 +211,8 @@
       "summary": "Israel has continued strikes despite a US-brokered October 2025 ceasefire, with at least 1,766 Palestinians killed since then.",
       "source": "CNA",
       "published": "Mon, 21 Dec 2026 01:40:00 +0800"
-    },
-    {
-      "title": "US Congress renews key intelligence surveillance tool",
-      "url": "https://www.channelnewsasia.com/world/us-congress-renew-intelligence-surveillance-tool-6728221",
-      "summary": "The programme allows warrantless surveillance of non-US citizens abroad and is backed by intelligence agencies.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 01:21:00 +0800"
-    },
-    {
-      "title": "US Congress passes sweeping reform of college sports",
-      "url": "https://www.channelnewsasia.com/world/us-congress-college-sport-pass-reform-6728201",
-      "summary": "",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 01:11:00 +0800"
-    },
-    {
-      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-      "url": "https://www.channelnewsasia.com/world/ukraine-strikes-halt-transport-crimean-bridge-6728171",
-      "summary": "\"The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea,\" Ukrainian Defence Minister Yevhenii Khmara said in a statement.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 00:57:00 +0800"
     }
   ],
-  "generated_at": "2026-12-21T17:47:31+08:00",
+  "generated_at": "2026-12-21T20:19:17+08:00",
   "test_mode": false
 }
