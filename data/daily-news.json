@@ -1,11 +1,88 @@
 {
   "singapore": [
     {
-      "title": "CNA Now: Malaysia's unity government faces turmoil, plus other news as it happens",
+      "title": "Woman jailed for repeatedly using twin sister's passport at immigration clearance",
+      "url": "https://www.channelnewsasia.com/singapore/woman-jailed-use-twin-sister-passport-6731551",
+      "summary": "Arwen Ooi would respond whenever the immigration officer called her by the name of her twin sister, Eowyn.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 16:00:38 +0800"
+    },
+    {
+      "title": "Singapore flu cases expected to remain elevated as flu season starts early in several countries",
+      "url": "https://www.channelnewsasia.com/singapore/flu-cases-elevated-season-early-overseas-countries-6731501",
+      "summary": "Some clinics in Singapore are seeing more flu patients, while more people are reporting falling ill during or after overseas holidays.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 15:38:39 +0800"
+    },
+    {
+      "title": "Man punched passenger over reclined seat on Scoot flight, gets jail",
+      "url": "https://www.channelnewsasia.com/singapore/scoot-flight-passenger-reclined-seat-assault-jail-6731426",
+      "summary": "The plane was diverted back to Singapore after the incident, but the man went on to slap another traveller and attack a police officer.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 15:27:00 +0800"
+    },
+    {
+      "title": "Heading to Orchard Road on Christmas Eve? Here's what to know about road closures and crowds",
+      "url": "https://www.channelnewsasia.com/singapore/orchard-road-christmas-eve-crowd-control-closures-6731221",
+      "summary": "The public is advised to check a live map from 5pm on Dec 24 for real-time crowd levels and area closures, and consider using Somerset MRT station instead of Orchard MRT station.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 13:15:00 +0800"
+    },
+    {
+      "title": "Delivering food, cleaning spills: How robots are being tested at Punggol Digital District",
+      "url": "https://www.channelnewsasia.com/singapore/robots-punggol-digital-district-food-delivery-cleaning-6731251",
+      "summary": "Punggol Digital District's advanced infrastructure supports robots carrying out everyday tasks, but experts say deploying them elsewhere could prove more challenging.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 12:56:32 +0800"
+    },
+    {
+      "title": "Avengers: Doomsday post-credits scene 'coming soon' to regular screenings in Singapore",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/avengers-doomsday-post-credits-scene-regular-screenings-singapore-6731246",
+      "summary": "Initially, only Infinity Vision-certified screenings of Avengers: Doomsday had the post-credits scene.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 12:39:21 +0800"
+    },
+    {
+      "title": "Famous Tokyo tonkatsu chain Maisen, where chefs must pass a pork cutlet test, coming to Singapore in January 2027",
+      "url": "https://www.channelnewsasia.com/lifestyle/dining/famous-tokyo-tonkatsu-chain-singapore-6731141",
+      "summary": "Fail the test and you can’t cook its tonkatsu. Even the Singapore outlet’s head chef underwent a month of training in Tokyo to earn his certification.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 12:27:16 +0800"
+    },
+    {
+      "title": "Pushing batteries to their limits: How labs test for fire risks",
+      "url": "https://www.channelnewsasia.com/singapore/battery-powerbank-fire-safety-testing-labs-6731201",
+      "summary": "From deliberate overcharging to exposure to extreme heat, batteries are put through a range of tests to determine whether they can fail safely.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 12:16:12 +0800"
+    },
+    {
+      "title": "Why do some organisations take so long to disclose data breaches, and are they obliged to go public?",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-data-breach-public-disclosure-obligations-6729501",
+      "summary": "While companies in Singapore are generally not legally obliged to publicly disclose data breaches, experts say waiting too long could leave affected individuals vulnerable and erode public trust.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 12:04:22 +0800"
+    },
+    {
+      "title": "PM Wong offers condolences over death of former Thai PM Chavalit Yongchaiyudh",
+      "url": "https://www.channelnewsasia.com/singapore/pm-wong-condolences-chavalit-yongchaiyudh-thailand-6731076",
+      "summary": "Prime Minister Lawrence Wong described Mr Chavalit as a “longstanding and valued friend of Singapore”, highlighting his contributions to bilateral defence cooperation and regional stability.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 11:11:39 +0800"
+    },
+    {
+      "title": "Commentary: Forget the cyber apocalypse, prepare for the cyber pandemic",
+      "url": "https://www.channelnewsasia.com/commentary/singapore-cyberattack-ai-data-breach-measures-pandemic-6730431",
+      "summary": "We don’t need to feel helpless while cyberattacks are reported every day. There is a helpful and familiar playbook, say Gaurav Keerthi and Benjamin Ang from the S Rajaratnam School of International Studies.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 10:32:00 +0800"
+    },
+    {
+      "title": "CNA Now: Malaysia Cabinet reshuffle goes ahead as BN withdraws support for Anwar, plus other news as it happens",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-22-live-blog-6729386",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
-      "published": "Tue, 22 Dec 2026 09:00:23 +0800"
+      "published": "Tue, 22 Dec 2026 09:00:00 +0800"
     },
     {
       "title": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions",
@@ -17,9 +94,9 @@
     {
       "title": "33 cases of physical abuse against public transport workers reported in first 11 months of 2026",
       "url": "https://www.channelnewsasia.com/singapore/public-transport-worker-physical-abuse-case-bus-captains-6730091",
-      "summary": "The figures come after an SBS Transit bus driver was punched twice by a passenger whom she had reminded to pay his fare.",
+      "summary": "The Land Transport Authority gave the figures after an SBS Transit bus driver was punched twice by a passenger whom she had reminded to pay his fare.",
       "source": "CNA",
-      "published": "Mon, 21 Dec 2026 22:29:06 +0800"
+      "published": "Mon, 21 Dec 2026 22:29:00 +0800"
     },
     {
       "title": "8 weeks' jail for hotpot waiter who repeatedly filmed women in toilet at Bugis mall",
@@ -27,90 +104,48 @@
       "summary": "Soh Guan Wei, 34, said he used the female toilet because the male toilet was dirty. A cleaner had previously told him he could use it after midnight if he checked that no one was inside.",
       "source": "CNA",
       "published": "Mon, 21 Dec 2026 22:06:00 +0800"
-    },
-    {
-      "title": "From international banking scandals to Megaspeed: Who is veteran investigator Nicky Tan?",
-      "url": "https://www.channelnewsasia.com/singapore/megaspeed-investigator-nicky-tan-nvidia-barings-bank-6729901",
-      "summary": "Before he was tasked by Singapore to examine Megaspeed's affairs, he led probes into Barings Bank's collapse and suspected fraud cases in Mauritius.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 21:22:00 +0800"
-    },
-    {
-      "title": "Car firm owner pleads guilty to cheating, criminal breach of trust; 30 victims lost about S$1.16 million",
-      "url": "https://www.channelnewsasia.com/singapore/car-firm-owner-pleads-guilty-cheating-criminal-breach-trust-30-victims-lost-about-s116-million-6729776",
-      "summary": "One victim had the car he bought repossessed by a credit company, only to have the replacement car he was lent towed as well.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 21:00:20 +0800"
-    },
-    {
-      "title": "Smaller festive gatherings drive demand for mini buffets in Singapore",
-      "url": "https://www.channelnewsasia.com/singapore/smaller-festive-gatherings-demand-mini-buffets-6729591",
-      "summary": "Caterers are expanding their menus and rethinking delivery arrangements to meet changing consumer preferences while keeping rising costs in check.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 19:00:26 +0800"
-    },
-    {
-      "title": "Veteran diplomat Burhan Gafoor appointed Singapore Ambassador to US",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-ambassador-us-burhan-gafoor-6729531",
-      "summary": "Mr Gafoor most recently served as Singapore's Permanent Representative to the United Nations in New York, a position he held for 10 years.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 18:20:49 +0800"
-    },
-    {
-      "title": "Marks & Spencer to close Raffles City outlet on Dec 31",
-      "url": "https://www.channelnewsasia.com/lifestyle/living/marks-spencer-raffles-city-closure-6729271",
-      "summary": "The Marks & Spencer outlet at Raffles City Shopping Centre first opened in 1986.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 16:27:00 +0800"
-    },
-    {
-      "title": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-      "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
-      "summary": "Several companies have similar listed addresses in Singapore, according to a US Federal Register notice. Some have previously been linked to cloud computing firm Megaspeed.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 15:58:48 +0800"
-    },
-    {
-      "title": "Audrey Fang death: Spanish prosecutors seek 23 years' jail for suspect Mitchell Ong",
-      "url": "https://www.channelnewsasia.com/singapore/audrey-fang-death-case-spain-mitchell-ong-jail-6729151",
-      "summary": "The victim’s family is seeking a longer jail term of 25 years for Mitchell Ong, alleging that he was financially motivated to kill her.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 15:29:00 +0800"
-    },
-    {
-      "title": "Singlish, kaya toast, onstage antics: Highlights from BTS' 3 Singapore Arirang concerts with 1 more to go",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-concert-highlights-singlish-kaya-toast-6729106",
-      "summary": "From RM's unsolicited Ya Kun shoutout and the members flexing their Singlish to spontaneous dance challenges and performances of old hits, here are some of our favourite moments from BTS' first three nights at the National Stadium.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 15:28:18 +0800"
-    },
-    {
-      "title": "Unauthorised planting in HDB estates sparks concerns over mosquito breeding, maintenance",
-      "url": "https://www.channelnewsasia.com/singapore/hdb-unauthorised-planting-mosquitoes-maintenance-6722481",
-      "summary": "While some residents welcome the removal of unauthorised greenery in their neighbourhoods, others are reluctant to part with plants they have tended to for years.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 14:33:00 +0800"
-    },
-    {
-      "title": "Kopitiam customers can enjoy 50-cent hot kopi and teh at 70 outlets all day until Dec 31",
-      "url": "https://www.channelnewsasia.com/lifestyle/dining/kopitiam-50-cents-hot-teh-kopi-2026-6728831",
-      "summary": "FairPrice Group announced on Sunday (Dec 20) that its food court chain, Kopitiam, will sell hot tea and coffee for 50 cents, all day, until Dec 31.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 11:44:27 +0800"
-    },
-    {
-      "title": "'I saw a handsome guy': Usher recounts surprise encounter with BTS' V at Singapore Arirang concert",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/usher-surprise-encounter-bts-v-singapore-arirang-6728696",
-      "summary": "After the usher's interaction with BTS' V caught fans' attention online, she shares what happened and recounts her reaction to the moment.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 10:48:13 +0800"
     }
   ],
   "world": [
     {
+      "title": "Trump administration agrees to sell Red Cross HQ to Trump's library foundation, Washington Post reports",
+      "url": "https://www.channelnewsasia.com/world/trump-administration-agrees-sell-red-cross-hq-trumps-library-foundation-washington-post-reports-6731041",
+      "summary": "",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 11:40:46 +0800"
+    },
+    {
+      "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+      "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011",
+      "summary": "Australian authorities believe overseas criminal syndicates are behind many of the recent cyberattacks, with officials warning that a second wave could be coming.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 11:17:17 +0800"
+    },
+    {
+      "title": "New Israeli PM seeks to show Trump he's the right kind of ally",
+      "url": "https://www.channelnewsasia.com/world/new-israeli-pm-seeks-show-trump-ally-israel-6731051",
+      "summary": "Iran and the Gaza peace plan are expected to dominate talks as Israel's new prime minister seeks to reset relations with Washington following Benjamin Netanyahu's departure.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 10:51:01 +0800"
+    },
+    {
+      "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
+      "url": "https://www.channelnewsasia.com/business/us-postal-service-cyber-incident-hacking-group-claims-6730846",
+      "summary": "",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 07:42:00 +0800"
+    },
+    {
+      "title": "Manchester City appeal hearing ends, decision due next month",
+      "url": "https://www.channelnewsasia.com/sport/manchester-city-appeal-hearing-ends-decision-due-next-month-6730821",
+      "summary": "",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 07:08:00 +0800"
+    },
+    {
       "title": "US lawmakers pass chip export restrictions aimed at China",
       "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
-      "summary": "House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race.",
+      "summary": "House lawmakers said passing the new measure - a combination of three Bills - was crucial to maintaining Washington's lead in the tech race.",
       "source": "CNA",
       "published": "Tue, 22 Dec 2026 06:32:00 +0800"
     },
@@ -134,6 +169,13 @@
       "summary": "Greenland Prime Minister Jens-Frederik Nielsen said the territory had prepared for a possible US operation to capture him amid US President Donald Trump’s threats to take over Greenland.",
       "source": "CNA",
       "published": "Tue, 22 Dec 2026 02:57:00 +0800"
+    },
+    {
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "url": "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481",
+      "summary": "",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 02:21:00 +0800"
     },
     {
       "title": "Netanyahu says attack on Iran scrapped, successor's party calls him liar",
@@ -169,50 +211,8 @@
       "summary": "The move consolidates Saddam's military and political influence after more than a decade of rule by his father over the east and large parts of the south of the oil-rich nation.",
       "source": "CNA",
       "published": "Mon, 21 Dec 2026 22:18:43 +0800"
-    },
-    {
-      "title": "Britain’s Andrew Mountbatten-Windsor says he feared ‘hostile threat’ from man",
-      "url": "https://www.channelnewsasia.com/world/britains-andrew-mountbatten-windsor-says-he-feared-hostile-threat-man-6729991",
-      "summary": "The former prince was giving evidence to an English court at the trial of a man charged with using threatening or abusive behaviour against him.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 21:33:41 +0800"
-    },
-    {
-      "title": "Two polar bears shot in Iceland after major operation: Reports",
-      "url": "https://www.channelnewsasia.com/world/two-polar-bears-shot-iceland-major-operation-6729771",
-      "summary": "",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 19:38:00 +0800"
-    },
-    {
-      "title": "Serbia's former PM arrested for alleged corruption",
-      "url": "https://www.channelnewsasia.com/world/serbias-former-pm-arrested-alleged-corruption-6729686",
-      "summary": "",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 19:06:54 +0800"
-    },
-    {
-      "title": "UK navy investigates comics' tracking device on aircraft carrier",
-      "url": "https://www.channelnewsasia.com/world/uk-navy-investigates-tracking-device-aircraft-carrier-youtube-boy-boy-6729486",
-      "summary": "Comedians Aleksa Vulovic and Alex Apollonov - who run the channel Boy Boy - said in a video posted on Sunday they had gained access to the HMS Prince of Wales last year and hid an AirTag onboard.",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 17:56:40 +0800"
-    },
-    {
-      "title": "Lebanon arrests ex-army chief over 2020 Beirut port blast",
-      "url": "https://www.channelnewsasia.com/world/lebanon-arrests-ex-army-chief-2020-beirut-port-blast-6729436",
-      "summary": "",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 17:36:28 +0800"
-    },
-    {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "url": "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331",
-      "summary": "",
-      "source": "CNA",
-      "published": "Mon, 21 Dec 2026 17:21:32 +0800"
     }
   ],
-  "generated_at": "2026-12-22T09:50:07+08:00",
+  "generated_at": "2026-12-22T16:03:17+08:00",
   "test_mode": false
 }
