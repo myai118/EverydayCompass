@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:15:56+08:00",
+  "updated_at": "2026-12-23T08:27:17+08:00",
   "events": [
     {
       "title": "A Spellbinding Christmas at Wisma Atria",
@@ -93,30 +93,6 @@
         "ongoing"
       ],
       "date_added": null
-    },
-    {
-      "title": "BTS THE CITY Supertrees Light & Music Experience",
-      "period": "12 Dec - 22 Dec 2026",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/bts-thecity-light-and-music-experience.html",
-      "overview": "As part of BTS THE CITY ARIRANG SINGAPORE, Gardens by the Bay iconic Supertrees will light up in synchrony with BTS music, including the new release ‘ARIRANG’.",
-      "time": "9.35pm",
-      "venue": "Supertree Grove",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Ending Soon",
-      "statusClass": "ending",
-      "tags": [
-        "ending",
-        "ongoing"
-      ],
-      "date_added": "2026-11-21"
     },
     {
       "title": "Christmas on A Great Street",
@@ -1246,6 +1222,29 @@
       "date_added": "2026-12-10"
     },
     {
+      "title": "Blast 27",
+      "category": "Event / Exhibition",
+      "overview": "Jan 31, 2027 - Jan 31, 2027 SCCC Multi-Purpose Hall, Level 7 Blast 27 Blast is Reverberance’s Chinese New Year concert, presenting Chinese wind-percussion music alongside the other musical… Concert",
+      "period": "Jan 31, 2027 - Jan 31, 2027",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/blast-27/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-23"
+    },
+    {
       "title": "Broken Social Scene",
       "category": "Event",
       "overview": "For many bands, there are long stretches when nothing seems to happen, at least from the outside. Years pass, the culture shifts, and the audience waits for a signal, unsure whether the silence marks exhaustion, reinvention, or simply life happening offstage.",
@@ -1731,6 +1730,29 @@
       "date_added": "2026-11-26"
     },
     {
+      "title": "Once Upon a Time:…",
+      "category": "Event / Exhibition",
+      "overview": "Jan 30, 2027 - Jan 31, 2027 VivoCity Amphitheatre, Level 3 Once Upon a Time:… The TENG Ensemble returns to VivoCity for a fun-filled, family-friendly musical concert with storytelling about… Concert",
+      "period": "Jan 30, 2027 - Jan 31, 2027",
+      "time": "Check official information",
+      "venue": "Singapore Chinese Cultural Centre",
+      "link": "https://singaporeccc.org.sg/events/once-upon-a-time-g-o-a-t-greatest-of-all-time/",
+      "source_key": "sccc",
+      "source": "Singapore Chinese Cultural Centre",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Upcoming",
+      "statusClass": "upcoming",
+      "tags": [
+        "upcoming"
+      ],
+      "date_added": "2026-12-23"
+    },
+    {
       "title": "Rock Rosettes: Rocking Out the Year",
       "category": "Event",
       "overview": "There is no better way to wrap up the year than through the universal language of rock and roll.",
@@ -2047,10 +2069,47 @@
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 15
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 8
+    },
+    "esplanade": {
+      "status": "fallback",
+      "count": 38,
+      "error": "zero usable Esplanade events; preserving previous source records"
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2059,8 +2118,8 @@
       "name": "Singapore Chinese Cultural Centre",
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
-      "count": 13,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "count": 15,
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2069,8 +2128,8 @@
       "name": "Gardens by the Bay",
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
-      "count": 9,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "count": 8,
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2090,7 +2149,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2120,7 +2179,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2130,7 +2189,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2140,7 +2199,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2150,7 +2209,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2160,7 +2219,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-22T10:06:42+08:00",
+      "last_success": "2026-12-23T08:26:50+08:00",
       "error": "",
       "needs_reader_review": false
     }
