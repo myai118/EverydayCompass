@@ -1,6 +1,20 @@
 {
   "singapore": [
     {
+      "title": "CNA Now: US tech stocks down as chip export restrictions bill passes, plus other news as it happens",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-23-live-blog-6731266",
+      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 09:05:55 +0800"
+    },
+    {
+      "title": "How charities are adapting to a tougher giving landscape this festive season",
+      "url": "https://www.channelnewsasia.com/singapore/charities-fundraising-festive-season-donations-volunteers-6731546",
+      "summary": "Amid cost pressures, growing competition for donations and shifting donor preferences, charities are finding ways to keep the spirit of giving alive in an “increasingly complex” fundraising environment.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 06:00:00 +0800"
+    },
+    {
       "title": "RTS Link fares set at S$9 from Singapore, RM9 from Johor Bahru",
       "url": "https://www.channelnewsasia.com/asia/johor-bahru-singapore-rts-link-6731496",
       "summary": "The fares were determined \"based on ridership studies and financial modelling, taking into account projected passenger demand\", said RTS Operations.",
@@ -90,23 +104,79 @@
       "summary": "Prime Minister Lawrence Wong described Mr Chavalit as a “longstanding and valued friend of Singapore”, highlighting his contributions to bilateral defence cooperation and regional stability.",
       "source": "CNA",
       "published": "Tue, 22 Dec 2026 11:11:39 +0800"
-    },
-    {
-      "title": "Commentary: Forget the cyber apocalypse, prepare for the cyber pandemic",
-      "url": "https://www.channelnewsasia.com/commentary/singapore-cyberattack-ai-data-breach-measures-pandemic-6730431",
-      "summary": "We don’t need to feel helpless while cyberattacks are reported every day. There is a helpful and familiar playbook, say Gaurav Keerthi and Benjamin Ang from the S Rajaratnam School of International Studies.",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 10:32:00 +0800"
-    },
-    {
-      "title": "CNA Now: East Coast Integrated Depot to fully open with 3 new MRT stations, plus other news as it happens",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-22-live-blog-6729386",
-      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 09:00:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "SpaceX lands Starship upper stage and booster in major advance",
+      "url": "https://www.channelnewsasia.com/world/spacex-starship-recovery-elon-musk-rocket-6732821",
+      "summary": "“Today marks the first time in history that an orbital rocket has been recovered in its entirety,” Elon Musk said on X, celebrating the successful recovery after an earlier failed attempt last month.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 05:38:00 +0800"
+    },
+    {
+      "title": "Trump says his foundation buying Red Cross HQ for White House annex",
+      "url": "https://www.channelnewsasia.com/world/trump-foundation-red-cross-hq-6732796",
+      "summary": "Democrats called the deal “corrupt self-dealing”, while the Red Cross said there was “no legal basis” for the sale.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 05:07:00 +0800"
+    },
+    {
+      "title": "Flavio Bolsonaro targeted in Brazil money laundering raids",
+      "url": "https://www.channelnewsasia.com/world/flavio-bolsonaro-targeted-in-brazil-money-laundering-raids-6732751",
+      "summary": "The investigation also involves claims that money was hidden through companies, bank accounts and sports betting platforms.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 04:53:00 +0800"
+    },
+    {
+      "title": "Maradona medical team convicted over football icon's death",
+      "url": "https://www.channelnewsasia.com/world/diego-maradona-argentina-court-medical-team-guilty-6732716",
+      "summary": "An Argentine court found six medical workers guilty of negligence in Diego Maradona’s death and sentenced them to up to 10 years in prison.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 03:46:52 +0800"
+    },
+    {
+      "title": "Threat of renewed US-China chip war hits stocks",
+      "url": "https://www.channelnewsasia.com/world/stocks-wall-street-chips-china-export-us-nvidia-6732706",
+      "summary": "",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 03:12:00 +0800"
+    },
+    {
+      "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626",
+      "summary": "Nvidia will keep ownership of some AI chip systems and rent them to customers so it can track their location and prevent illegal exports.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 02:47:00 +0800"
+    },
+    {
+      "title": "New Israel PM meets Trump as Iran looms",
+      "url": "https://www.channelnewsasia.com/world/israel-pm-gadi-eisenkot-trump-iran-6732511",
+      "summary": "Israel's new Prime Minister Gadi Eisenkot will be aiming to earn the friendship of Donald Trump - a close partner of his divisive predecessor Benjamin Netanyahu - and to reverse dwindling support for Israel in the United States.",
+      "source": "CNA",
+      "published": "Wed, 23 Dec 2026 01:33:00 +0800"
+    },
+    {
+      "title": "Thousands greet Stonehenge sunrise as longer days return",
+      "url": "https://www.channelnewsasia.com/world/thousands-greet-stonehenge-sunrise-longer-days-return-6732151",
+      "summary": "People dressed in pagan and druid costumes danced and cheered as the golden sun shone through the prehistoric standing stones on Tuesday (Dec 22).",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 22:15:17 +0800"
+    },
+    {
+      "title": "El Nino to peak in January but remain very strong through March",
+      "url": "https://www.channelnewsasia.com/world/el-nino-climate-change-predictions-peak-2027-un-weather-agency-6732226",
+      "summary": "The current El Nino climate phenomenon is the strongest since modern records began in 1950, and is likely to reach “maximum intensity” in January before gradually weakening, the United Nations’ weather and climate agency said on Tuesday (Dec 22).",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 22:01:18 +0800"
+    },
+    {
+      "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+      "url": "https://www.channelnewsasia.com/world/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-6732206",
+      "summary": "President Volodymyr Zelenskyy shared footage on X on Tuesday (Dec 22) of what appeared to be the country's new domestically produced FP-7 ballistic missile striking a target. He did not say what had been struck, or where the target was located.",
+      "source": "CNA",
+      "published": "Tue, 22 Dec 2026 21:49:22 +0800"
+    },
     {
       "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
       "url": "https://www.channelnewsasia.com/world/spacex-aims-cap-starship-flight-unprecedented-rocket-recovery-6731921",
@@ -141,78 +211,8 @@
       "summary": "Australian authorities believe overseas criminal syndicates are behind many of the recent cyberattacks, with officials warning that a second wave could be coming.",
       "source": "CNA",
       "published": "Tue, 22 Dec 2026 11:17:17 +0800"
-    },
-    {
-      "title": "New Israeli PM seeks to show Trump he's the right kind of ally",
-      "url": "https://www.channelnewsasia.com/world/new-israeli-pm-seeks-show-trump-ally-israel-6731051",
-      "summary": "Iran and the Gaza peace plan are expected to dominate talks as Israel's new prime minister seeks to reset relations with Washington following Benjamin Netanyahu's departure.",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 10:51:01 +0800"
-    },
-    {
-      "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
-      "url": "https://www.channelnewsasia.com/business/us-postal-service-cyber-incident-hacking-group-claims-6730846",
-      "summary": "",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 07:42:00 +0800"
-    },
-    {
-      "title": "Manchester City appeal hearing ends, decision due next month",
-      "url": "https://www.channelnewsasia.com/sport/manchester-city-appeal-hearing-ends-decision-due-next-month-6730821",
-      "summary": "",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 07:08:00 +0800"
-    },
-    {
-      "title": "US lawmakers pass chip export restrictions aimed at China",
-      "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
-      "summary": "House lawmakers said passing the new measure - a combination of three Bills - was crucial to maintaining Washington's lead in the tech race.",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 06:32:00 +0800"
-    },
-    {
-      "title": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence",
-      "url": "https://www.channelnewsasia.com/world/supermarket-killing-racist-attack-gendron-buffalo-death-penalty-6730711",
-      "summary": "Payton Gendron, who is already serving a life sentence, will return to court next year for a separate hearing to determine whether he will face the death penalty.",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 05:41:00 +0800"
-    },
-    {
-      "title": "Russian attacks on Zaporizhzhia up 'severalfold', Zelenskyy says",
-      "url": "https://www.channelnewsasia.com/world/ukraine-russia-zelenskyy-zaporizhzhia-strikes-6730606",
-      "summary": "Ukrainian President Volodymyr Zelenskyy said \"the challenges the city is facing right now are extremely difficult\".",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 04:40:00 +0800"
-    },
-    {
-      "title": "Greenland made plan for possible kidnapping of PM during US tensions",
-      "url": "https://www.channelnewsasia.com/world/greenland-nielsen-us-trump-capture-operation-6730461",
-      "summary": "Greenland Prime Minister Jens-Frederik Nielsen said the territory had prepared for a possible US operation to capture him amid US President Donald Trump’s threats to take over Greenland.",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 02:57:00 +0800"
-    },
-    {
-      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-      "url": "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481",
-      "summary": "",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 02:21:00 +0800"
-    },
-    {
-      "title": "Netanyahu says attack on Iran scrapped, successor's party calls him liar",
-      "url": "https://www.channelnewsasia.com/world/israel-netanyahu-iran-attack-eisenkot-6730416",
-      "summary": "Israeli Prime Minister Gadi Eisenkot denied his predecessor Benjamin Netanyahu’s claim that he cancelled a planned attack on Iran, calling the accusations “lies and untruths”.",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 01:52:00 +0800"
-    },
-    {
-      "title": "Wall Street closes higher for fourth straight day as Alphabet, Meta climb",
-      "url": "https://www.channelnewsasia.com/world/wall-street-stocks-megacaps-ai-chip-nvidia-huang-6730376",
-      "summary": "",
-      "source": "CNA",
-      "published": "Tue, 22 Dec 2026 01:33:00 +0800"
     }
   ],
-  "generated_at": "2026-12-22T20:04:10+08:00",
+  "generated_at": "2026-12-23T09:18:04+08:00",
   "test_mode": false
 }
