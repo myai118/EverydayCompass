@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "Personal data of about 1.1 million people accessed in NHG Health cyber breach",
+      "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
+      "summary": "Information accessed includes names, contact details, NRIC numbers, ages and administrative codes for chronic diseases. Patient medical records, credit card details and banking information were not accessed.",
+      "source": "CNA",
+      "published": "Thu, 24 Dec 2026 15:59:00 +0800"
+    },
+    {
       "title": "Man took phone left behind in Jewel Changi Airport toilet, jailed as he cannot pay fine",
       "url": "https://www.channelnewsasia.com/singapore/man-took-phone-toilet-jail-6735636",
       "summary": "In mitigation, he said he kept the phone so the police would not accuse him of stealing it.",
@@ -12,7 +19,7 @@
       "url": "https://www.channelnewsasia.com/singapore/bus-operator-yyx-apology-cte-bke-chase-incident-6735491",
       "summary": "\"We extend our sincerest apologies for the pain and distress that this incident has caused, and we wish those injured a full and speedy recovery,\" says the bus operator.",
       "source": "CNA",
-      "published": "Thu, 24 Dec 2026 13:32:46 +0800"
+      "published": "Thu, 24 Dec 2026 13:32:00 +0800"
     },
     {
       "title": "From Bendemeer to Shangri-La: 9 fatal police shootings in Singapore",
@@ -24,7 +31,7 @@
     {
       "title": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
       "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476",
-      "summary": "The charging comes after news of Nvidia CEO Jensen Huang's affairs broke, including one with former Megaspeed CEO Alice Huang.",
+      "summary": "The charging comes after Senior Minister K Shanmugam told CNA in an interview that the Attorney-General's Chambers (AGC) had found a legal basis for potential further action against Megaspeed.",
       "source": "CNA",
       "published": "Thu, 24 Dec 2026 12:20:00 +0800"
     },
@@ -36,13 +43,6 @@
       "published": "Thu, 24 Dec 2026 11:50:00 +0800"
     },
     {
-      "title": "CNA Now: Police 'did what was necessary' to stop bus driver, says Shanmugam, plus other news as it happens",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-24-live-blog-6733876",
-      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-      "source": "CNA",
-      "published": "Thu, 24 Dec 2026 09:43:59 +0800"
-    },
-    {
       "title": "‘It’s love’: Meet the German actor who has played Santa Claus in Singapore for 20 years",
       "url": "https://www.channelnewsasia.com/singapore/peer-metze-santa-claus-german-christmas-6732056",
       "summary": "Peer Metze has helped families create Christmas memories since 2007. But behind the red suit and white beard is a man who holds on to memories of his own, of family and a country that no longer exists.",
@@ -50,16 +50,23 @@
       "published": "Thu, 24 Dec 2026 09:43:04 +0800"
     },
     {
-      "title": "The Christmas shop owner in Geylang keeping a century-old family business going",
-      "url": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
-      "summary": "Every September, Mr Derrick Tan transforms his bicycle shop along Geylang Road into a Christmas wonderland.",
+      "title": "CNA Now: Ong Ye Kung apologises for NHG Health data breach, plus other news as it happens",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-24-live-blog-6733876",
+      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
-      "published": "Thu, 24 Dec 2026 06:00:00 +0800"
+      "published": "Thu, 24 Dec 2026 09:43:00 +0800"
     },
     {
       "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
       "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
       "summary": "Cybersecurity experts and business groups cautioned, however, that excessive penalties could backfire if organisations lack the resources to comply rather than the willingness to do so.",
+      "source": "CNA",
+      "published": "Thu, 24 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "title": "The Christmas shop owner in Geylang keeping a century-old family business going",
+      "url": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
+      "summary": "Every September, Mr Derrick Tan transforms his bicycle shop along Geylang Road into a Christmas wonderland.",
       "source": "CNA",
       "published": "Thu, 24 Dec 2026 06:00:00 +0800"
     },
@@ -97,13 +104,6 @@
       "summary": "From methamphetamine mixed with etomidate to harmful chemicals released when vape liquids are heated, scientists at the Health Sciences Authority are working to identify what users may unknowingly be inhaling.",
       "source": "CNA",
       "published": "Wed, 23 Dec 2026 16:37:00 +0800"
-    },
-    {
-      "title": "Singapore steps up border health measures for MERS after cases in China’s Xinjiang region",
-      "url": "https://www.channelnewsasia.com/singapore/cda-singapore-mers-china-6733796",
-      "summary": "No cases have been reported locally, said the Communicable Diseases Agency.",
-      "source": "CNA",
-      "published": "Wed, 23 Dec 2026 16:20:00 +0800"
     }
   ],
   "world": [
@@ -213,6 +213,6 @@
       "published": "Thu, 24 Dec 2026 03:33:00 +0800"
     }
   ],
-  "generated_at": "2026-12-24T15:20:27+08:00",
+  "generated_at": "2026-12-24T19:55:42+08:00",
   "test_mode": false
 }
