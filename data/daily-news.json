@@ -1,6 +1,20 @@
 {
   "singapore": [
     {
+      "title": "120 evacuated from Teban Gardens HDB block after Christmas morning fire",
+      "url": "https://www.channelnewsasia.com/singapore/teban-gardens-fire-christmas-morning-scdf-6736896",
+      "summary": "Two people who were nearby helped alert residents to the fire and assisted with evacuation efforts before firefighters arrived.",
+      "source": "CNA",
+      "published": "Fri, 25 Dec 2026 18:18:39 +0800"
+    },
+    {
+      "title": "How victims of CTE bus incident can seek compensation for vehicle damage and injuries",
+      "url": "https://www.channelnewsasia.com/singapore/cte-bus-incident-police-chase-insurance-claims-compensation-victims-injuries-6736226",
+      "summary": "Insurance experts and lawyers tell CNA why vehicle repair costs may be harder to recover than compensation for injuries.",
+      "source": "CNA",
+      "published": "Fri, 25 Dec 2026 15:30:00 +0800"
+    },
+    {
       "title": "I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt",
       "url": "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606",
       "summary": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA’s Nicole Lam.",
@@ -8,16 +22,16 @@
       "published": "Fri, 25 Dec 2026 12:00:00 +0800"
     },
     {
-      "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
-      "url": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
-      "summary": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.",
+      "title": "'I feel quite loved': Singapore's youngest Catholic priest on finding his calling and why this Christmas feels different",
+      "url": "https://www.channelnewsasia.com/singapore/father-marcus-chew-christmas-youngest-catholic-priest-6735931",
+      "summary": "Reverend Father Marcus Chew spent much of his 20s training to become a Catholic priest. Now 31, he reflects on the experiences that shaped his decision and the joys and challenges of the life he has chosen.",
       "source": "CNA",
       "published": "Fri, 25 Dec 2026 06:00:00 +0800"
     },
     {
-      "title": "'I feel quite loved': Singapore's youngest Catholic priest on finding his calling and why this Christmas feels different",
-      "url": "https://www.channelnewsasia.com/singapore/father-marcus-chew-christmas-youngest-catholic-priest-6735931",
-      "summary": "Reverend Father Marcus Chew spent much of his 20s training to become a Catholic priest. Now 31, he reflects on the experiences that shaped his decision and the joys and challenges of the life he has chosen.",
+      "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
+      "url": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
+      "summary": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.",
       "source": "CNA",
       "published": "Fri, 25 Dec 2026 06:00:00 +0800"
     },
@@ -90,20 +104,6 @@
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
       "published": "Thu, 24 Dec 2026 09:43:00 +0800"
-    },
-    {
-      "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
-      "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
-      "summary": "Cybersecurity experts and business groups cautioned, however, that excessive penalties could backfire if organisations lack the resources to comply rather than the willingness to do so.",
-      "source": "CNA",
-      "published": "Thu, 24 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "The Christmas shop owner in Geylang keeping a century-old family business going",
-      "url": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
-      "summary": "Every September, Mr Derrick Tan transforms his bicycle shop along Geylang Road into a Christmas wonderland.",
-      "source": "CNA",
-      "published": "Thu, 24 Dec 2026 06:00:00 +0800"
     }
   ],
   "world": [
@@ -213,6 +213,6 @@
       "published": "Thu, 24 Dec 2026 09:55:15 +0800"
     }
   ],
-  "generated_at": "2026-12-25T15:06:54+08:00",
+  "generated_at": "2026-12-25T19:47:01+08:00",
   "test_mode": false
 }
