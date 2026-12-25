@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt",
+      "url": "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606",
+      "summary": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA’s Nicole Lam.",
+      "source": "CNA",
+      "published": "Fri, 25 Dec 2026 12:00:00 +0800"
+    },
+    {
       "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
       "url": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
       "summary": "Security experts point to the need for a review covering how long it took to stop the vehicle, possible alternatives to gunfire and how motorists are warned.",
@@ -85,13 +92,6 @@
       "published": "Thu, 24 Dec 2026 09:43:00 +0800"
     },
     {
-      "title": "The Christmas shop owner in Geylang keeping a century-old family business going",
-      "url": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
-      "summary": "Every September, Mr Derrick Tan transforms his bicycle shop along Geylang Road into a Christmas wonderland.",
-      "source": "CNA",
-      "published": "Thu, 24 Dec 2026 06:00:00 +0800"
-    },
-    {
       "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
       "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
       "summary": "Cybersecurity experts and business groups cautioned, however, that excessive penalties could backfire if organisations lack the resources to comply rather than the willingness to do so.",
@@ -99,17 +99,38 @@
       "published": "Thu, 24 Dec 2026 06:00:00 +0800"
     },
     {
-      "title": "Bus driver who drove ‘dangerously’ along expressways, ramming into vehicles, dies after being shot by police",
-      "url": "https://www.channelnewsasia.com/singapore/bus-collisions-bke-cte-police-chase-expressway-shots-fired-6734616",
-      "summary": "Given the “serious threat to public safety” posed by the ramming of multiple vehicles, officers from the Special Operations Command were deployed to intervene, said the police.",
+      "title": "The Christmas shop owner in Geylang keeping a century-old family business going",
+      "url": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
+      "summary": "Every September, Mr Derrick Tan transforms his bicycle shop along Geylang Road into a Christmas wonderland.",
       "source": "CNA",
-      "published": "Thu, 24 Dec 2026 02:30:00 +0800"
+      "published": "Thu, 24 Dec 2026 06:00:00 +0800"
     }
   ],
   "world": [
     {
-      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
-      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+      "title": "Australia's Sydney shivers through coldest Christmas in years",
+      "url": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631",
+      "summary": "A rare summer chill swept through Sydney, after Christmas Eve rain and a coastal low pressure system made 17°C feel like 13°C.",
+      "source": "CNA",
+      "published": "Fri, 25 Dec 2026 14:55:00 +0800"
+    },
+    {
+      "title": "Trump says weighing whether Cuba military action necessary: NBC",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
+      "summary": "Donald Trump said he will decide in the “next couple of weeks” whether military action against Cuba is necessary.",
+      "source": "CNA",
+      "published": "Fri, 25 Dec 2026 11:03:00 +0800"
+    },
+    {
+      "title": "China shares lab findings on MERS cases: WHO",
+      "url": "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211",
+      "summary": "Beijing notified the WHO of the three cases - one fatal, two hospitalised - on Dec 18.",
+      "source": "CNA",
+      "published": "Fri, 25 Dec 2026 09:49:00 +0800"
+    },
+    {
+      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
       "summary": "",
       "source": "CNA",
       "published": "Fri, 25 Dec 2026 07:08:00 +0800"
@@ -190,29 +211,8 @@
       "summary": "The man was beaten by nearby witnesses after throwing the children out of the window.",
       "source": "CNA",
       "published": "Thu, 24 Dec 2026 09:55:15 +0800"
-    },
-    {
-      "title": "Catherine Pollard sworn in as UN interim leader",
-      "url": "https://www.channelnewsasia.com/world/catherine-pollard-sworn-in-un-interim-leader-6735226",
-      "summary": "",
-      "source": "CNA",
-      "published": "Thu, 24 Dec 2026 09:54:19 +0800"
-    },
-    {
-      "title": "Ukraine truce starts after day of massive Russian attacks",
-      "url": "https://www.channelnewsasia.com/world/ukraine-truce-starts-after-day-massive-russian-attacks-6735201",
-      "summary": "The fragile Christmas ceasefire began after a wave of Russian missile and drone attacks killed at least a dozen people across Ukraine, with both sides vowing to retaliate if the agreement is violated.",
-      "source": "CNA",
-      "published": "Thu, 24 Dec 2026 09:33:00 +0800"
-    },
-    {
-      "title": "WHO says COVID-19 jabs still effective",
-      "url": "https://www.channelnewsasia.com/world/who-covid-19-jabs-vaccines-still-effective-6735191",
-      "summary": "",
-      "source": "CNA",
-      "published": "Thu, 24 Dec 2026 09:18:37 +0800"
     }
   ],
-  "generated_at": "2026-12-25T08:41:52+08:00",
+  "generated_at": "2026-12-25T15:06:54+08:00",
   "test_mode": false
 }
