@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:47:37+08:00",
+  "updated_at": "2026-12-28T07:48:04+08:00",
   "events": [
     {
       "title": "A Spellbinding Christmas at Wisma Atria",
@@ -725,6 +725,29 @@
         "ongoing"
       ],
       "date_added": "2026-12-10"
+    },
+    {
+      "title": "Programmes at Mercedes-Benz Studio Singapore",
+      "period": "Ongoing",
+      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/programmes-at-mercedes-benz-studio-singapore.html",
+      "overview": "Take part in a range of workshops or enjoy a Studio-exclusive menu and tasting experience by new resident culinary partner LOULOUCA while enjoying the views of the Gardens.",
+      "time": "Wed - Fri: 4.00pm - 10.00pm Sat & Sun: 8.00am - 10.00pm",
+      "venue": "SG50 Lattice",
+      "category": "Event / Exhibition",
+      "source_key": "gardens",
+      "source": "Gardens by the Bay",
+      "why": "See the official organiser page for the latest visitor information.",
+      "mrt": "Check directions",
+      "duration": "Flexible",
+      "adult": "Check official information",
+      "senior": "Check official information",
+      "child": "Check official information",
+      "status": "Ongoing",
+      "statusClass": "",
+      "tags": [
+        "ongoing"
+      ],
+      "date_added": "2026-12-28"
     },
     {
       "title": "Punggol Stories",
@@ -1462,29 +1485,6 @@
       "date_added": "2026-12-25"
     },
     {
-      "title": "Get Crafty! – Poinsettia Metal Embossing by When Stars Align",
-      "period": "26 Dec - 27 Dec 2027",
-      "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-poinsettia-metal-embossing-by-when-stars-align.html",
-      "overview": "Discover the art of metal embossing as you shape poinsettia and holly designs on aluminium using stencils. Bring petals, leaves and berries to life with texture, then frame your artwork to display at home or gift to someone special.",
-      "time": "10.00am - 6.00pm",
-      "venue": "Australian Garden, Flower Dome",
-      "category": "Event / Exhibition",
-      "source_key": "gardens",
-      "source": "Gardens by the Bay",
-      "why": "See the official organiser page for the latest visitor information.",
-      "mrt": "Check directions",
-      "duration": "Flexible",
-      "adult": "Check official information",
-      "senior": "Check official information",
-      "child": "Check official information",
-      "status": "Upcoming",
-      "statusClass": "upcoming",
-      "tags": [
-        "upcoming"
-      ],
-      "date_added": "2026-11-27"
-    },
-    {
       "title": "Get Crafty! – Snow Globe by Esty Art",
       "period": "3 Jan 2027",
       "link": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/get-crafty-snow-globe-by-esty-art.html",
@@ -2185,10 +2185,47 @@
     }
   ],
   "source_report": {
-    "artscience": {
+    "sccc": {
+      "status": "fresh",
+      "count": 16
+    },
+    "gardens": {
+      "status": "fresh",
+      "count": 12
+    },
+    "esplanade": {
+      "status": "fallback",
+      "count": 38,
+      "error": "zero usable Esplanade events; preserving previous source records"
+    },
+    "national_museum": {
+      "status": "fresh",
+      "count": 2
+    },
+    "national_gallery": {
       "status": "fallback",
       "count": 0,
-      "error": "https://www.marinabaysands.com/museum.html: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.marinabaysands.com/museum.html\", waiting until \"commit\"\n; "
+      "error": "https://www.nationalgallery.sg/sg/en/whats-on.html: zero usable events; preserving previous source records"
+    },
+    "ura": {
+      "status": "fresh",
+      "count": 1
+    },
+    "nlb": {
+      "status": "fresh",
+      "count": 6
+    },
+    "visit_singapore": {
+      "status": "fresh",
+      "count": 12
+    },
+    "catch_sg": {
+      "status": "fresh",
+      "count": 0
+    },
+    "science_centre": {
+      "status": "fresh",
+      "count": 1
     }
   },
   "sources": [
@@ -2198,7 +2235,7 @@
       "url": "https://singaporeccc.org.sg/events/",
       "status": "ok",
       "count": 16,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2208,7 +2245,7 @@
       "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2228,7 +2265,7 @@
       "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/exhibition/exhibitions",
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2258,7 +2295,7 @@
       "url": "https://www.ura.gov.sg/get-involved/events-and-exhibitions/",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2268,7 +2305,7 @@
       "url": "https://exhibitions.nlb.gov.sg/current-exhibitions/",
       "status": "ok",
       "count": 6,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2278,7 +2315,7 @@
       "url": "https://www.visitsingapore.com/things-to-do/top-things-to-do/",
       "status": "ok",
       "count": 12,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2288,7 +2325,7 @@
       "url": "https://www.catch.sg/Event",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     },
@@ -2298,7 +2335,7 @@
       "url": "https://www.science.edu.sg/whats-on",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-27T07:38:29+08:00",
+      "last_success": "2026-12-28T07:47:39+08:00",
       "error": "",
       "needs_reader_review": false
     }
