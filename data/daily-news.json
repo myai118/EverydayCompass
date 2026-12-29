@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "A Hot Hideout to close first outlet at NTU in January as it has 'outgrown' space, new outlet in nearby mall opening",
+      "url": "https://www.channelnewsasia.com/lifestyle/dining/hot-hideout-ntu-closure-january-2027-6740711",
+      "summary": "The upcoming closure was announced in a social media post on Monday (Dec 28).",
+      "source": "CNA",
+      "published": "Tue, 29 Dec 2026 12:38:09 +0800"
+    },
+    {
       "title": "Endowus customer data downloaded without authorisation in third-party security breach",
       "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
       "summary": "In emails to affected customers, Endowus said information such as email addresses, names and broker account numbers was accessed without authorisation.",
@@ -97,16 +104,16 @@
       "summary": "The 28-year-old faces a mix of charges, including dodging NS obligations, making indecent communications and promoting feelings of disharmony between racial and religious groups.",
       "source": "CNA",
       "published": "Mon, 28 Dec 2026 12:48:00 +0800"
-    },
-    {
-      "title": "Over 1.2 tonnes of cannabis seized across 3 countries in Singapore-led operation",
-      "url": "https://www.channelnewsasia.com/singapore/12-tonnes-cannabis-seized-singapore-uk-thailand-6739061",
-      "summary": "Seven people were arrested, including a key member of the network who was sentenced to nine years’ imprisonment in the UK.",
-      "source": "CNA",
-      "published": "Mon, 28 Dec 2026 12:23:52 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Is the US attack on Cuba legal?",
+      "url": "https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356",
+      "summary": "UN Secretary-General Antonio Guterres said the attacks violated international law, which prohibits the use of force in international relations except for narrow exceptions.",
+      "source": "CNA",
+      "published": "Tue, 29 Dec 2026 12:17:00 +0800"
+    },
     {
       "title": "Thousands rally in Europe against US strikes on Cuba",
       "url": "https://www.channelnewsasia.com/world/europe-demonstrators-protest-us-cuba-strikes-6740446",
@@ -204,15 +211,8 @@
       "summary": "Some banks have described their companies' cyber defence budgets as virtually unlimited, as firms scramble to protect themselves from cyberattacks.",
       "source": "CNA",
       "published": "Mon, 28 Dec 2026 19:03:00 +0800"
-    },
-    {
-      "title": "Dismay, condemnation as world reacts to US military strikes on Cuba",
-      "url": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396",
-      "summary": "US military strikes on Cuba have drawn international condemnation, with some politicians questioning their legality and warning against further escalation.",
-      "source": "CNA",
-      "published": "Mon, 28 Dec 2026 18:45:00 +0800"
     }
   ],
-  "generated_at": "2026-12-29T11:59:00+08:00",
+  "generated_at": "2026-12-29T12:58:39+08:00",
   "test_mode": false
 }
