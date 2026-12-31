@@ -52,7 +52,7 @@
     {
       "title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
       "url": "https://www.channelnewsasia.com/singapore/man-charged-driving-drugged-killing-pedestrian-pasir-ris-6744151",
-      "summary": "The vehicle mounted a centre divider and fatally struck a 61-year-old woman.",
+      "summary": "The vehicle mounted a centre divider and fatally struck a 55-year-old woman.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 12:24:00 +0800"
     },
@@ -99,7 +99,7 @@
       "published": "Thu, 31 Dec 2026 09:45:06 +0800"
     },
     {
-      "title": "CNA Now: Singapore sees rise in cyber incidents amid growing AI-enabled threats, plus other news as it happens",
+      "title": "CNA Now: Singapore and the world prepare to ring in 2027, and other news as it happens",
       "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-31-live-blog-new-years-eve-6743041",
       "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
       "source": "CNA",
@@ -108,11 +108,32 @@
   ],
   "world": [
     {
-      "title": "Trump hits refined copper imports with 15% import tariff",
+      "title": "Trump signs US aviation safety legislation after fatal air collision",
+      "url": "https://www.channelnewsasia.com/world/us-aviation-safety-law-air-collision-6744806",
+      "summary": "Prompted by the January 2025 midair collision between an American Airlines regional jet and a US Army Black Hawk helicopter, the law will require passenger airplanes to be equipped with technology showing nearby ‌aircraft.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 20:21:40 +0800"
+    },
+    {
+      "title": "World to welcome 2027 with fireworks and hopes for peace",
+      "url": "https://www.channelnewsasia.com/world/world-welcome-2027-fireworks-peace-new-year-6744736",
+      "summary": "From fireworks over Sydney Harbour to the traditional ball drop in New York's Times Square, revellers around the world are welcoming 2027 with hopes for peace and better days ahead.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 19:39:25 +0800"
+    },
+    {
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
+      "summary": "Iranian Foreign Minister Abbas Araqchi said fresh attacks would endanger the wider Middle East and undermine diplomatic efforts.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 18:52:00 +0800"
+    },
+    {
+      "title": "Trump hits refined copper imports with 15% tariff",
       "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
       "summary": "Global copper prices surged following US President Donald Trump's tariff announcement, raising concerns over tighter supplies and higher costs for manufacturers worldwide.",
       "source": "CNA",
-      "published": "Thu, 31 Dec 2026 18:28:43 +0800"
+      "published": "Thu, 31 Dec 2026 18:28:00 +0800"
     },
     {
       "title": "Outgunned and under fire, Cuba banks on popular resistance",
@@ -190,29 +211,8 @@
       "summary": "The prisoner swaps are so far the main result from months of diplomatic efforts by Trump's administration to try to end the war.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 05:33:00 +0800"
-    },
-    {
-      "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
-      "url": "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
-      "summary": "The strike was a rare attack on predominantly Sunni Muslim northern Lebanon, which shares a porous border with Syria to the north and east.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 04:14:50 +0800"
-    },
-    {
-      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
-      "url": "https://www.channelnewsasia.com/world/us-new-round-russia-ukraine-peace-talks-january-6743546",
-      "summary": "",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 03:51:00 +0800"
-    },
-    {
-      "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
-      "url": "https://www.channelnewsasia.com/world/france-ai-hacks-parliament-site-6743641",
-      "summary": "Experts say new AI-assisted hacking tools have outpaced cyber defence capabilities, leaving many public institutions and companies vulnerable to intruders.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 03:23:00 +0800"
     }
   ],
-  "generated_at": "2026-12-31T18:37:15+08:00",
+  "generated_at": "2026-12-31T20:42:33+08:00",
   "test_mode": false
 }
