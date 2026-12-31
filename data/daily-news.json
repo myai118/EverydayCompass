@@ -1,6 +1,41 @@
 {
   "singapore": [
     {
+      "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
+      "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946",
+      "summary": "Among the changes ushering in the new year are smaller rebates for electric vehicles, the option of more childcare leave for working parents and higher MediSave withdrawal limits.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 06:00:00 +0800"
+    },
+    {
+      "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
+      "url": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
+      "summary": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 06:00:00 +0800"
+    },
+    {
+      "title": "Commentary: Will keeping your savings under the mattress protect you from cyberattacks? Think again",
+      "url": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481",
+      "summary": "The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 06:00:00 +0800"
+    },
+    {
+      "title": "K-pop, dancing robots and fireworks at 2027 countdown concerts in Sentosa and Kallang",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/2027-countdown-concerts-sentosa-kallang-taemin-highlight-6744086",
+      "summary": "Shinee’s Taemin headlined Mediacorp’s Let’s Celebrate 2027 at Siloso Beach, which also featured seven dancing humanoid robots. Meanwhile, K-pop boyband Highlight performed at Stadium Roar.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 04:03:00 +0800"
+    },
+    {
+      "title": "Singapore ushers in 2027 with fireworks, drone shows and heartland festivities",
+      "url": "https://www.channelnewsasia.com/singapore/new-year-2027-countdown-marina-bay-6745026",
+      "summary": "This year's countdown celebrations stretched across 10 locations - Marina Bay, The Kallang, Clarke Quay and six heartland areas.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 00:45:00 +0800"
+    },
+    {
       "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
       "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
       "summary": "The cross-border rail service will now move into the regulatory licensing phase before it commences passenger service.",
@@ -69,44 +104,51 @@
       "summary": "Dr Ong will join the WP central executive committee on Jan 1, 2027.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 11:43:00 +0800"
-    },
-    {
-      "title": "HSA investigating local supply of 'herbal' cream for babies and young children found to contain potent steroid",
-      "url": "https://www.channelnewsasia.com/singapore/hsa-warning-steroid-cream-babies-young-children-6744056",
-      "summary": "Authorities were alerted to the cream, known as Bi Kang Qing Ying You Er Cao Ben Yi Jun Ru Gao, after a doctor became suspicious of how quickly it improved a 21-month-old toddler's rashes.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 11:25:00 +0800"
-    },
-    {
-      "title": "This dad of three who lost account manager job now hosts S$100 dinners serving Palestinian food in HDB flat",
-      "url": "https://www.channelnewsasia.com/lifestyle/dining/dinners-simei-hdb-palestinian-table-sg-6743981",
-      "summary": "Ala' Ayoub celebrates his Palestinian heritage with 12-dish feasts. His private diner is almost fully booked till March.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 11:18:16 +0800"
-    },
-    {
-      "title": "Thomson Medical hit by cybersecurity incident involving IT systems",
-      "url": "https://www.channelnewsasia.com/singapore/thomson-medical-cybersecurity-incident-it-systems-6744071",
-      "summary": "All hospital operations and patient care remain unaffected, Thomson Medical said, adding that it is taking steps to strengthen its cybersecurity measures.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 11:04:00 +0800"
-    },
-    {
-      "title": "Singapore nursing homes rethink dementia care to give residents more freedom",
-      "url": "https://www.channelnewsasia.com/singapore/nursing-homes-dementia-technology-care-management-6743986",
-      "summary": "At Ren Ci's Woodlands nursing home, facial recognition technology and bed alerts are helping balance residents' independence with safety.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 09:45:06 +0800"
-    },
-    {
-      "title": "CNA Now: Singapore and the world prepare to ring in 2027, and other news as it happens",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-31-live-blog-new-years-eve-6743041",
-      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 09:06:00 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
+      "url": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
+      "summary": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 06:00:00 +0800"
+    },
+    {
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "url": "https://www.channelnewsasia.com/world/cuba-us-intelligence-not-developing-missiles-6744316",
+      "summary": "US intelligence agencies have not determined that Cuba has a missile development programme, said the three people, who spoke on condition of anonymity.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 05:45:00 +0800"
+    },
+    {
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
+      "url": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-ai-6745316",
+      "summary": "Much of Wall Street's concern in the latter stages of the year surrounded the durability of the AI boom.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 05:27:00 +0800"
+    },
+    {
+      "title": "Trump removes South Africa, Rwanda from Africa trade deal",
+      "url": "https://www.channelnewsasia.com/world/trump-removes-south-africa-rwanda-trade-deal-6745286",
+      "summary": "The Trump administration informed Congress two months ago that it was taking action against South Africa and Rwanda over practices it said were \"inconsistent\" with the trade scheme's eligibility criteria.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 04:43:00 +0800"
+    },
+    {
+      "title": "Israeli army officers questioned over Gaza human shield allegations",
+      "url": "https://www.channelnewsasia.com/world/israeli-army-officers-gaza-allegations-6745196",
+      "summary": "Israeli authorities have never acknowledged the practice, but have said they opened several investigations in the past following such allegations.",
+      "source": "CNA",
+      "published": "Fri, 01 Jan 2027 02:57:00 +0800"
+    },
+    {
+      "title": "New Year tour bus crash in Türkiye kills 23",
+      "url": "https://www.channelnewsasia.com/world/turkiye-new-year-bus-crash-23-killed-6744861",
+      "summary": "The tour bus skidded off an icy mountainous highway and plunged about 50m down a steep slope.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 21:01:05 +0800"
+    },
     {
       "title": "Trump signs US aviation safety legislation after fatal air collision",
       "url": "https://www.channelnewsasia.com/world/us-aviation-safety-law-air-collision-6744806",
@@ -115,11 +157,11 @@
       "published": "Thu, 31 Dec 2026 20:21:40 +0800"
     },
     {
-      "title": "World to welcome 2027 with fireworks and hopes for peace",
-      "url": "https://www.channelnewsasia.com/world/world-welcome-2027-fireworks-peace-new-year-6744736",
+      "title": "World begins to welcome 2027 with fireworks and hopes for peace",
+      "url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
       "summary": "From fireworks over Sydney Harbour to the traditional ball drop in New York's Times Square, revellers around the world are welcoming 2027 with hopes for peace and better days ahead.",
       "source": "CNA",
-      "published": "Thu, 31 Dec 2026 19:39:25 +0800"
+      "published": "Thu, 31 Dec 2026 19:39:00 +0800"
     },
     {
       "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
@@ -169,50 +211,8 @@
       "summary": "Several airlines suspended flights following Monday's US military strikes in Cuba, although some services have since resumed.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 13:28:28 +0800"
-    },
-    {
-      "title": "World bids farewell to year of war, AI fears and climate devastation",
-      "url": "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196",
-      "summary": "In 2026, war in the Middle East sent energy prices soaring, AI became part of everyday life and countries grappled with climate-linked disasters from deadly landslides to extreme heat.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 12:52:27 +0800"
-    },
-    {
-      "title": "Xi tells Putin will 'maintain close exchanges' in 2027",
-      "url": "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166",
-      "summary": "In an exchange of New Year's greetings, Chinese President Xi Jinping hailed progress in bilateral relations with Russia, citing record trade and growing energy cooperation.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 11:58:14 +0800"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "url": "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
-      "summary": "The legislation could effectively shut Chinese carmakers out of the US market for at least a generation, following concerns over American jobs and national security.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 11:13:00 +0800"
-    },
-    {
-      "title": "Australia's Woolworths loses US$647 million in sales to cyberattacks, recovery underway",
-      "url": "https://www.channelnewsasia.com/world/australia-woolworths-losses-sales-cyberattacks-millions-6743896",
-      "summary": "Hackers in early December had accessed the data of 14 million Woolworths customers, roughly half of Australia's population.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 07:19:00 +0800"
-    },
-    {
-      "title": "Commentary: Can a bit more discipline liberate me in 2027?",
-      "url": "https://www.channelnewsasia.com/commentary/commentary-can-bit-more-discipline-liberate-me-in-2027-6742811",
-      "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free, says Jemima Kelly for the Financial Times.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
-      "url": "https://www.channelnewsasia.com/world/ukraine-russia-pow-swap-new-year-truce-6743751",
-      "summary": "The prisoner swaps are so far the main result from months of diplomatic efforts by Trump's administration to try to end the war.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 05:33:00 +0800"
     }
   ],
-  "generated_at": "2026-12-31T20:42:33+08:00",
+  "generated_at": "2027-01-01T07:44:35+08:00",
   "test_mode": false
 }
