@@ -1,6 +1,41 @@
 {
   "singapore": [
     {
+      "title": "Singapore nursing homes rethink dementia care to give residents more freedom",
+      "url": "https://www.channelnewsasia.com/singapore/nursing-homes-dementia-technology-care-management-6743986",
+      "summary": "At Ren Ci's Woodlands nursing home, facial recognition technology and bed alerts are helping balance residents' independence with safety.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 09:45:06 +0800"
+    },
+    {
+      "title": "CNA Now: Maybank to open six branches on New Year's Day amid cyberattack fallout, plus other news as it happens",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-31-live-blog-6743041",
+      "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 09:06:10 +0800"
+    },
+    {
+      "title": "'Stay another day': Meet the volunteers manning suicide crisis hotlines this year-end season",
+      "url": "https://www.channelnewsasia.com/singapore/sos-crisis-hotline-suicide-prevention-volunteers-6735976",
+      "summary": "The Samaritans of Singapore usually get a spike in calls and texts during the year-end period. Two volunteers who spent Christmas manning the crisis hotlines tell CNA what it is like on the other end of the phone.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "title": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
+      "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491",
+      "summary": "The affected services are the Electronic Driver Data Information and Enquiry System and the Suspicious Transaction Reporting Office's Online Notices and Reporting platform.",
+      "source": "CNA",
+      "published": "Wed, 30 Dec 2026 23:57:00 +0800"
+    },
+    {
+      "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+      "summary": "\"Checks conducted by other key banks in Singapore have not identified similar vulnerabilities in their internet and mobile banking applications,\" said the Cyber Security Agency of Singapore and the Monetary Authority of Singapore.",
+      "source": "CNA",
+      "published": "Wed, 30 Dec 2026 23:25:00 +0800"
+    },
+    {
       "title": "'Timely' for Jeffrey Siow to helm Budget 2027: PM Wong",
       "url": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-lawrence-wong-6743116",
       "summary": "Second Minister for Finance Jeffrey Siow has taken on more responsibilities in the Finance Ministry and has been closely involved in the preparations for next year's Budget, said Prime Minister Lawrence Wong.",
@@ -10,9 +45,9 @@
     {
       "title": "Some Endowus customers wary of scams, rethink investments after data breach",
       "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-customers-third-party-vendors-6742566",
-      "summary": "Wealth management platforms do not have the same obligations as banks to compensate their customers for financial losses arising from cybersecurity breaches, experts told CNA.",
+      "summary": "Although there were no unauthorised transactions in the Endowus breach, experts told CNA that such investment platforms do not have the same obligations as banks to compensate their customers for financial losses from cyberattacks.",
       "source": "CNA",
-      "published": "Wed, 30 Dec 2026 18:32:48 +0800"
+      "published": "Wed, 30 Dec 2026 18:32:00 +0800"
     },
     {
       "title": "Singapore condominiums race to install EV chargers as LTA grant deadline looms",
@@ -69,44 +104,72 @@
       "summary": "The 62-year-old man repeatedly used a sticky rod to fish money out of a donation box at a market in Eunos.",
       "source": "CNA",
       "published": "Wed, 30 Dec 2026 14:37:26 +0800"
-    },
-    {
-      "title": "More than 1 million HDB households to receive double U-Save, S&CC rebates in January",
-      "url": "https://www.channelnewsasia.com/singapore/hdb-utilities-u-save-electricity-gas-rebates-january-6742441",
-      "summary": "Eligible households will receive between S$110 and S$190 in U-Save rebates and up to half a month of service and conservancy charges rebates, depending on their flat type.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 13:00:19 +0800"
-    },
-    {
-      "title": "Higher electricity and gas tariffs from January to March",
-      "url": "https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426",
-      "summary": "Global fuel prices may continue to fluctuate in response to uncertain geopolitical developments in the Middle East, the Energy Market Authority said.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 12:32:00 +0800"
-    },
-    {
-      "title": "Viral pasta stall Bronzo opens at The Food Place in Tanglin Mall – some dishes priced slightly higher",
-      "url": "https://www.channelnewsasia.com/lifestyle/dining/viral-pasta-bronzo-tanglin-mall-6742216",
-      "summary": "The Bukit Timah hawkers say higher mall overheads drove the price bump at Food Republic’s new food court, though their original stall remains open.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 11:55:43 +0800"
-    },
-    {
-      "title": "Roxy Square shoving incident: Man charged with hurting elderly man who patted girl's head",
-      "url": "https://www.channelnewsasia.com/singapore/roxy-square-man-charged-shoving-elderly-man-6741591",
-      "summary": "The alleged victim, a 73-year-old man, ran a wonton noodle stall in Roxy Square mall.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 10:26:00 +0800"
-    },
-    {
-      "title": "Homegrown Japanese restaurant Tamago-En to close final outlet at Nex on Dec 31",
-      "url": "https://www.channelnewsasia.com/lifestyle/dining/tamago-en-nex-closure-6742241",
-      "summary": "The chain opened in 2019 and had 13 outlets at its peak.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 10:08:08 +0800"
     }
   ],
   "world": [
+    {
+      "title": "Australia's Woolworths loses US$647 million in sales to cyberattacks, recovery underway",
+      "url": "https://www.channelnewsasia.com/world/australia-woolworths-losses-sales-cyberattacks-millions-6743896",
+      "summary": "Hackers in early December had accessed the data of 14 million Woolworths customers, roughly half of Australia's population.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 07:19:00 +0800"
+    },
+    {
+      "title": "Commentary: Can a bit more discipline liberate me in 2027?",
+      "url": "https://www.channelnewsasia.com/commentary/commentary-can-bit-more-discipline-liberate-me-in-2027-6742811",
+      "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free, says Jemima Kelly for the Financial Times.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
+      "url": "https://www.channelnewsasia.com/world/ukraine-russia-pow-swap-new-year-truce-6743751",
+      "summary": "The prisoner swaps are so far the main result from months of diplomatic efforts by Trump's administration to try to end the war.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 05:33:00 +0800"
+    },
+    {
+      "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+      "url": "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
+      "summary": "The strike was a rare attack on predominantly Sunni Muslim northern Lebanon, which shares a porous border with Syria to the north and east.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 04:14:50 +0800"
+    },
+    {
+      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+      "url": "https://www.channelnewsasia.com/world/us-new-round-russia-ukraine-peace-talks-january-6743546",
+      "summary": "",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 03:51:00 +0800"
+    },
+    {
+      "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
+      "url": "https://www.channelnewsasia.com/world/france-ai-hacks-parliament-site-6743641",
+      "summary": "Experts say new AI-assisted hacking tools have outpaced cyber defence capabilities, leaving many public institutions and companies vulnerable to intruders.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 03:23:00 +0800"
+    },
+    {
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "url": "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576",
+      "summary": "At a Florida meeting with Latin American leaders on Tuesday, US Secretary of State Marco Rubio said that Washington's goal is to bring democratic elections.",
+      "source": "CNA",
+      "published": "Thu, 31 Dec 2026 01:56:00 +0800"
+    },
+    {
+      "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+      "url": "https://www.channelnewsasia.com/business/italy-cyberattacks-surge-banks-energy-it-firms-6743481",
+      "summary": "Banks worldwide are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays.",
+      "source": "CNA",
+      "published": "Wed, 30 Dec 2026 23:37:00 +0800"
+    },
+    {
+      "title": "Russia, Ukraine swap 350 POWs each in US-brokered exchange: Moscow",
+      "url": "https://www.channelnewsasia.com/world/russia-ukraine-prisoner-swap-us-brokered-6743301",
+      "summary": "The swap comes hours before a short-term New Year truce, also brokered by the US, is set to start.",
+      "source": "CNA",
+      "published": "Wed, 30 Dec 2026 21:57:00 +0800"
+    },
     {
       "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed",
       "url": "https://www.channelnewsasia.com/world/greece-offers-cash-lure-city-dwellers-move-rural-areas-6742871",
@@ -148,71 +211,8 @@
       "summary": "Washington insisted that its attack was justified, and that Cuba posed a military threat to the United States, a claim rejected by Havana and questioned by analysts.",
       "source": "CNA",
       "published": "Wed, 30 Dec 2026 12:18:00 +0800"
-    },
-    {
-      "title": "Who’s who among Cuba’s most powerful figures",
-      "url": "https://www.channelnewsasia.com/world/cuba-powerful-figures-us-military-strike-castro-brothers-son-grandson-diaz-canel-6742416",
-      "summary": "US strikes on Cuba have put the spotlight on the island's political elite, from members of the Castro family to those who oversee its security forces and economy.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 11:52:00 +0800"
-    },
-    {
-      "title": "'Unrelenting' storms set to slam California",
-      "url": "https://www.channelnewsasia.com/world/unrelenting-storms-set-slam-california-6741856",
-      "summary": "",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 11:26:47 +0800"
-    },
-    {
-      "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
-      "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
-      "summary": "",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 10:49:00 +0800"
-    },
-    {
-      "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
-      "url": "https://www.channelnewsasia.com/world/two-arizona-air-national-guard-fighter-jets-collide-tucson-tarmac-6742146",
-      "summary": "",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 10:32:59 +0800"
-    },
-    {
-      "title": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
-      "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111",
-      "summary": "Kim Jong Un condemned US strikes on Cuba as a breach of sovereignty, but said North Korea can still “get along well” with Washington if hostility ends.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 09:58:00 +0800"
-    },
-    {
-      "title": "Commentary: Trump’s Cuba gambit lacks a clear endgame",
-      "url": "https://www.channelnewsasia.com/commentary/us-strikes-cuba-donald-trump-no-clear-endgame-6741056",
-      "summary": "US President Donald Trump's military attack on Cuban soil lacks clearly defined goals, a transition plan and an exit strategy, says Juan Pablo Spinetto for Bloomberg Opinion.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 05:59:00 +0800"
-    },
-    {
-      "title": "Burnham says UK has not seen the evidence to back US strike on Cuba",
-      "url": "https://www.channelnewsasia.com/world/burnham-says-uk-has-not-seen-evidence-back-us-strike-cuba-6741991",
-      "summary": "Britain withholds support for the US strike on Cuba, saying it sees no evidence to justify military action and pushes de-escalation instead.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 04:37:10 +0800"
-    },
-    {
-      "title": "France, UK make rare break with NATO ally US over Cuba strikes at UN",
-      "url": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966",
-      "summary": "The UN Security Council lays bare a transatlantic split as Britain and France refuse to support US strikes on Cuba, while China and Russia condemn the attack.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 04:24:00 +0800"
-    },
-    {
-      "title": "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31",
-      "url": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811",
-      "summary": "Russia and Ukraine will complete the biggest prisoner exchange in nearly five years of war.",
-      "source": "CNA",
-      "published": "Wed, 30 Dec 2026 03:48:00 +0800"
     }
   ],
-  "generated_at": "2026-12-30T20:15:19+08:00",
+  "generated_at": "2026-12-31T11:00:39+08:00",
   "test_mode": false
 }
