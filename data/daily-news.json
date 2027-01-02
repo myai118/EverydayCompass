@@ -1,6 +1,13 @@
 {
   "singapore": [
     {
+      "title": "Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving",
+      "url": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
+      "summary": "Singapore expressed deep concern over the renewed hostilities in the Middle East and the risk of a wider regional conflict, urging all parties to exercise restraint and return to negotiations.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 15:27:00 +0800"
+    },
+    {
       "title": "I’m over 50 and thought I had life figured out – but I’m still getting schooled by my two young sons",
       "url": "https://www.channelnewsasia.com/lifestyle/women/motherhood-over-50-life-lessons-raising-young-sons-6699436",
       "summary": "Michelle Bong Lejtenyi’s sons are teaching her lessons that decades of life experience haven’t taught her – from appreciating a noisy home and making peace with a battered couch to finding joy in rescuing a snail.",
@@ -12,7 +19,7 @@
       "url": "https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311",
       "summary": "Digital devices can help seniors stay connected and maintain their independence. But when screen time comes at the expense of physical activity, social interaction or other pursuits, it may take a toll on their health, experts tell CNA.",
       "source": "CNA",
-      "published": "Sat, 02 Jan 2027 06:00:14 +0800"
+      "published": "Sat, 02 Jan 2027 06:00:00 +0800"
     },
     {
       "title": "From his grandfather’s building materials shop to Italian luxury furniture: Meet the man behind Flexform Singapore",
@@ -97,27 +104,55 @@
       "summary": "In his New Year message, Prime Minister Lawrence Wong said that Singapore has seen more cyber incidents in December than in the preceding four months combined.",
       "source": "CNA",
       "published": "Thu, 31 Dec 2026 18:00:00 +0800"
-    },
-    {
-      "title": "Civil engineers top list of in-demand professional jobs in Singapore in 2026",
-      "url": "https://www.channelnewsasia.com/singapore/civil-engineers-sales-software-development-pmet-jobs-6744296",
-      "summary": "Sales and software development roles are also among those with the most vacancies, while experts say workers need to adapt their skills as artificial intelligence reshapes jobs.",
-      "source": "CNA",
-      "published": "Thu, 31 Dec 2026 14:42:31 +0800"
     }
   ],
   "world": [
     {
-      "title": "Iran Guards say launching missile, drone attacks against US, Israeli targets",
+      "title": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates",
+      "url": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
+      "summary": "Renewed US-Israeli strikes on Iran have reignited a nearly year-old war, with Tehran launching retaliatory missile and drone attacks across the Middle East.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 15:35:15 +0800"
+    },
+    {
+      "title": "Regional governments express concern over renewed US-Israeli strikes on Iran",
+      "url": "https://www.channelnewsasia.com/world/regional-governments-reaction-us-israeli-strikes-iran-6746566",
+      "summary": "\"Washington and Tehran must return to the negotiating table. Every escalation puts more civilians in harm’s way,\" said Malaysian Prime Minister Anwar Ibrahim.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 14:35:00 +0800"
+    },
+    {
+      "title": "Dubai Airport says some flights are delayed or cancelled",
+      "url": "https://www.channelnewsasia.com/world/dubai-airport-says-some-flights-are-delayed-or-cancelled-6746561",
+      "summary": "Dubai Airport also says the partial closure of airspace had affected some flights at the emirate's Al Maktoum International Airport and has urged travellers to check their flight status with their airlines.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 14:30:00 +0800"
+    },
+    {
+      "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+      "url": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
+      "summary": "The 21,000-pound GBU-43 Massive Ordnance Air Blast munition is considered to be the most powerful non-nuclear bomb in the US military arsenal.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 14:13:00 +0800"
+    },
+    {
+      "title": "Donald Trump doubles down on the war that cost him Congress",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-iran-war-israel-congress-midterms-6746506",
+      "summary": "Trump launched fresh strikes on Iran just two days before the Democrats take power in Congress.",
+      "source": "CNA",
+      "published": "Sat, 02 Jan 2027 13:55:00 +0800"
+    },
+    {
+      "title": "Iran military launch missile, drone attacks against US military infrastructure",
       "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311",
-      "summary": "",
+      "summary": "US President Donald Trump had warned Iran against attacking regional energy infrastructure.",
       "source": "CNA",
       "published": "Sat, 02 Jan 2027 09:21:00 +0800"
     },
     {
       "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
       "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
-      "summary": "Iran's top security body vowed to bring its enemies \"to their knees\" after the fresh strikes.",
+      "summary": "US President Donald Trump said that the strikes on Iran were not finished \"by a long shot\".",
       "source": "CNA",
       "published": "Sat, 02 Jan 2027 06:48:00 +0800"
     },
@@ -176,43 +211,8 @@
       "summary": "Then-US President Dwight Eisenhower signed into law the Communist Control Act, outlawing the Communist Party, in 1954.",
       "source": "CNA",
       "published": "Fri, 01 Jan 2027 11:13:09 +0800"
-    },
-    {
-      "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
-      "url": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
-      "summary": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 06:00:00 +0800"
-    },
-    {
-      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-      "url": "https://www.channelnewsasia.com/world/cuba-us-intelligence-not-developing-missiles-6744316",
-      "summary": "US intelligence agencies have not determined that Cuba has a missile development programme, said the three people, who spoke on condition of anonymity.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 05:45:00 +0800"
-    },
-    {
-      "title": "US stocks stumble to end 2026, down for fourth straight day",
-      "url": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-ai-6745316",
-      "summary": "Much of Wall Street's concern in the latter stages of the year surrounded the durability of the AI boom.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 05:27:00 +0800"
-    },
-    {
-      "title": "Trump removes South Africa, Rwanda from Africa trade deal",
-      "url": "https://www.channelnewsasia.com/world/trump-removes-south-africa-rwanda-trade-deal-6745286",
-      "summary": "The Trump administration informed Congress two months ago that it was taking action against South Africa and Rwanda over practices it said were \"inconsistent\" with the trade scheme's eligibility criteria.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 04:43:00 +0800"
-    },
-    {
-      "title": "Israeli army officers questioned over Gaza human shield allegations",
-      "url": "https://www.channelnewsasia.com/world/israeli-army-officers-gaza-allegations-6745196",
-      "summary": "Israeli authorities have never acknowledged the practice, but have said they opened several investigations in the past following such allegations.",
-      "source": "CNA",
-      "published": "Fri, 01 Jan 2027 02:57:00 +0800"
     }
   ],
-  "generated_at": "2027-01-02T09:36:40+08:00",
+  "generated_at": "2027-01-02T16:29:14+08:00",
   "test_mode": false
 }
